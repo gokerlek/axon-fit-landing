@@ -1,20 +1,17 @@
-# Axon Fit tanıtım sitesi
+# openPT sitesi
 
-Axon Fit'in tek sayfalık tanıtım sitesi. Program, antrenman, ölçüm, kamera analizi ve kendi hesabında kurulum akışını anlatır. Görseller gerçek uygulamadan alınmıştır. Animasyonlar Motion ile çalışır ve azaltılmış hareket tercihini izler.
+openPT'nin tanıtım ve kurulum sayfası. Tek sayfa, bağımlılığı yok.
 
-Canlı demo ayrı projededir: https://github.com/gokerlek/axon-fit-demo. Asıl uygulama ve kurulum kaynağı: https://github.com/gokerlek/axon-fit.
+- `src/page.mjs`: metinler ve sayfa. Uygulama yayınlanınca App Store adresi `APP_STORE_URL`'ye yazılır; boşken "App Store'da yakında" görünür.
+- `src/site.css`, `src/site.js`: görünüm ve etkileşimler.
+- `src/kaslar.json`: uygulamadaki vücut haritasının çizimleri.
+- `public/ekran`: uygulamadan alınmış gerçek ekranlar. `public/film`: uygulamadaki kaldırma videoları.
 
-## Geliştirme
-
-Node.js 22 veya yenisiyle:
+Node.js 22 ya da yenisiyle:
 
 ```bash
-npm ci
-npm run check
+npm run dev     # http://localhost:4173
+npm run check   # testler ve derleme (dist/)
 ```
 
-`dist/` statik çıktıdır. `DEMO_URL` verilirse demo bağlantıları o adrese yönlenir; varsayılan adres `https://axon-fit-demo-zeta.vercel.app/demo/`. `SITE_URL` canonical ve sitemap için kullanılabilir; Vercel Production URL otomatik algılanır.
-
-## Vercel
-
-Bu repoyu ayrı bir Vercel projesine bağla. Framework: Other, Build Command: `npm run build`, Output Directory: `dist`. Bu projeye uygulama sırları veya danışan verileri ekleme.
+Vercel: Framework Other, Build Command `npm run build`, Output Directory `dist`. `SITE_URL` verilmezse Vercel'in yayın adresi kullanılır. Bu projeye sır ya da danışan verisi konmaz.

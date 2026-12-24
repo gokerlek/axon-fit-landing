@@ -1,14 +1,12 @@
 {
-  "name": "axon-fit-landing",
+  "name": "openpt-site",
   "private": true,
   "type": "module",
   "engines": { "node": ">=22" },
   "scripts": {
     "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs",
     "test": "node --test tests/*.test.mjs",
-    "check": "node --check scripts/build.mjs && node --check src/layout.mjs && node --check src/pages.mjs && node --check src/content.mjs && node --check src/site-motion.js && npm test && npm run build"
-  },
-  "dependencies": {
-    "motion": "^13.4.0"
+    "check": "npm test && npm run build"
   }
 }
