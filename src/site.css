@@ -74,7 +74,7 @@ section > .ic { padding-block: clamp(76px, 10vw, 136px); }
 @keyframes cik { from { transform: translateY(22%); } }
 @keyframes yuksel { from { transform: translate(-50%, 55%); } }
 
-.sinir { background: var(--sea); color: #fff; }
+.sinir { position: relative; margin-top: -2px; background: var(--sea); color: #fff; }
 .sinir p { color: var(--on-dark); }
 .sinir .not { margin-top: 26px; color: #fff; font-weight: 500; }
 .nabiz { padding: clamp(22px, 3vw, 36px); border-radius: 28px; background: #14264f; }
