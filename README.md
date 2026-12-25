@@ -2,7 +2,9 @@
 
 openPT'nin tanıtım ve kurulum sayfası. Tek sayfa, bağımlılığı yok.
 
-- `src/page.mjs`: metinler ve sayfa. Uygulama yayınlanınca App Store adresi `APP_STORE_URL`'ye yazılır; boşken "App Store'da yakında" görünür.
+- `src/page.mjs`: metinler ve sayfa. Uygulama yayınlanınca App Store adresi `APP_STORE_URL`'ye yazılır; Mac DMG'sinin adresi `MAC_APP_URL`'ye; boşken "yakında" görünür.
+- `src/cihaz.js`: indirme yazısını cihaza göre seçer. iPhone ve iPad App Store'a, yalnız Mac DMG'ye gider.
+- `public/.well-known` ve `/convex`: koç Convex'te izin verince telefondaki uygulamaya bu adresten döner.
 - `src/site.css`, `src/site.js`: görünüm ve etkileşimler.
 - `src/kaslar.json`: uygulamadaki vücut haritasının çizimleri.
 - `public/ekran`: uygulamadan alınmış gerçek ekranlar. `public/film`: uygulamadaki kaldırma videoları.

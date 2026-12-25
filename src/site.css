@@ -195,3 +195,9 @@ section > .ic { padding-block: clamp(76px, 10vw, 136px); }
   .telefonlar .telefon { width: 196px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, ::before { transition: none !important; } }
+
+/* İndirme: yalnız ziyaretçinin cihazına uyan görünür. */
+[data-icin] { display: none; }
+html:not([data-cihaz]) [data-icin="telefon"], [data-cihaz="telefon"] [data-icin="telefon"], [data-cihaz="mac"] [data-icin="mac"], [data-cihaz="oteki"] [data-icin="oteki"] { display: inline-flex; }
+
+.donus { display: grid; align-content: center; gap: 16px; max-width: 560px; min-height: 100svh; margin: 0 auto; padding: 24px; }

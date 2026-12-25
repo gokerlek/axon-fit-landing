@@ -1,7 +1,7 @@
 import { copyFile, cp, mkdir, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { renderPage } from '../src/page.mjs';
+import { renderPage, renderReturn } from '../src/page.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
@@ -12,7 +12,9 @@ export async function buildSite(output = join(root, 'dist')) {
   await mkdir(output, { recursive: true });
   await cp(join(root, 'public'), output, { recursive: true });
   await writeFile(join(output, 'index.html'), renderPage({ origin }));
-  for (const file of ['site.css', 'site.js']) await copyFile(join(root, 'src', file), join(output, file));
+  await mkdir(join(output, 'convex'), { recursive: true });
+  await writeFile(join(output, 'convex', 'index.html'), renderReturn());
+  for (const file of ['site.css', 'site.js', 'cihaz.js']) await copyFile(join(root, 'src', file), join(output, file));
   await writeFile(join(output, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
   await writeFile(join(output, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${origin}/</loc></url></urlset>`);
 }

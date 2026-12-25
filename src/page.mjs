@@ -2,6 +2,8 @@ import { readFileSync } from 'node:fs';
 
 /** Uygulama yayınlanınca adresi buraya yazılır; boşken "yakında" görünür. */
 export const APP_STORE_URL = '';
+/** Mac uygulamasının DMG adresi; boşken Mac'ten girene "yakında" görünür. */
+export const MAC_APP_URL = '';
 export const REPO_URL = 'https://github.com/gokerlek/openPT';
 
 const atlas = JSON.parse(readFileSync(new URL('./kaslar.json', import.meta.url), 'utf8'));
@@ -47,12 +49,14 @@ const phone = (inner, name = '') => `<div class="telefon ${name}">${inner}</div>
 const list = items => `<dl>${items.map(([title, text]) => `<div><dt>${title}</dt><dd>${text}</dd></div>`).join('')}</dl>`;
 const pulse = '<svg class="nabiz-isareti" viewBox="8 18 48 28" aria-hidden="true"><path d="M10 32h13l5-10 8 20 6-14 4 4h8" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
-export function renderPage({ origin, appStore = APP_STORE_URL }) {
-  const store = appStore ? `<a class="dugme" href="${escape(appStore)}" target="_blank" rel="noopener noreferrer">App Store’dan indir</a>` : '<span class="yakinda">App Store’da yakında</span>';
+export function renderPage({ origin, appStore = APP_STORE_URL, macApp = MAC_APP_URL }) {
+  // Üçü de sayfada durur; cihaz.js hangisinin görüneceğini boyamadan önce seçer. Telefon ve tablete dosya verilmez.
+  const offer = (target, url, ready, soon) => url ? `<a class="dugme" data-icin="${target}" href="${escape(url)}"${target === 'mac' ? ' download' : ' target="_blank" rel="noopener noreferrer"'}>${ready}</a>` : `<span class="yakinda" data-icin="${target}">${soon}</span>`;
+  const store = offer('telefon', appStore, 'App Store’dan indir', 'App Store’da yakında') + offer('mac', macApp, 'Mac için indir', 'Mac için yakında') + offer('oteki', appStore, 'App Store’da gör', 'iPhone, iPad ve Mac için yakında');
   const title = 'openPT: kasların ötesine bakan açık kaynak PT uygulaması';
   const description = 'Program ve setlerin yanında sinir sistemine, derin kaslara ve ölçümlere bakan açık kaynak PT uygulaması. iPhone, iPad ve Apple Watch için.';
   return `<!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#bcd0fa"><title>${title}</title><meta name="description" content="${description}"><link rel="canonical" href="${origin}/"><meta property="og:title" content="${title}"><meta property="og:description" content="${description}"><meta property="og:type" content="website"><meta property="og:url" content="${origin}/"><meta property="og:image" content="${origin}/paylas.png"><link rel="icon" href="/simge.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/simge.png"><link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/site.css"><script src="/site.js" defer></script></head>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#bcd0fa"><title>${title}</title><meta name="description" content="${description}"><link rel="canonical" href="${origin}/"><meta property="og:title" content="${title}"><meta property="og:description" content="${description}"><meta property="og:type" content="website"><meta property="og:url" content="${origin}/"><meta property="og:image" content="${origin}/paylas.png"><link rel="icon" href="/simge.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/simge.png"><link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/site.css"><script src="/cihaz.js"></script><script src="/site.js" defer></script></head>
 <body><a class="atla" href="#icerik">İçeriğe geç</a>
 <header class="ust"><div class="ic"><a class="marka" href="#icerik" aria-label="openPT, başa dön"><span>${pulse}</span>openPT</a><nav aria-label="Bölümler"><a href="#bakis">Neye bakar</a><a href="#ozellikler">Özellikler</a><a href="#veriler">Veriler</a></nav><a class="dugme kucuk" href="#kurulum">Kurulum</a></div></header>
 <main id="icerik">
@@ -81,3 +85,8 @@ export function renderPage({ origin, appStore = APP_STORE_URL }) {
 <footer class="alt"><div class="ic"><h2>Programı sen yaz, gerisini openPT tutsun</h2><div class="dugmeler"><a class="dugme acik" href="#kurulum">Nasıl kurulur?</a>${store}</div><div class="alt-satir"><span class="marka"><span>${pulse}</span>openPT</span><a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">GitHub</a><p>openPT teşhis koymaz, tedavi önermez.</p></div></div></footer>
 </body></html>`;
 }
+
+/** Koç izin verince Convex buraya döner. Uygulama adresi sayfa açılmadan yakalar; bu yazı yalnız yakalayamazsa görünür. */
+export const renderReturn = () => `<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><title>openPT</title><link rel="icon" href="/simge.svg" type="image/svg+xml"><link rel="stylesheet" href="/site.css"></head>
+<body><main class="donus"><h1>Uygulamaya dönülemedi</h1><p>Bu sayfayı kapat, openPT’yi telefonunda aç ve “Koç girişi”ne yeniden dokun.</p></main></body></html>`;
