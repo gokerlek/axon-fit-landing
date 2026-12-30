@@ -1,5 +1,5 @@
 {
-  "name": "openpt-site",
+  "name": "open-moves-site",
   "private": true,
   "type": "module",
   "engines": { "node": ">=22" },

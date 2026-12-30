@@ -1,6 +1,6 @@
-# openPT sitesi
+# Open Moves sitesi
 
-openPT'nin tanıtım ve kurulum sayfası. Tek sayfa, bağımlılığı yok.
+Open Moves'un tanıtım ve kurulum sayfası. Tek sayfa, bağımlılığı yok.
 
 - `src/page.mjs`: metinler ve sayfa. Uygulama yayınlanınca App Store adresi `APP_STORE_URL`'ye yazılır; Mac DMG'sinin adresi `MAC_APP_URL`'ye; boşken "yakında" görünür.
 - `src/cihaz.js`: indirme yazısını cihaza göre seçer. iPhone ve iPad App Store'a, yalnız Mac DMG'ye gider.

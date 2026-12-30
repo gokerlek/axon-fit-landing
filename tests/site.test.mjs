@@ -12,7 +12,7 @@ const html = renderPage({ origin: 'https://ornek.test' });
 const text = html.replace(/<(script|style|svg)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ');
 
 test('derlenen sayfa andığı bütün dosyaları içerir', async () => {
-  const output = await mkdtemp(join(tmpdir(), 'openpt-site-'));
+  const output = await mkdtemp(join(tmpdir(), 'open-moves-site-'));
   try {
     await buildSite(output);
     const built = await readFile(join(output, 'index.html'), 'utf8');
@@ -30,13 +30,13 @@ test('sayfa içi bağlantılar var olan bölümlere gider', () => {
 });
 
 test('ana mesaj ve bölümler yerinde', () => {
-  for (const phrase of ['Açık kaynak', 'Sinir sistemi', 'Derin kaslar', 'Ölçüm', 'Bugün bunu kaldırdım', 'Koç girişi', 'Convex', 'kare kod'])
+  for (const phrase of ['Open Moves', 'Sinir sistemi', 'Derin kaslar', 'Ölçüm', 'Bugün bunu kaldırdım', 'Koç girişi', 'Convex', 'kare kod'])
     assert.ok(text.toLocaleLowerCase('tr').includes(phrase.toLocaleLowerCase('tr')), phrase);
   assert.ok(text.includes('doğrudan ölçmez'), 'sinir sistemi için dürüst sınır');
 });
 
 test('eski kurulumdan ve demodan iz kalmaz', () => {
-  assert.doesNotMatch(text, /Axon|Vercel|OAuth|token|demo|\/install|Hobby|ücretsiz/i);
+  assert.doesNotMatch(text, /openPT|Axon|açık kaynak|GitHub|Vercel|OAuth|token|demo|\/install|Hobby|ücretsiz/i);
   assert.doesNotMatch(html, /<input[^>]+type="(?:password|text|email)"/);
 });
 
@@ -67,7 +67,7 @@ test('cihaz doğru tanınır; iPad kendini Mac diye tanıtsa da', async () => {
 });
 
 test('telefon ve tablete dosya değil App Store, yalnız Mac’e DMG verilir', () => {
-  const ready = renderPage({ origin: 'https://ornek.test', appStore: 'https://apps.apple.com/x', macApp: 'https://ornek.test/openPT.dmg' });
+  const ready = renderPage({ origin: 'https://ornek.test', appStore: 'https://apps.apple.com/x', macApp: 'https://ornek.test/OpenMoves.dmg' });
   const tags = [...ready.matchAll(/<(?:a|span)\b[^>]*data-icin="(\w+)"[^>]*>/g)];
   assert.deepEqual(new Set(tags.map(tag => tag[1])), new Set(['telefon', 'mac', 'oteki']));
   for (const [tag, target] of tags) assert.equal(/\.dmg"/.test(tag), target === 'mac', tag);
@@ -76,7 +76,7 @@ test('telefon ve tablete dosya değil App Store, yalnız Mac’e DMG verilir', (
 });
 
 test('koçun dönüş sayfası dışarıya bir şey göndermez, uygulama bu siteye bağlıdır', async () => {
-  const output = await mkdtemp(join(tmpdir(), 'openpt-site-'));
+  const output = await mkdtemp(join(tmpdir(), 'open-moves-site-'));
   try {
     await buildSite(output);
     const page = await readFile(join(output, 'convex/index.html'), 'utf8');
@@ -100,7 +100,7 @@ test('program linki yazının içinden bulunur ve okunur', () => {
 });
 
 test('hareket listesi yayınlanır ama menüde, haritada ve aramada yoktur', async () => {
-  const output = await mkdtemp(join(tmpdir(), 'openpt-site-'));
+  const output = await mkdtemp(join(tmpdir(), 'open-moves-site-'));
   try {
     await buildSite(output);
     const list = readMoves(await readFile(join(output, 'moves.txt'), 'utf8')), full = JSON.parse(await readFile(join(output, 'moves.json'), 'utf8'));
