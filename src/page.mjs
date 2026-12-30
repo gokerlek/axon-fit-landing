@@ -36,7 +36,7 @@ const client = [
 ];
 
 const steps = [
-  ['Uygulamayı aç', 'Open Moves’u indir, açılış ekranında “Koç girişi”ne dokun.', 'kur-1', 'Open Moves açılış ekranı: kare kod okutma ve altında Koç girişi'],
+  ['Uygulamayı aç', 'Open Moves’u indir, açılış ekranında “Koç girişi”ne dokun.', 'kur-1', 'Open Moves açılış ekranı: kendi başına ya da koçla başlama, altında Koç girişi'],
   ['Google ile gir, izin ver', 'Açılan sayfada Google hesabınla Convex’e gir ve Open Moves’a izin ver. Convex, danışan kayıtlarının duracağı yer; hesap senin olur.', 'kur-2', 'Koç girişi ekranı: Convex’e Google ile gir, izin ver, kurulum kendiliğinden biter'],
   ['Bekle, kendi kurulur', 'Veritabanın açılır, hareketler yüklenir. Senin bir şey yapman gerekmez.', 'kur-3', 'Uygulaman kuruluyor ekranı: hesap, veritabanı, hareketler, giriş'],
   ['Adını ve rengini seç', 'Danışanların seni bu adla ve bu renkle görür.', 'kur-4', 'Koçun adını ve rengini seçtiği ekran'],
