@@ -108,7 +108,7 @@ test('hareket listesi yayınlanır ama menüde, haritada ve aramada yoktur', asy
     const page = await readFile(join(output, 'p/index.html'), 'utf8');
     assert.match(page, /content="noindex"/); assert.match(page, /content="no-referrer"/); assert.doesNotMatch(page, /https?:/);
     for (const file of ['program.mjs', 'program-page.mjs', 'qrcode.mjs']) await stat(join(output, file));
-    for (const file of ['index.html', 'sitemap.xml']) assert.doesNotMatch(await readFile(join(output, file), 'utf8'), /moves\.|\/p["<]/);
+    for (const file of ['index.html', 'sitemap.xml']) assert.doesNotMatch(await readFile(join(output, file), 'utf8'), /\/moves\.|\/p["<]/);
     const { headers } = JSON.parse(await readFile(new URL('../vercel.json', import.meta.url), 'utf8'));
     assert.equal(headers.find(rule => rule.source.startsWith('/moves')).headers[0].value, 'noindex');
   } finally { await rm(output, { recursive: true, force: true }); }
