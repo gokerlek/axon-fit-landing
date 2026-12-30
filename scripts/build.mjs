@@ -4,8 +4,8 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { renderPage, renderProgram, renderReturn } from '../src/page.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
-const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-const origin = new URL(process.env.SITE_URL || (host ? `https://${host}` : 'http://localhost:4173')).origin;
+/** Paylaşılan adres. axon-fit.vercel.app da açık kalır: telefondaki uygulama ve eski program linkleri onu kullanır. */
+const origin = new URL(process.env.SITE_URL || (process.env.VERCEL ? 'https://openmoves.vercel.app' : 'http://localhost:4173')).origin;
 
 export async function buildSite(output = join(root, 'dist')) {
   await rm(output, { recursive: true, force: true });

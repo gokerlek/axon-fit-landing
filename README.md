@@ -18,4 +18,4 @@ npm run dev     # http://localhost:4173
 npm run check   # testler ve derleme (dist/)
 ```
 
-Vercel: Framework Other, Build Command `npm run build`, Output Directory `dist`. `SITE_URL` verilmezse Vercel'in yayın adresi kullanılır. Bu projeye sır ya da danışan verisi konmaz.
+Vercel: Framework Other, Build Command `npm run build`, Output Directory `dist`. Site https://openmoves.vercel.app adresinde. https://axon-fit.vercel.app aynı siteyi açar ve kapatılmaz: uygulama ve eski program linkleri onu kullanır. Bu projeye sır ya da danışan verisi konmaz.
