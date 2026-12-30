@@ -90,3 +90,8 @@ export function renderPage({ origin, appStore = APP_STORE_URL, macApp = MAC_APP_
 export const renderReturn = () => `<!doctype html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><title>openPT</title><link rel="icon" href="/simge.svg" type="image/svg+xml"><link rel="stylesheet" href="/site.css"></head>
 <body><main class="donus"><h1>Uygulamaya dönülemedi</h1><p>Bu sayfayı kapat, openPT’yi telefonunda aç ve “Koç girişi”ne yeniden dokun.</p></main></body></html>`;
+
+/** Program linkinin sayfası: kare kodu ve günleri gösterir. Program # sonrasında durur, siteye gelmez. */
+export const renderProgram = () => `<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><title>openPT</title><link rel="icon" href="/simge.svg" type="image/svg+xml"><link rel="stylesheet" href="/site.css"><script src="/cihaz.js"></script><script type="module" src="/program-page.mjs"></script></head>
+<body><main class="program"><a class="marka" href="/"><span>${pulse}</span>openPT</a><div id="program" aria-live="polite"></div></main></body></html>`;

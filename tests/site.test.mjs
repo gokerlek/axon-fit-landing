@@ -6,6 +6,7 @@ import { join } from 'node:path';
 import { runInNewContext } from 'node:vm';
 import { buildSite } from '../scripts/build.mjs';
 import { APP_STORE_URL, renderPage } from '../src/page.mjs';
+import { findProgram, parseProgram, readMoves } from '../src/program.mjs';
 
 const html = renderPage({ origin: 'https://ornek.test' });
 const text = html.replace(/<(script|style|svg)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ');
@@ -82,11 +83,33 @@ test('koçun dönüş sayfası dışarıya bir şey göndermez, uygulama bu site
     assert.doesNotMatch(page, /<script|https?:|<img|<form/);
     assert.match(page, /name="referrer" content="no-referrer"/);
     assert.match(page, /name="robots" content="noindex"/);
-    assert.deepEqual(JSON.parse(await readFile(join(output, '.well-known/apple-app-site-association'), 'utf8')), { webcredentials: { apps: ['FT8N9CLAKU.com.goker.openpt'] } });
+    assert.deepEqual(JSON.parse(await readFile(join(output, '.well-known/apple-app-site-association'), 'utf8')), { webcredentials: { apps: ['FT8N9CLAKU.com.goker.openpt'] }, applinks: { details: [{ appIDs: ['FT8N9CLAKU.com.goker.openpt'], components: [{ '/': '/p' }, { '/': '/p/' }] }] } });
     const { headers } = JSON.parse(await readFile(new URL('../vercel.json', import.meta.url), 'utf8'));
     const of = source => Object.fromEntries(headers.find(rule => rule.source === source).headers.map(h => [h.key, h.value]));
     assert.equal(of('/.well-known/apple-app-site-association')['Content-Type'], 'application/json');
     assert.equal(of('/convex')['Referrer-Policy'], 'no-referrer');
     assert.equal(of('/convex')['Cache-Control'], 'no-store');
+  } finally { await rm(output, { recursive: true, force: true }); }
+});
+
+test('program linki yazının içinden bulunur ve okunur', () => {
+  const link = 'https://axon-fit.vercel.app/p#1~VO2-max~1:squat.3x8,+bench-press.10.8~0:treadmill.1x1800';
+  for (const text of [link, `Hazır: [aç](${link}).`, `**${link}**`, `https://axon-fit.vercel.app/p#1~Eski~1:squat.1x1\n${link}\nKolay gelsin`]) assert.equal(findProgram(text), link.split('#')[1]);
+  assert.deepEqual(parseProgram(findProgram(link)), { name: 'VO2 max', days: [{ weekday: 1, moves: [{ id: 'squat', sets: [8, 8, 8] }, { id: 'benchpress', sets: [10, 8] }] }, { weekday: 0, moves: [{ id: 'treadmill', sets: [1800] }] }] });
+  for (const bad of ['', '1', '1~Ad', '2~Ad~1:squat.3x8', '1~Ad~8:squat.3x8', '1~Ad~1:squat', '1~Ad~1:squat.0', '1~Ad~1:squat.3x8x2', '1~%ZZ~1:squat.3x8']) assert.equal(parseProgram(bad), null, bad);
+});
+
+test('hareket listesi yayınlanır ama menüde, haritada ve aramada yoktur', async () => {
+  const output = await mkdtemp(join(tmpdir(), 'openpt-site-'));
+  try {
+    await buildSite(output);
+    const list = readMoves(await readFile(join(output, 'moves.txt'), 'utf8')), full = JSON.parse(await readFile(join(output, 'moves.json'), 'utf8'));
+    assert.ok(list.size > 600); assert.deepEqual([...list.keys()], full.map(move => move.id)); assert.equal(list.get('treadmill').isTime, true);
+    const page = await readFile(join(output, 'p/index.html'), 'utf8');
+    assert.match(page, /content="noindex"/); assert.match(page, /content="no-referrer"/); assert.doesNotMatch(page, /https?:/);
+    for (const file of ['program.mjs', 'program-page.mjs', 'qrcode.mjs']) await stat(join(output, file));
+    for (const file of ['index.html', 'sitemap.xml']) assert.doesNotMatch(await readFile(join(output, file), 'utf8'), /moves\.|\/p["<]/);
+    const { headers } = JSON.parse(await readFile(new URL('../vercel.json', import.meta.url), 'utf8'));
+    assert.equal(headers.find(rule => rule.source.startsWith('/moves')).headers[0].value, 'noindex');
   } finally { await rm(output, { recursive: true, force: true }); }
 });

@@ -201,3 +201,17 @@ section > .ic { padding-block: clamp(76px, 10vw, 136px); }
 html:not([data-cihaz]) [data-icin="telefon"], [data-cihaz="telefon"] [data-icin="telefon"], [data-cihaz="mac"] [data-icin="mac"], [data-cihaz="oteki"] [data-icin="oteki"] { display: inline-flex; }
 
 .donus { display: grid; align-content: center; gap: 16px; max-width: 560px; min-height: 100svh; margin: 0 auto; padding: 24px; }
+
+.program { width: min(480px, 100% - 40px); margin-inline: auto; padding-block: 28px 64px; }
+.program h1 { margin-top: 32px; font-size: clamp(2rem, 8vw, 2.6rem); line-height: 1.06; overflow-wrap: anywhere; }
+.program h1 + p { margin-top: 12px; }
+.program svg[role="img"] { width: 100%; margin-top: 24px; border-radius: 24px; background: #fff; fill: #000; }
+.program .dugme { width: 100%; margin-top: 16px; }
+html:not([data-cihaz="telefon"]) .program [data-yer="telefon"] { display: none; }
+.program .uyari { margin-top: 20px; color: #b3261e; font-weight: 500; }
+.program dl > div { margin-top: 24px; }
+.program dt { font-weight: 700; }
+.program dd { margin-top: 4px; color: var(--muted); }
+.program dd b { color: var(--ink); font-weight: 500; }
+.program .not { margin-top: 28px; font-size: 1rem; color: var(--muted); }
+.program textarea { display: block; width: 100%; margin-top: 24px; padding: 14px 16px; border: 0; border-radius: var(--r); background: #fff; font: inherit; color: inherit; resize: vertical; }
