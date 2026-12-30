@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Moves</title>
+<meta name="description" content="Koç ve danışan için hareket uygulaması. Üç boyutlu 624 hareket, program, ölçüm ve Apple Watch.">
+<meta name="theme-color" content="#14161C">
+<link rel="canonical" href="{{origin}}/">
+<meta property="og:title" content="Open Moves"><meta property="og:description" content="Koç ve danışan için hareket uygulaması. Üç boyutlu 624 hareket, program, ölçüm ve Apple Watch."><meta property="og:type" content="website"><meta property="og:url" content="{{origin}}/"><meta property="og:image" content="{{origin}}/paylas.png">
+<link rel="icon" href="/simge.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/simge.png">
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/fonts/inter.css">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<a class="skip" href="#main" data-en="Skip to content">İçeriğe geç</a>
+<header id="top">
+  <a class="brand" href="#main" aria-label="Open Moves"><svg viewBox="0 0 100 100" aria-hidden="true"><g class="turn"><path d="M45.4 17.3A33 33 0 1 0 80.5 37.4"/><circle cx="66.5" cy="21.4" r="7.5"/></g></svg><span>Open Moves</span></a>
+  <nav><a href="#body" data-en="Movements">Hareketler</a><a href="#measure" data-en="Measuring">Ölçüm</a><a href="#workout" data-en="Workout">Antrenman</a><a href="#coach" data-en="For trainers">Koçlar</a><a href="#program" data-en="Program">Program</a><a href="#setup" data-en="Setup">Kurulum</a></nav>
+  <div class="lang" role="group" aria-label="Dil / Language"><button type="button" data-lang="tr" aria-pressed="true">TR</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+</header>
+
+<div id="room" role="img" aria-label="Üç boyutlu beden, yere çizili bir halkanın içinde hareket ediyor" data-en-label="A three-dimensional body moving inside a ring painted on the floor"></div>
+<main id="main">
+<section class="story" id="story">
+  <div class="cap first" data-key="0"><div class="hold">
+    <h1 data-en="Move&lt;br&gt;the right way.">Doğru<br>hareket et.</h1>
+    <p data-en="Open Moves is where trainers and clients meet. Exercises, programs and measurements live in one app, on iPhone, iPad, Mac and Apple Watch.">Open Moves koçla danışanı buluşturur. Hareketler, program ve ölçümler tek uygulamada durur. iPhone, iPad, Mac ve Apple Watch’ta.</p>
+    <a class="btn" href="#body" data-en="See how it works">Nasıl çalışıyor?</a></div>
+  </div>
+  <div class="cap belief" data-key="1"><div class="hold"><h2 data-en="A body that stands straighter and moves more freely, for life">Ömür boyu dik duran, rahat hareket eden bir beden</h2><p data-en="This is not about looks or bodybuilding.">Mesele görünüş ya da vücut geliştirme değil.</p></div></div>
+  <div class="cap" id="body" data-key="2"><div class="hold"><h2 data-en="See every side of it">Her yandan gör</h2><p data-en="All 624 movements in the app are three-dimensional. Turn them with a finger, move in close and look at the part you wonder about.">Uygulamadaki 624 hareketin hepsi üç boyutlu. Parmağınla çevir, yaklaş, merak ettiğin yere bak.</p></div></div>
+  <div class="cap" data-key="3"><div class="hold"><h2 data-en="The working muscle lights up">Çalışan kas mavi yanar</h2><p data-en="Dark blue is the muscle doing the work, light blue is the one helping. You learn what you should feel before you start.">Koyu mavi asıl çalışan kas, açık mavi ona yardım eden. Nereyi hissetmen gerektiğini başlamadan öğrenirsin.</p></div></div>
+  <div class="cap" data-key="4"><div class="hold"><h2 data-en="A body like yours">Sana benzeyen beden</h2><p data-en="Watch the same movement on a woman or a man. The trainer writes it, the client sees it the same way.">Aynı hareketi kadın ya da erkek bedende izle. Koç nasıl yazdıysa danışan öyle görür.</p></div></div>
+  <div class="cap" id="measure" data-key="5"><div class="hold"><h2 data-en="Your phone measures how you move">Hareketini telefonun ölçer</h2><p data-en="Stand the phone at waist height and step back. The app shows you the movement first, then reads your joint angles through the camera.">Telefonu bel hizasına koy, üç adım uzaklaş. Uygulama hareketi önce gösterir, sonra eklem açılarını kameradan okur.</p></div></div>
+  <div class="finder" id="finder" aria-hidden="true"><svg><polyline/><circle r="7"/><circle r="7"/><circle r="7"/></svg><p><b id="angle">0°</b><span data-en="Knee bend">Diz bükülmesi</span></p></div>
+</section>
+
+<section class="health" id="health"><div class="pin">
+  <div class="head"><h2 data-en="Watch your body change">Bedeninin değiştiğini gör</h2><p data-en="Camera, tape measure and Apple Health come together on one screen. Your trainer sees only what you allow.">Kamera, mezura ve Apple Sağlık tek ekranda buluşur. Koçun yalnız izin verdiğini görür.</p></div>
+  <div class="trends" id="trends"></div>
+  <p class="quiet"><span data-en="Sample values.">Örnek değerler.</span> <span data-en="A tape measure is always off by a centimetre or two. Changes that small are not called progress.">Mezura her seferinde bir iki santim oynar. O kadarcık değişime gelişme denmez.</span></p>
+</div></section>
+
+<section class="workout" id="workout">
+  <div class="in">
+    <div class="head"><h2 data-en="Tap your wrist. Your trainer sees it.">Bileğinden dokun, koçun görsün</h2><p data-en="Log the set on your watch. It appears on your phone and on your trainer’s screen. Try it.">Seti saatinden kaydet. Telefonuna ve koçunun ekranına düşer. Dene.</p></div>
+    <div class="devices" id="devices">
+      <div class="watch"><div class="glass">
+        <div class="w-set"><p class="w-top"><span>Bench press</span><span><i class="s-now">1</i>/3</span></p><p class="w-num"><b>45</b><small data-en="kg">kilo</small></p><p class="w-num"><b>8</b><small data-en="reps">tekrar</small></p><button type="button" id="log" aria-label="Seti kaydet" data-en-label="Log the set"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></button></div>
+        <div class="w-rest"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="42"/><circle cx="50" cy="50" r="42" class="run" pathLength="100"/><circle class="ball" cx="50" cy="8" r="5.5"/></svg><b id="rest">1:30</b><small data-en="Rest">Dinlen</small></div>
+        <div class="w-done"><b data-en="Done">Bitti</b><button type="button" id="again" data-en="Again">Baştan</button></div>
+      </div></div>
+      <div class="card phone-card"><p class="who" data-en="Your phone">Senin telefonun</p><h3>Bench press</h3><ol class="sets"><li><span>1. set</span><b data-en="45 kg × 8">45 kilo × 8</b></li><li><span>2. set</span><b data-en="45 kg × 8">45 kilo × 8</b></li><li><span>3. set</span><b data-en="45 kg × 8">45 kilo × 8</b></li></ol></div>
+      <div class="card coach-card"><p class="who" data-en="Your trainer’s screen">Koçunun ekranı</p><h3>Deniz Aksoy</h3><p class="live"><span class="s-done">0</span> <span data-en="of 3 sets done">/ 3 set tamam</span></p><div class="bars"><i></i><i></i><i></i></div><p class="note" data-en="Sample client">Örnek danışan</p></div>
+      <i class="fly" aria-hidden="true"></i>
+    </div>
+  </div>
+</section>
+
+<section class="stage soft" id="coach" style="--steps:6"><div class="pin">
+    <div class="says"><div class="say"><h2 data-en="If you coach, see who’s training right now">Koçsan, salondakini canlı gör</h2><p data-en="See who is training and which set they are on. Clients who missed a day or need a decision from you show up here too.">Kim antrenmanda, kaçıncı sette, o an görürsün. Gününü kaçıran ya da senden karar bekleyen danışan da burada çıkar.</p></div>
+    <div class="say"><h2 data-en="Your client at a glance">Danışanın tek bakışta</h2><p data-en="How many days they came, how many sets each muscle got, what comes next. You see only what they allow.">Bu hafta kaç gün geldi, hangi kasa kaç set düştü, sırada ne var. Yalnız sana izin verdiğini görürsün.</p></div>
+      <div class="say"><h2 data-en="See every workout they did">Yaptığı her antrenman önünde</h2><p data-en="The days they came fill up on the calendar. Tap one to see each set, the weights and how hard it felt.">Geldiği günler takvimde dolar. Birine dokun, set set ne kaldırdığını ve ne kadar zorlandığını gör.</p></div>
+    <div class="say"><h2 data-en="Watch them get stronger">Güçlendiğini çizgide izle</h2><p data-en="The line for each movement comes from the workout records. The dashed part is a forecast.">Her hareketin çizgisi antrenman kayıtlarından çıkar. Kesik çizgi gidişata göre bir tahmin.</p></div>
+    <div class="say"><h2 data-en="They suggest, you decide">Danışan önerir, sen karar verirsin</h2><p data-en="If your client wants one more set, you get asked. Apply it and it goes into the program. Otherwise nothing changes.">Danışan bir set daha isterse sana sorulur. “Uygula” dersen programına işlenir, demezsen aynı kalır.</p></div>
+    <div class="say"><h2 data-en="You build the week">Haftasını sen kur</h2><p data-en="Start from a template or from scratch. The body map shows which muscle got too little, the chain turns two movements into a superset.">Şablondan ya da boştan başla. Vücut haritası hangi kasın az kaldığını gösterir, zincir iki hareketi süperset yapar.</p></div></div>
+    <div class="dev" role="img" aria-label="Uygulamanın koç ekranları, örnek danışanla" data-en-label="The app’s trainer screens, with a sample client"><div class="ph"><div class="glass2"><div class="scr" data-screen="coachToday"></div><div class="scr" data-screen="coachOne"></div><div class="scr" data-screen="coachHistory"></div><div class="scr" data-screen="coachProgress"></div><div class="scr" data-screen="coachDecide"></div></div></div><div class="pad"><img src="/img/coach.webp" width="686" height="956" loading="lazy" alt=""></div></div>
+</div></section>
+
+<section class="stage flip" id="client" style="--steps:3"><div class="pin">
+    <div class="says"><div class="say"><h2 data-en="With a trainer, your day is ready">Koçun varsa günün hazır gelir</h2><p data-en="Open the app and today’s movements are there. They get ticked as you go, and your trainer sees it.">Uygulamayı aç, bugünün hareketleri karşında. Yaptıkça işaretlenir, koçun da görür.</p></div>
+    <div class="say"><h2 data-en="See the weight on the bar">Kiloyu barda gör</h2><p data-en="Change the number and the plates on the bar change with it.">Kiloyu değiştirdikçe bardaki plakalar da değişir.</p></div>
+    <div class="say"><h2 data-en="Machine taken, or something hurts?">Alet dolu mu, ağrın mı var?</h2><p data-en="Say so with one tap and get another movement that does the same job.">Tek dokunuşla söyle, aynı işi gören başka hareket gelsin.</p></div></div>
+    <div class="dev" role="img" aria-label="Uygulamanın danışan ekranları, örnek verilerle" data-en-label="The app’s client screens, with sample data"><div class="ph"><div class="glass2"><div class="scr" data-screen="clientToday"></div><div class="scr" data-screen="clientWeight"></div><div class="scr" data-screen="clientSwap"></div></div></div></div>
+</div></section>
+
+<section class="stage soft" id="solo" style="--steps:3"><div class="pin">
+    <div class="says"><div class="say"><h2 data-en="No trainer? Build your own program">Koçun yoksa programını sen kur</h2><p data-en="Pick the day and the body part. Let the app fill in the movements or add them one by one. All of them are open to you.">Günü ve bölgeyi seç, hareketleri uygulama doldursun ya da tek tek ekle. Bütün hareketler sana açık.</p></div>
+    <div class="say"><h2 data-en="It counts the deep muscles too">Derin kasları da sayar</h2><p data-en="The muscles you can’t see in the mirror hold your joints in place. See how many sets each one got.">Aynada görünmeyen kaslar eklemlerini yerinde tutar. Hangisi kaç set çalıştı, görürsün.</p></div>
+    <div class="say"><h2 data-en="Join a trainer later if you like">İstersen sonra koça bağlan</h2><p data-en="Scan the trainer’s code. You decide whether they see your old records.">Koçun kodunu okut. Eski kayıtlarını görüp görmeyeceğine sen karar ver.</p></div></div>
+    <div class="dev" role="img" aria-label="Uygulamanın koçsuz ekranları, örnek verilerle" data-en-label="The app without a trainer, with sample data"><div class="ph"><div class="glass2"><div class="scr" data-screen="soloBuild"></div><div class="scr" data-screen="soloDeep"></div><div class="scr" data-screen="soloJoin"></div></div></div></div>
+</div></section>
+
+<section class="share night" id="program"><div class="in">
+  <div class="head"><h2 data-en="A whole program fits in one code">Koca program tek koda sığar</h2><p data-en="Show your program as a code and a friend scans it. Movements and sets carry over, your weights don’t.">Programını kod olarak göster, arkadaşın okutsun. Hareketler ve setler geçer, kiloların geçmez.</p></div>
+  <div class="hand" id="hand">
+    <figure><div class="code"><canvas id="qr" role="img" aria-label="Örnek programın kare kodu" data-en-label="Code of a sample program"></canvas><i></i></div><figcaption><b data-en="Scan it with your phone’s camera">Telefonunun kamerasıyla okut</b><span data-en="It’s a real sample. On your phone already?">Gerçek bir örnek. Zaten telefonda mısın?</span> <a id="qr-link" href="https://openmoves.vercel.app/p#1~Rahat-hareket~1:catcow.2x8,reverselunge.3x8,pushup.3x10~3:cossacksquat.3x6,cablerow.3x10,deadbug.3x10~5:kettlebellswing.4x12,openbook.2x8,sideplank.3x30" target="_blank" rel="noopener noreferrer" data-en="Open the program">Programı aç</a></figcaption></figure>
+    <svg class="arc" viewBox="0 0 120 80" aria-hidden="true"><path pathLength="1" d="M6 66C30 8 90 8 114 60"/><circle r="8"/></svg>
+    <div class="dev" role="img" aria-label="Okutulan program telefonda: haftada üç gün, dokuz hareket" data-en-label="The scanned program on a phone: three days a week, nine movements"><div class="ph"><div class="glass2"><div class="scr on" data-screen="received"></div></div></div></div>
+  </div>
+  <div class="ai"><h3 data-en="Your own AI can write it too">Kendi yapay zekân da yazabilir</h3>
+    <ol class="steps"><li data-en="Say what you want in the app: “Three days a week, I want to move freely.”">Uygulamaya ne istediğini yaz: “Haftada üç gün, rahat hareket etmek istiyorum.”</li><li data-en="The app prepares the text, you send it to the AI you already use.">Uygulama metni hazırlar, sen kullandığın yapay zekâya gönderirsin.</li><li data-en="The program comes back as a link. You look it over, then it’s yours.">Program link olarak döner. Bakarsın, beğenirsen senin olur.</li></ol></div>
+</div></section>
+
+<section class="lift" id="lift">
+  <div class="in two">
+    <div class="video"><video id="film" muted loop playsinline preload="none" poster="/img/film/elephant.jpg" aria-label="Karakter bir fili başının üstüne kaldırıyor" data-en-label="The character lifts an elephant overhead"></video><p><b id="film-kg">5.000 kilo</b><span id="film-as">Bir fil kadar</span></p></div>
+    <div><h2 data-en="Today I lifted an elephant">Bugün bir fil kaldırdım</h2><p data-en="When the workout ends, everything you lifted adds up into a short film. Share it or keep it. Your pulse and your pains are never in it.">Antrenman bitince kaldırdığın toplam kilo kısa bir filme dönüşür. Paylaş ya da sakla. Nabzın ve ağrıların filmde görünmez.</p><div class="chips dark" role="group" id="films"></div></div>
+  </div>
+</section>
+
+<section class="private night" id="data"><div class="in"><h2 data-en="We can’t see your records">Kayıtlarını biz göremeyiz</h2><div class="cols"><p data-en="&lt;b&gt;With a trainer,&lt;/b&gt; they stay in the trainer’s own account. The app connects there directly, with no server of ours in between."><b>Koçun varsa</b> kayıtlar koçun kendi hesabında durur. Uygulama oraya doğrudan bağlanır, araya bizim sunucumuz girmez.</p><p data-en="&lt;b&gt;On your own,&lt;/b&gt; they stay on your phone and in your iCloud."><b>Tek başınaysan</b> telefonunda ve kendi iCloud’unda durur.</p><p data-en="&lt;b&gt;Either way,&lt;/b&gt; nothing about your health is kept unless you approve it."><b>İki durumda da</b> sağlığınla ilgili hiçbir şey sen onaylamadan tutulmaz.</p></div></div></section>
+
+<section class="setup" id="setup"><div class="in"><div class="head"><h2 data-en="The trainer sets it up once">Koç bir kez kurar</h2><p data-en="No computer needed. Clients install nothing extra, they just scan a code.">Bilgisayar gerekmez. Danışan ayrıca bir şey kurmaz, yalnız kodu okutur.</p></div></div>
+  <ol class="rail" tabindex="0" aria-label="Kurulum adımları" data-en-label="Setup steps">
+    <li><img src="/img/setup-1.webp" width="640" height="1294" loading="lazy" alt=""><h3 data-en="Open the app">Uygulamayı aç</h3><p data-en="Tap “Trainer sign-in” on the first screen.">İlk ekranda “Koç girişi”ne dokun.</p></li>
+    <li><img src="/img/setup-2.webp" width="640" height="1294" loading="lazy" alt=""><h3 data-en="Sign in with Google">Google ile gir</h3><p data-en="This opens your own Convex account, where records are kept.">Kayıtların duracağı Convex hesabın açılır. Hesap senin olur.</p></li>
+    <li><img src="/img/setup-3.webp" width="640" height="1294" loading="lazy" alt=""><h3 data-en="Wait a moment">Biraz bekle</h3><p data-en="The database opens and the movements load by themselves.">Veritabanın açılır, hareketler kendiliğinden yüklenir.</p></li>
+    <li><img src="/img/setup-4.webp" width="640" height="1294" loading="lazy" alt=""><h3 data-en="Pick a name and colour">Adını ve rengini seç</h3><p data-en="That’s how your clients will see you.">Danışanların seni böyle görür.</p></li>
+    <li><img src="/img/setup-5.webp" width="640" height="1294" loading="lazy" alt=""><h3 data-en="Add your first client">İlk danışanını ekle</h3><p data-en="They scan the code with their phone. Once is enough.">Çıkan kodu telefonuyla okutsun. Bir kez yeter.</p></li>
+  </ol></section>
+</main>
+
+<footer id="end"><div class="over"><h2 data-en="Shall we move?">Hareket edelim mi?</h2><p data-en="On iPhone, iPad, Mac and Apple Watch">iPhone, iPad, Mac ve Apple Watch’ta</p></div><p class="fine"><span>Open Moves</span><span data-en="Open Moves does not diagnose or treat.">Open Moves teşhis koymaz, tedavi önermez.</span></p></footer>
+<script src="/atlas.js"></script>
+<script src="/screens.js"></script>
+<script src="/figure.js"></script>
+<script src="/site.js"></script>
+</body>
+</html>

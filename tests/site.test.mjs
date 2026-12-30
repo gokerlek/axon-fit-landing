@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { runInNewContext } from 'node:vm';
 import { buildSite } from '../scripts/build.mjs';
-import { APP_STORE_URL, renderPage } from '../src/page.mjs';
+import { renderPage } from '../src/page.mjs';
 import { findProgram, parseProgram, readMoves } from '../src/program.mjs';
 
 const html = renderPage({ origin: 'https://ornek.test' });
@@ -19,6 +19,10 @@ test('derlenen sayfa andığı bütün dosyaları içerir', async () => {
     const files = new Set([...built.matchAll(/(?:src|href|poster|data-src)="(\/[^"#]+)"/g)].map(match => match[1]));
     assert.ok(files.size > 10);
     for (const file of files) await stat(join(output, file));
+    // Betiklerin ve stil dosyalarının sonradan istediği dosyalar.
+    const later = (await Promise.all(['site.js', 'screens.js', 'figure.js', 'site.css', 'fonts/inter.css', 'program.css'].map(name => readFile(join(output, name), 'utf8')))).join('\n');
+    for (const [, file] of later.matchAll(/["'`(]\/?((?:img|data|fonts)\/[\w./-]+\.\w+)/g)) await stat(join(output, file));
+    for (const page of ['p/index.html', 'convex/index.html']) for (const [, file] of (await readFile(join(output, page), 'utf8')).matchAll(/(?:src|href)="(\/[^"#]+\.\w+)"/g)) await stat(join(output, file));
     assert.match(await readFile(join(output, 'robots.txt'), 'utf8'), /Sitemap:/);
     assert.match(await readFile(join(output, 'sitemap.xml'), 'utf8'), /<loc>[^<]+\/<\/loc>/);
   } finally { await rm(output, { recursive: true, force: true }); }
@@ -26,13 +30,16 @@ test('derlenen sayfa andığı bütün dosyaları içerir', async () => {
 
 test('sayfa içi bağlantılar var olan bölümlere gider', () => {
   for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) assert.match(html, new RegExp(`id="${id}"`), id);
-  assert.match(html, /id="kurulum"/);
+  assert.match(html, /id="setup"/);
 });
 
 test('ana mesaj ve bölümler yerinde', () => {
-  for (const phrase of ['Open Moves', 'Sinir sistemi', 'Derin kaslar', 'Ölçüm', 'Bugün bunu kaldırdım', 'Koç girişi', 'Convex', 'kare kod'])
+  for (const phrase of ['Open Moves', 'Derin kaslar', 'Apple Sağlık', 'Koç girişi', 'Convex', 'Danışan önerir', 'teşhis koymaz'])
     assert.ok(text.toLocaleLowerCase('tr').includes(phrase.toLocaleLowerCase('tr')), phrase);
-  assert.ok(text.includes('doğrudan ölçmez'), 'sinir sistemi için dürüst sınır');
+});
+
+test('her yazının İngilizcesi var', () => {
+  for (const [tag, words] of html.matchAll(/<(?:h1|h2|h3|p)\b[^>]*>([^<]*[a-zçğıöşü]{3}[^<]*)</g)) if (!/^(Open Moves|Deniz Aksoy|Bench press)$/.test(words.trim())) assert.match(tag, /data-en="/, words);
 });
 
 test('eski kurulumdan ve demodan iz kalmaz', () => {
@@ -40,10 +47,9 @@ test('eski kurulumdan ve demodan iz kalmaz', () => {
   assert.doesNotMatch(html, /<input[^>]+type="(?:password|text|email)"/);
 });
 
-test('App Store adresi yokken sahte indirme bağlantısı çıkmaz', () => {
-  if (APP_STORE_URL) assert.ok(html.includes(APP_STORE_URL));
-  else { assert.ok(text.includes('App Store’da yakında')); assert.doesNotMatch(html, /href="https:\/\/apps\.apple/); }
-  assert.ok(renderPage({ origin: 'https://ornek.test', appStore: 'https://apps.apple.com/x' }).includes('href="https://apps.apple.com/x"'));
+test('“yakında” ve sahte indirme bağlantısı yoktur', () => {
+  assert.doesNotMatch(text, /yakında|coming soon/i);
+  assert.doesNotMatch(html, /href="https:\/\/apps\.apple|\.dmg/);
 });
 
 test('resimlerin açıklaması ve ölçüsü, dış bağlantıların noreferrer’ı var', () => {
@@ -64,15 +70,6 @@ test('cihaz doğru tanınır; iPad kendini Mac diye tanıtsa da', async () => {
   assert.equal(await device('Mozilla/5.0 (iPhone; CPU iPhone OS 27_3 like Mac OS X)', 5), 'telefon');
   assert.equal(await device('Mozilla/5.0 (Windows NT 10.0; Win64; x64)', 10), 'oteki');
   assert.equal(await device('Mozilla/5.0 (Linux; Android 16; Pixel 10)', 5), 'oteki');
-});
-
-test('telefon ve tablete dosya değil App Store, yalnız Mac’e DMG verilir', () => {
-  const ready = renderPage({ origin: 'https://ornek.test', appStore: 'https://apps.apple.com/x', macApp: 'https://ornek.test/OpenMoves.dmg' });
-  const tags = [...ready.matchAll(/<(?:a|span)\b[^>]*data-icin="(\w+)"[^>]*>/g)];
-  assert.deepEqual(new Set(tags.map(tag => tag[1])), new Set(['telefon', 'mac', 'oteki']));
-  for (const [tag, target] of tags) assert.equal(/\.dmg"/.test(tag), target === 'mac', tag);
-  assert.doesNotMatch(html, /\.dmg/);
-  assert.ok(text.includes('Mac için yakında'));
 });
 
 test('koçun dönüş sayfası dışarıya bir şey göndermez, uygulama bu siteye bağlıdır', async () => {

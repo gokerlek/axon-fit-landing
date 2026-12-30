@@ -2,14 +2,15 @@
 
 Open Moves'un tanıtım ve kurulum sayfası. Tek sayfa, bağımlılığı yok.
 
-- `src/page.mjs`: metinler ve sayfa. Uygulama yayınlanınca App Store adresi `APP_STORE_URL`'ye yazılır; Mac DMG'sinin adresi `MAC_APP_URL`'ye; boşken "yakında" görünür.
-- `src/cihaz.js`: indirme yazısını cihaza göre seçer. iPhone ve iPad App Store'a, yalnız Mac DMG'ye gider.
+- `src/home.html`: ana sayfa ve metinleri. Türkçesi içinde, İngilizcesi `data-en` özniteliğinde.
+- `public/site.js`, `public/site.css`: kaydırma, bölümler ve görünüm. `public/figure.js`: WebGL ile çizilen üç boyutlu beden. `public/screens.js`: uygulama ekranlarının hareketli çizimi, örnek kişilerle. `public/atlas.js`: vücut haritası.
+- `public/data`: beden ve hareket verileri, sayfadaki kare kod (`qr.json`). `public/img`: ekranlar, kapaklar, kaldırma videoları.
+- `src/page.mjs`: ana sayfayı, `/convex` ve `/p` sayfalarını üretir. `src/program.css` bu ikisinin görünümüdür.
+- `src/cihaz.js`: `/p` sayfasında “Open Moves’da aç” düğmesini yalnız telefonda gösterir.
 - `public/.well-known` ve `/convex`: koç Convex'te izin verince telefondaki uygulamaya bu adresten döner.
 - `public/moves.txt`, `public/moves.json`: yapay zekanın okuduğu hareket listesi. Elle yazılmaz; uygulamada `MOVE_LIST_OUT=<bu depo>/public swift test --filter moveList` üretir. Menüde, haritada ve aramada yoktur.
 - `/p` (`src/program.mjs`, `src/program-page.mjs`): yapay zekanın verdiği program linkinin kare kodu. Program `#` sonrasında durur, siteye gelmez. `src/qrcode.mjs`: qrcode-generator 2.0.4 (MIT).
-- `src/site.css`, `src/site.js`: görünüm ve etkileşimler.
-- `src/kaslar.json`: uygulamadaki vücut haritasının çizimleri.
-- `public/ekran`: uygulamadan alınmış gerçek ekranlar. `public/film`: uygulamadaki kaldırma videoları.
+- `public/fonts`: Inter (OFL).
 
 Node.js 22 ya da yenisiyle:
 

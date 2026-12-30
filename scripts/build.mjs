@@ -16,7 +16,7 @@ export async function buildSite(output = join(root, 'dist')) {
   await writeFile(join(output, 'convex', 'index.html'), renderReturn());
   await mkdir(join(output, 'p'), { recursive: true });
   await writeFile(join(output, 'p', 'index.html'), renderProgram());
-  for (const file of ['site.css', 'site.js', 'cihaz.js', 'program.mjs', 'program-page.mjs', 'qrcode.mjs']) await copyFile(join(root, 'src', file), join(output, file));
+  for (const file of ['program.css', 'cihaz.js', 'program.mjs', 'program-page.mjs', 'qrcode.mjs']) await copyFile(join(root, 'src', file), join(output, file));
   await writeFile(join(output, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
   await writeFile(join(output, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${origin}/</loc></url></urlset>`);
 }

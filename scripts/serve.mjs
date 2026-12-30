@@ -14,7 +14,7 @@ createServer(async (request, response) => {
   try {
     const path = normalize(decodeURIComponent(new URL(request.url, 'http://x').pathname));
     if (path === '/') execFileSync(process.execPath, [build]);
-    const file = join(dist, path === '/' ? 'index.html' : path === '/p' ? 'p/index.html' : path), { size } = await stat(file);
+    const file = join(dist, path === '/' ? 'index.html' : path === '/p' || path === '/convex' ? `${path}/index.html` : path), { size } = await stat(file);
     const range = /^bytes=(\d+)-(\d*)$/.exec(request.headers.range ?? '');
     const start = range ? Number(range[1]) : 0, end = range?.[2] ? Math.min(Number(range[2]), size - 1) : size - 1;
     response.writeHead(range ? 206 : 200, { 'content-type': types[extname(file)] ?? 'text/plain', 'content-length': end - start + 1, 'accept-ranges': 'bytes', 'cache-control': 'no-store', ...(range ? { 'content-range': `bytes ${start}-${end}/${size}` } : {}) });
