@@ -29,3 +29,28 @@ html:not([data-cihaz="telefon"]) .program [data-yer="telefon"] { display: none; 
 .program dd b { color: var(--ink); font-weight: 500; }
 .program .not { margin-top: 28px; font-size: 1rem; color: var(--muted); }
 .program textarea { display: block; width: 100%; margin-top: 24px; padding: 14px 16px; border: 0; border-radius: var(--r); background: #fff; font: inherit; color: inherit; resize: vertical; }
+
+.ask fieldset { min-width: 0; margin: 32px 0 0; padding: 0; border: 0; }
+.ask legend, .ask .yazi b { padding: 0; font-weight: 600; }
+.secenekler { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.secenekler label { position: relative; cursor: pointer; }
+.secenekler input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.secenekler span { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 18px; border-radius: var(--r); background: #fff; font-size: 1rem; font-weight: 500; transition: background-color .16s, color .16s; }
+.secenekler input:checked + span { background: var(--ink); color: #fff; }
+.secenekler input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 3px; }
+.secenekler.days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+.secenekler.days span { padding: 0; font-variant-numeric: tabular-nums; }
+.program.ask fieldset .not { margin-top: 14px; }
+.ask .yazi { display: block; margin-top: 32px; }
+.program.ask .yazi textarea { margin-top: 12px; }
+.program.ask .yazi .not { display: block; margin-top: 8px; }
+.ask .dugme:disabled { opacity: .5; cursor: default; }
+.ask .durum { min-height: 1.55em; margin-top: 12px; font-weight: 500; }
+.program.ask form > .not { margin-top: 4px; }
+.ask details { margin-top: 28px; }
+.ask summary { min-height: 44px; padding-block: 8px; font-weight: 600; cursor: pointer; }
+.ask pre { max-height: 60vh; margin: 8px 0 0; padding: 18px; overflow: auto; border-radius: var(--r); background: #fff; font: 400 .9375rem/1.55 Inter, system-ui, sans-serif; white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) { .dugme, .secenekler span { transition: none; } }
+.program .sure { margin-top: 28px; }
+.program .sure b { display: block; font-weight: 700; }
+.program .sure p { margin-top: 4px; color: var(--muted); }

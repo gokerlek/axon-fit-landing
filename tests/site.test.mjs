@@ -5,8 +5,9 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { runInNewContext } from 'node:vm';
 import { buildSite } from '../scripts/build.mjs';
-import { renderPage, renderProgram, renderReturn } from '../src/page.mjs';
+import { renderAsk, renderPage, renderProgram, renderReturn } from '../src/page.mjs';
 import { findProgram, parseProgram, readMoves } from '../src/program.mjs';
+import { areas, buildPrompt, goals, levels } from '../src/ask.mjs';
 
 const html = renderPage({ origin: 'https://ornek.test' });
 const text = html.replace(/<(script|style|svg)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ');
@@ -22,7 +23,7 @@ test('derlenen sayfa andığı bütün dosyaları içerir', async () => {
     // Betiklerin ve stil dosyalarının sonradan istediği dosyalar.
     const later = (await Promise.all(['site.js', 'screens.js', 'figure.js', 'site.css', 'fonts/inter.css', 'program.css'].map(name => readFile(join(output, name), 'utf8')))).join('\n');
     for (const [, file] of later.matchAll(/["'`(]\/?((?:img|data|fonts)\/[\w./-]+\.\w+)/g)) await stat(join(output, file));
-    for (const page of ['p/index.html', 'convex/index.html']) for (const [, file] of (await readFile(join(output, page), 'utf8')).matchAll(/(?:src|href)="(\/[^"#]+\.\w+)"/g)) await stat(join(output, file));
+    for (const page of ['ask/index.html', 'p/index.html', 'convex/index.html']) for (const [, file] of (await readFile(join(output, page), 'utf8')).matchAll(/(?:src|href)="(\/[^"#]+\.\w+)"/g)) await stat(join(output, file));
     assert.match(await readFile(join(output, 'robots.txt'), 'utf8'), /Sitemap:/);
     assert.match(await readFile(join(output, 'sitemap.xml'), 'utf8'), /<loc>[^<]+\/<\/loc>/);
   } finally { await rm(output, { recursive: true, force: true }); }
@@ -93,7 +94,7 @@ test('program linki yazının içinden bulunur ve okunur', () => {
   const link = 'https://axon-fit.vercel.app/p#1~VO2-max~1:squat.3x8,+bench-press.10.8~0:treadmill.1x1800';
   for (const text of [link, `Hazır: [aç](${link}).`, `**${link}**`, `https://axon-fit.vercel.app/p#1~Eski~1:squat.1x1\n${link}\nKolay gelsin`]) assert.equal(findProgram(text), link.split('#')[1]);
   assert.deepEqual(parseProgram(findProgram(link)), { name: 'VO2 max', days: [{ weekday: 1, moves: [{ id: 'squat', sets: [8, 8, 8] }, { id: 'benchpress', sets: [10, 8] }] }, { weekday: 0, moves: [{ id: 'treadmill', sets: [1800] }] }] });
-  for (const bad of ['', '1', '1~Ad', '2~Ad~1:squat.3x8', '1~Ad~8:squat.3x8', '1~Ad~1:squat', '1~Ad~1:squat.0', '1~Ad~1:squat.3x8x2', '1~%ZZ~1:squat.3x8']) assert.equal(parseProgram(bad), null, bad);
+  for (const bad of ['', '1', '1~Ad', '3~Ad~1:squat.3x8', '2~Ad~w8', '1~Ad~8:squat.3x8', '1~Ad~1:squat', '1~Ad~1:squat.0', '1~Ad~1:squat.3x8x2', '1~%ZZ~1:squat.3x8']) assert.equal(parseProgram(bad), null, bad);
 });
 
 test('hareket listesi yayınlanır ama menüde, haritada ve aramada yoktur', async () => {
@@ -123,5 +124,29 @@ test('kare kodlar uygulamanın tanıdığı adresi taşır', async () => {
 
 test('her sayfa yeni simgeyi gösterir, tarayıcının kendiliğinden aradığı favicon.ico da vardır', async () => {
   await stat(new URL('../public/favicon.ico', import.meta.url));
-  for (const page of [html, renderProgram(), renderReturn()]) { assert.match(page, /href="\/open-moves-icon\.svg"/); assert.match(page, /href="\/favicon\.ico"/); assert.doesNotMatch(page, /simge/); }
+  for (const page of [html, renderAsk(), renderProgram(), renderReturn()]) { assert.match(page, /href="\/open-moves-icon\.svg"/); assert.match(page, /href="\/favicon\.ico"/); assert.doesNotMatch(page, /simge/); }
+});
+
+test('programın süresi ve hafta notları okunur, bozuk süre programı bozmaz', () => {
+  const day = '1:squat.3x8', of = rest => parseProgram(`2~Ad~${day}~${rest}`).span;
+  assert.deepEqual(of('w8~w4.Ayn%C4%B1-kiloyla-daha-%C3%A7ok-tekrar~w8.Yeniden-sor'), { weeks: 8, notes: [{ week: 4, text: 'Aynı kiloyla daha çok tekrar' }, { week: 8, text: 'Yeniden sor' }] });
+  assert.equal(of('w3.Bir~w5.Bes').weeks, 5); assert.deepEqual(of('w4~w9.Gec').notes, []); assert.equal(of(`w4~w3.${'a'.repeat(500)}`).notes[0].text.length, 90);
+  for (const bad of ['w0', 'w99', 'wx.Not', 'w', 'w4.-']) assert.equal(of(bad), undefined, bad);
+  assert.equal(parseProgram(`1~Ad~${day}`).span, undefined);
+});
+
+test('metin sayfası uygulamanın metnini kurar, seçilenleri hiçbir yere göndermez', async () => {
+  const read = name => readFile(new URL(`../${name}`, import.meta.url), 'utf8'), prompt = JSON.parse(await read('public/data/coach-prompt.json'));
+  for (const [language, fallback] of [['tr', { wish: 'Dengeli', level: 'belirtmedim' }], ['en', { wish: 'Balanced', level: 'not stated' }]]) {
+    const words = prompt[language], full = buildPrompt(words, { goalText: 'GOAL', note: ' $& {days} ', days: 4, level: 'new', painText: ['KNEE'], today: '2026-12-31', fallback });
+    assert.ok(full.startsWith(words.head)); assert.ok(full.includes('GOAL. $& {days}\n')); assert.ok(full.includes(words.levels.new)); assert.ok(full.includes(`## ${words.painTitle}\n- KNEE`));
+    assert.match(full, /: 4\n/); assert.ok(full.includes('2026-12-31')); assert.ok(parseProgram(findProgram(full)).span.weeks === 8);
+    const empty = buildPrompt(words, { today: '2026-12-31', fallback });
+    assert.ok(empty.includes(fallback.wish) && empty.includes(fallback.level) && !empty.includes(`## ${words.painTitle}`)); assert.doesNotMatch(empty, /\{(wish|days|level|today)\}|axon-fit/);
+  }
+  assert.deepEqual(levels.toSorted(), Object.keys(prompt.tr.levels).toSorted());
+  const page = await read('src/ask-page.mjs');
+  for (const id of [...goals, ...areas]) assert.equal(page.match(new RegExp(`\\b${id}: '`, 'g'))?.length, 2, id);
+  assert.deepEqual([...page.matchAll(/fetch\(([^)]*)\)/g)].map(match => match[1]), ["'/data/coach-prompt.json'"]);
+  assert.doesNotMatch(page, /localStorage|sessionStorage|cookie|sendBeacon|XMLHttp/); assert.doesNotMatch(renderAsk(), /https?:/); assert.match(html, /href="\/ask"/);
 });

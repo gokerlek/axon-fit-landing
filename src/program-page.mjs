@@ -8,11 +8,13 @@ const say = isTurkish ? {
   scan: 'Open Moves’da Program ekranını aç, “Program kodu okut”a dokun ve bu kodu okut.', open: 'Open Moves’da aç', reps: 'tekrar', set: 'set', min: 'dk', sec: 'sn',
   safe: 'Program bu linkin içinde. Siteye kaydedilmez.', unknown: 'Open Moves’da olmayan hareket var, uygulama bu programı almaz. Yapay zekandan listeden seçmesini iste.', code: 'Programın kare kodu',
   empty: 'Yapay zekanın verdiği linki yapıştır', emptyText: 'Kare kodu burada çıkar.', broken: 'Link eksik ya da bozuk', brokenText: 'Yapay zekandan linki yeniden iste ya da buraya yapıştır.', field: 'Program linki', make: 'Kare kodu göster', long: 'Bu program bir kare koda sığmıyor.',
+  weeks: n => `${n} haftalık plan`, week: n => `${n}. hafta`, guess: 'Bunlar yapay zekanın tahmini. Sende daha erken ya da geç olabilir.',
 } : {
   days: ['No fixed day', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], unnamed: 'Your program', perWeek: n => n === 1 ? 'One day a week' : `${n} days a week`,
   scan: 'In Open Moves, open Program, tap “Scan a program code” and scan this.', open: 'Open in Open Moves', reps: 'reps', set: 'sets', min: 'min', sec: 's',
   safe: 'The program lives in this link. The site doesn’t save it.', unknown: 'Open Moves doesn’t have one of these exercises, so the app won’t take this program. Ask your AI to pick from the list.', code: 'Program QR code',
   empty: 'Paste the link your AI gave you', emptyText: 'Its QR code shows up here.', broken: 'The link is incomplete or broken', brokenText: 'Ask your AI for it again, or paste it here.', field: 'Program link', make: 'Show the QR code', long: 'This program doesn’t fit in one QR code.',
+  weeks: n => `${n}-week plan`, week: n => `Week ${n}`, guess: 'These are your AI’s estimates. It may take you less or more time.',
 };
 /** Uygulamanın yazdığı adresle aynıdır (ProgramLink.site); sayfa hangi adresten açılırsa açılsın değişmez. Uygulama eski axon-fit.vercel.app linklerini de tanır. */
 const site = 'https://openmoves.vercel.app';
@@ -52,6 +54,7 @@ async function draw() {
   if (image) root.append(image); else add(root, 'p', say.long);
   add(root, 'a', say.open, { class: 'dugme', href: `openpt://p#${fragment}`, 'data-yer': 'telefon' });
   const warning = add(root, 'p', say.unknown, { class: 'uyari', role: 'alert', hidden: '' }), list = add(root, 'dl');
+  if (program.span) { const box = add(root, 'div', '', { class: 'sure' }); add(box, 'b', say.weeks(program.span.weeks)); for (const note of program.span.notes) add(box, 'p', `${say.week(note.week)}: ${note.text}`); if (program.span.notes.length) add(box, 'p', say.guess); }
   const fill = () => {
     list.replaceChildren();
     for (const day of program.days) { const box = add(list, 'div'); add(box, 'dt', say.days[day.weekday]); for (const move of day.moves) { const line = add(box, 'dd'); add(line, 'b', moves?.get(move.id)?.name ?? move.id); line.append(` ${sets(move.sets, moves?.get(move.id))}`); } }

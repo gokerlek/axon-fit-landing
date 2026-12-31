@@ -1,633 +1,643 @@
-Open Moves exercise list, version 1. 624 exercises, one per line.
-Columns: id | name | what the number counts | equipment | main muscles | usual range per set
+Open Moves exercise list, version 2. 624 exercises, one per line.
+Columns: id | name | what the number counts | equipment | main muscles | usual range per set | tags
 Use the id exactly as written. Descriptions and form cues: https://openmoves.vercel.app/moves.json
 
-Program link: https://openmoves.vercel.app/p#1~Name~DAY~DAY
+Tags, in this order; what is not written is the usual case (both sides together, regular level):
+- what it is for: strength, mobility, control (preparation and corrective), power, cardio, release (foam roller), breathing, balance
+- closed = hand or foot is fixed and the body moves, open = the body is fixed and the hand or foot moves
+- multi-joint or single-joint
+- free-path = you guide the weight, guided-path = cable or band, fixed-path = the machine draws the line
+- one-sided or alternating
+- starter = suits a beginner, advanced = not for a beginner
+- for: = the movement limitation it helps with, not pain; do not pick from these for a painful area: ankle, hipFront (tight front of hip), hipTurn (hip rotation), hamstring, hinge (bending from the hips), upperBack (upper back rotation and extension), shoulder, trunk, kneeControl, balance, neck, breathing
+
+Program link: https://openmoves.vercel.app/p#2~Name~DAY~DAY~w8~w4.Note
 DAY is weekday:exercise,exercise with 1 = Monday ... 7 = Sunday, 0 = no fixed day.
 exercise is id.SETSxNUMBER (squat.3x8) or one number per set (squat.10.8.6). NUMBER is reps or seconds, see the third column.
+The days are one week, repeated every week. w8 = the program lasts 8 weeks, w4.Note-with-dashes = what to expect by the end of week 4. Both are optional.
 + before an exercise pairs it with the one before it as a superset.
 Limits: 7 days, 30 exercises a day, 10 sets, 100 reps, 3600 seconds. No weights: the app fills them in.
-squat | Squat | reps | Olympic bar | Quads, glutes | 6-10
-goblet | Goblet squat | reps | Dumbbells | Quads, glutes | 6-10
-legpress | Leg press | reps | Leg press | Quads, glutes | 6-10
-hacksquat | Hack squat | reps | Hack squat | Quads | 6-10
-lunge | Lunge | reps | Dumbbells | Quads, glutes | 6-10
-bulgariansplitsquat | Bulgarian split squat | reps | Dumbbells | Quads, glutes | 6-10
-legcurl | Leg curl | reps | Leg curl | Hamstrings | 10-15
-benchpress | Bench press | reps | Olympic bar | Chest | 6-10
-dumbbellpress | Dumbbell press | reps | Dumbbells | Chest | 6-10
-chestpress | Chest press | reps | Chest press | Chest | 6-10
-cablefly | Cable fly | reps | Cable | Chest | 10-15
-pushup | Push-up | reps | No equipment | Chest | 6-12
-latpulldown | Lat pulldown | reps | Lat pulldown | Back | 6-10
-seatedrow | Seated row | reps | Seated row | Back | 6-10
-cablerow | Cable row | reps | Cable | Back | 6-10
-dumbbellrow | Dumbbell row | reps | Dumbbells | Back | 6-10
-pullup | Pull-up | reps | Pull-up bar | Back | 6-12
-shoulderpress | Shoulder press | reps | Dumbbells | Front shoulders | 6-10
-facepull | Face pull | reps | Cable | Rear shoulders, mid back | 10-15
-bicepscurl | Biceps curl | reps | Dumbbells | Biceps | 10-15
-tricepspushdown | Triceps pushdown | reps | Cable | Triceps | 10-15
-plank | Plank | seconds | No equipment | Abs | 30-60
-sideplank | Side plank | seconds | No equipment | Obliques, abs | 30-60
-deadbug | Dead bug | reps | No equipment | Abs | 8-15
-openbook | Open book | reps | No equipment | Chest, upper back | 8
-tbarrow | T-bar row | reps | T-bar | Back, mid back | 6-10
-kettlebellswing | Kettlebell swing | reps | Kettlebell | Glutes | 6-10
-bandpullapart | Band pull-apart | reps | Resistance band | Rear shoulders | 12-20
-openbookwall | Wall open book | reps | Wall | Upper back | 8
-openbookband | Banded open book | reps | Resistance band | Upper back | 8
-openbookkneelingband | Half-kneeling banded open book | reps | Resistance band | Upper back | 8
-reversegriplatpulldown | Reverse-grip lat pulldown | reps | Lat pulldown | Back | 6-10
-behindnecklatpulldown | Behind-the-neck pulldown | reps | Lat pulldown | Back | 6-10
-assistedpullup | Assisted pull-up | reps | Assisted pull-up machine | Back | 6-12
-catcow | Cat-camel | reps | No equipment | Lower back | 10
-birddog | Bird dog | reps | No equipment | Lower back, glutes | 10
-glutebridge | Glute bridge | reps | No equipment | Glutes | 6-12
-childspose | Child's pose | seconds | No equipment | Lower back | 30-60
-inclinedumbbellpress | Incline dumbbell press | reps | Dumbbells | Chest | 6-10
-dumbbellfly | Flat dumbbell fly | reps | Dumbbells | Chest | 10-15
-dips | Parallel bar dips | reps | Parallel bars | Triceps | 6-12
-overheadpress | Standing barbell overhead press | reps | Olympic bar | Shoulders | 6-10
-lateralraise | Dumbbell lateral raise | reps | Dumbbells | Shoulders | 10-15
-barbellrow | Barbell bent-over row | reps | Olympic bar | Back | 6-10
-deadlift | Deadlift | reps | Olympic bar | Lower back, glutes, hamstrings | 6-10
-romaniandeadlift | Romanian deadlift | reps | Olympic bar | Hamstrings | 6-10
-hipthrust | Barbell hip thrust | reps | Olympic bar | Glutes | 6-10
-legextension | Leg extension | reps | Leg extension machine | Quads | 10-15
-standingcalfraise | Standing calf raise | reps | Standing calf raise machine | Calves | 10-15
-barbellcurl | Barbell biceps curl | reps | Olympic bar | Biceps | 10-15
-inclinedumbbellcurl | Incline dumbbell curl | reps | Dumbbells | Biceps | 10-15
-hammercurl | Hammer curl | reps | Dumbbells | Biceps | 10-15
-overheadtricepsextension | Seated dumbbell triceps extension | reps | Dumbbells | Triceps | 10-15
-hanginglegraise | Hanging leg raise | reps | Pull-up bar | Abs | 8-15
-farmerswalk | Farmer's walk | seconds | Dumbbells | Forearms | 30-60
-rowingmachine | Rowing machine | seconds | Rowing machine | Heart | 300-600
-stationarybike | Stationary bike | seconds | Stationary bike | Heart | 300-600
-doorwaystretch | Doorway chest stretch | seconds | Doorway | Chest | 30-60
-pecdeck | Pec deck (Butterfly) | reps | Pec deck | Chest | 10-15
-smithbenchpress | Smith machine bench press | reps | Smith machine | Chest | 6-10
-machineshoulderpress | Machine shoulder press | reps | Shoulder press machine | Shoulders | 6-10
-machinelateralraise | Machine lateral raise | reps | Lateral raise machine | Shoulders | 10-15
-cablelateralraise | Cable lateral raise | reps | Cable | Shoulders | 10-15
-reversepecdeck | Reverse pec deck | reps | Pec deck | Shoulders | 10-15
-straightarmpulldown | Cable straight-arm pulldown | reps | Cable | Back | 10-15
-backextension | Back extension | reps | Hyperextension bench | Lower back | 6-12
-machinepreachercurl | Machine preacher curl | reps | Preacher curl machine | Biceps | 10-15
-cablecurl | Cable biceps curl | reps | Cable | Biceps | 10-15
-machinetricepsextension | Machine triceps extension | reps | Triceps machine | Triceps | 10-15
-overheadcableextension | Cable overhead triceps extension | reps | Cable | Triceps | 10-15
-smithsquat | Smith machine squat | reps | Smith machine | Glutes, quads | 6-10
-seatedlegcurl | Seated leg curl | reps | Seated leg curl machine | Hamstrings | 10-15
-hipabduction | Machine hip abduction (Abductor) | reps | Abductor machine | Glutes | 10-15
-hipadduction | Machine hip adduction (Adductor) | reps | Adductor machine | Inner thighs | 10-15
-hipthrustmachine | Machine hip thrust | reps | Hip thrust machine | Glutes | 6-10
-glutekickback | Machine glute kickback | reps | Glute kickback machine | Glutes | 10-15
-abdominalcrunch | Machine crunch | reps | Crunch machine | Abs | 10-15
-torsorotation | Machine torso rotation | reps | Rotary torso machine | Abs | 10-15
-woodchop | Cable woodchop | reps | Cable | Abs | 6-10
-treadmill | Treadmill | seconds | Treadmill | Heart | 300-600
-elliptical | Elliptical | seconds | Elliptical | Heart | 300-600
-stairclimber | Stepmill (Stair climber) | seconds | Stepmill | Heart | 300-600
-airbike | Air bike sprint | seconds | Air bike | Quads | 20-45
-chairsquat | Assisted chair squat | reps | Chair | Glutes, quads | 6-12
-gobletboxsquat | Goblet box squat | reps | Dumbbells | Glutes, quads | 6-10
-spanishsquat | Spanish squat (Banded) | seconds | Resistance band | Quads | 30-60
-floorpress | Neutral-grip dumbbell floor press | reps | Dumbbells | Chest | 6-10
-landminepress | Landmine press | reps | Olympic bar | Shoulders | 6-10
-uprightrow | Upright row (Close grip) | reps | Olympic bar | Shoulders | 6-10
-chestsupportedrow | Chest-supported row | reps | Dumbbells | Back | 6-10
-mcgillcurlup | McGill curl-up | seconds | No equipment | Abs | 30-60
-pallofpress | Pallof press | seconds | Cable | Abs | 30-60
-suitcasecarry | Suitcase carry | seconds | Dumbbells | Lower back, abs | 30-60
-russiantwist | Weighted russian twist | reps | Dumbbells | Abs | 10-15
-alternatingdumbbellpress | Alternating dumbbell press | reps | Dumbbells | Chest | 6-10
-neutralgripdumbbellpress | Neutral-grip dumbbell press | reps | Dumbbells | Chest | 6-10
-singlearmdumbbellpress | Single-arm dumbbell press | reps | Dumbbells | Chest | 6-10
-squeezepress | Squeeze press | reps | Dumbbells | Chest | 6-10
-inclinealternatingdumbbellpress | Incline alternating dumbbell press | reps | Dumbbells | Chest | 6-10
-inclineneutralgripdumbbellpress | Incline neutral-grip dumbbell press | reps | Dumbbells | Chest | 6-10
-lowinclinedumbbellpress | Low-incline dumbbell press | reps | Dumbbells | Chest | 6-10
-inclinebarbellpress | Incline barbell press | reps | Olympic bar | Chest | 6-10
-closegripbenchpress | Close-grip bench press | reps | Olympic bar | Triceps | 6-10
-widegripbenchpress | Wide-grip bench press | reps | Olympic bar | Chest | 6-10
-frontsquat | Front squat | reps | Olympic bar | Glutes, quads | 6-10
-bodyweightsquat | Bodyweight squat | reps | No equipment | Glutes, quads | 6-12
-dumbbellsquat | Dumbbell squat | reps | Dumbbells | Glutes, quads | 6-10
-sumosquat | Dumbbell sumo squat | reps | Dumbbells | Glutes, inner thighs | 6-10
-sumogobletsquat | Sumo goblet squat | reps | Dumbbells | Glutes, inner thighs | 6-10
-wallsit | Wall sit | seconds | No equipment | Quads | 30-60
-dumbbellromaniandeadlift | Dumbbell romanian deadlift | reps | Dumbbells | Hamstrings | 6-10
-snatchgripromaniandeadlift | Snatch-grip romanian deadlift | reps | Olympic bar | Hamstrings | 6-10
-stifflegdeadlift | Stiff-leg deadlift | reps | Olympic bar | Hamstrings | 6-10
-dumbbellstifflegdeadlift | Dumbbell stiff-leg deadlift | reps | Dumbbells | Hamstrings | 6-10
-alternatingdumbbellcurl | Alternating dumbbell curl | reps | Dumbbells | Biceps | 10-15
-seateddumbbellcurl | Seated dumbbell curl | reps | Dumbbells | Biceps | 10-15
-seatedalternatingdumbbellcurl | Seated alternating dumbbell curl | reps | Dumbbells | Biceps | 10-15
-singlearmdumbbellcurl | Single-arm dumbbell curl | reps | Dumbbells | Biceps | 10-15
-alternatinghammercurl | Alternating hammer curl | reps | Dumbbells | Biceps | 10-15
-seatedhammercurl | Seated hammer curl | reps | Dumbbells | Biceps | 10-15
-inclinehammercurl | Incline hammer curl | reps | Dumbbells | Biceps | 10-15
-closegripbarbellcurl | Close-grip barbell curl | reps | Olympic bar | Biceps | 10-15
-widegripbarbellcurl | Wide-grip barbell curl | reps | Olympic bar | Biceps | 10-15
-reversecurl | Reverse barbell curl | reps | Olympic bar | Forearms | 10-15
-reversedumbbellcurl | Reverse dumbbell curl | reps | Dumbbells | Forearms | 10-15
-frontraise | Dumbbell front raise | reps | Dumbbells | Shoulders | 10-15
-alternatingfrontraise | Alternating front raise | reps | Dumbbells | Shoulders | 10-15
-seatedfrontraise | Seated front raise | reps | Dumbbells | Shoulders | 10-15
-seatedlateralraise | Seated lateral raise | reps | Dumbbells | Shoulders | 10-15
-singlearmlateralraise | Single-arm lateral raise | reps | Dumbbells | Shoulders | 10-15
-reversefly | Dumbbell reverse fly | reps | Dumbbells | Shoulders | 10-15
-superman | Superman | reps | No equipment | Lower back, glutes | 6-12
-donkeykick | Donkey kick | reps | No equipment | Glutes | 8-15
-cablekickback | Cable kickback | reps | Cable | Glutes | 10-15
-cablehipabduction | Cable hip abduction | reps | Cable | Glutes | 10-15
-deadbuglegs | Dead bug, legs only | reps | No equipment | Abs | 8-15
-deadbugarms | Dead bug, arms only | reps | No equipment | Abs | 8-15
-deadbugheeltap | Dead bug heel tap | reps | No equipment | Abs | 8-15
-deadbugpress | Dead bug hand-to-knee press | reps | No equipment | Abs | 8-15
-hipflexorstretch | Half-kneeling hip flexor stretch | seconds | No equipment | Inner thighs | 30-60
-hipflexorkneeout | Half-kneeling hip flexor stretch, knee out | seconds | No equipment | Inner thighs | 30-60
-hipflexorkneein | Half-kneeling hip flexor stretch, knee in | seconds | No equipment | Glutes, inner thighs | 30-60
-wallslide | Wall slide | reps | No equipment | Back, abs | 12-20
-foamrollerwallslide | Foam roller wall slide | reps | Foam roller | Abs | 12-20
-legpress30 | 30-degree leg press | reps | Leg press | Glutes, quads | 6-10
-legpresshigh | High-foot leg press | reps | Leg press | Glutes, quads | 6-10
-legpresslow | Low-foot leg press | reps | Leg press | Quads | 6-10
-legpresswide | Wide-stance leg press | reps | Leg press | Glutes, quads, inner thighs | 6-10
-legpressnarrow | Narrow-stance leg press | reps | Leg press | Quads | 6-10
-singlelegpress | Single-leg press | reps | Leg press | Glutes, quads | 6-10
-calfpress | Leg press calf press | reps | Leg press | Calves | 10-15
-hacksquatnarrow | Narrow-stance hack squat | reps | Hack squat | Quads | 6-10
-hacksquatwide | High wide hack squat | reps | Hack squat | Glutes, quads | 6-10
-singlelegextension | Single-leg extension | reps | Leg extension machine | Quads | 10-15
-singlelegcurl | Single-leg lying curl | reps | Leg curl | Hamstrings | 10-15
-singlelegseatedcurl | Single-leg seated curl | reps | Seated leg curl machine | Hamstrings | 10-15
-leaninghipabduction | Leaning hip abduction | reps | Abductor machine | Glutes | 10-15
-singleleghipthrustmachine | Single-leg machine hip thrust | reps | Hip thrust machine | Glutes | 6-10
-singlelegcalfraise | Single-leg calf raise | reps | Standing calf raise machine | Calves | 10-15
-toesoutcalfraise | Toes-out calf raise | reps | Standing calf raise machine | Calves | 10-15
-toesincalfraise | Toes-in calf raise | reps | Standing calf raise machine | Calves | 10-15
-weightedbackextension | Weighted back extension | reps | Hyperextension bench | Lower back | 6-10
-glutebackextension | Glute-focused back extension | reps | Hyperextension bench | Glutes | 6-12
-singlelegbackextension | Single-leg back extension | reps | Hyperextension bench | Glutes, hamstrings | 6-12
-narrowchestpress | Narrow-grip chest press | reps | Chest press | Chest, triceps | 6-10
-neutralchestpress | Neutral-grip chest press | reps | Chest press | Chest | 6-10
-singlearmchestpress | Single-arm chest press | reps | Chest press | Chest | 6-10
-singlearmpecdeck | Single-arm pec deck | reps | Pec deck | Chest | 10-15
-neutralmachineshoulderpress | Neutral-grip machine shoulder press | reps | Shoulder press machine | Shoulders | 6-10
-singlearmmachineshoulderpress | Single-arm machine shoulder press | reps | Shoulder press machine | Shoulders | 6-10
-singlearmmachinelateralraise | Single-arm machine lateral raise | reps | Lateral raise machine | Shoulders | 10-15
-closegriplatpulldown | Close-grip lat pulldown | reps | Lat pulldown | Back | 6-10
-singlearmlatpulldown | Single-arm lat pulldown | reps | Lat pulldown | Back | 6-10
-widecablerow | Wide-grip cable row | reps | Cable | Back | 6-10
-underhandcablerow | Underhand cable row | reps | Cable | Back | 6-10
-ropecablerow | Rope cable row | reps | Cable | Back | 6-10
-singlearmcablerow | Single-arm cable row | reps | Cable | Back | 6-10
-singlearmseatedrow | Single-arm seated row | reps | Seated row | Back | 6-10
-widetbarrow | Wide-grip t-bar row | reps | T-bar | Back | 6-10
-singlearmpreachermachine | Single-arm machine preacher curl | reps | Preacher curl machine | Biceps | 10-15
-shortbarlatpulldown | Straight-bar lat pulldown | reps | Lat pulldown | Back | 6-10
-ropelatpulldown | Rope lat pulldown | reps | Lat pulldown | Back | 6-10
-neutralwidelatpulldown | Wide neutral-grip lat pulldown | reps | Lat pulldown | Back | 6-10
-mediumneutrallatpulldown | Medium neutral-grip lat pulldown | reps | Lat pulldown | Back | 6-10
-magwidelatpulldown | Wide mag-grip lat pulldown | reps | Lat pulldown | Back | 6-10
-magmediumlatpulldown | Medium mag-grip lat pulldown | reps | Lat pulldown | Back | 6-10
-magcloselatpulldown | Close mag-grip lat pulldown | reps | Lat pulldown | Back | 6-10
-magunderlatpulldown | Close underhand MAG lat pulldown | reps | Lat pulldown | Back | 6-10
-twohandlelatpulldown | Two-handle lat pulldown | reps | Lat pulldown | Back | 6-10
-shortbarcablerow | Straight-bar cable row | reps | Cable | Back | 6-10
-twohandlecablerow | Two-handle cable row | reps | Cable | Back | 6-10
-magmediumcablerow | Medium mag-grip cable row | reps | Cable | Back | 6-10
-magwidecablerow | Wide mag-grip cable row | reps | Cable | Back | 6-10
-ropestraightarmpulldown | Rope straight-arm pulldown | reps | Cable | Back | 10-15
-straightbarpushdown | Straight-bar pushdown | reps | Cable | Triceps | 10-15
-ezbarpushdown | EZ-bar pushdown | reps | Cable | Triceps | 10-15
-vbarpushdown | V-bar pushdown | reps | Cable | Triceps | 10-15
-reversegrippushdown | Reverse-grip pushdown | reps | Cable | Triceps | 10-15
-singlearmpushdown | Single-arm pushdown | reps | Cable | Triceps | 10-15
-ropecablecurl | Rope hammer curl | reps | Cable | Biceps | 10-15
-ezbarcablecurl | EZ-bar cable curl | reps | Cable | Biceps | 10-15
-singlearmcablecurl | Single-arm cable curl | reps | Cable | Biceps | 10-15
-couchstretch | Couch stretch | seconds | No equipment | Quads | 30-60
-standingquadstretch | Standing quad stretch | seconds | No equipment | Quads | 30-60
-standinghamstringstretch | Standing hamstring stretch | seconds | No equipment | Hamstrings | 30-60
-seatedforwardfold | Seated forward fold | seconds | No equipment | Hamstrings | 30-60
-butterflystretch | Butterfly stretch | seconds | No equipment | Inner thighs | 30-60
-pigeonstretch | Pigeon stretch | seconds | No equipment | Glutes | 30-60
-ninetyninetystretch | 90/90 hip stretch | seconds | No equipment | Glutes | 30-60
-ninetyninetyliftoff | 90/90 rear foot lift-off | reps | No equipment | Glutes | 12-20
-figurefourstretch | Figure-four stretch | seconds | No equipment | Glutes | 30-60
-wallcalfstretch | Wall calf stretch | seconds | No equipment | Calves | 30-60
-wallsoleusstretch | Bent-knee calf stretch | seconds | No equipment | Calves | 30-60
-ankledorsiflexion | Kneeling ankle mobilization | reps | No equipment | Calves | 12-20
-deepsquathold | Deep squat hold | seconds | No equipment | Glutes, inner thighs | 30-60
-frogstretch | Frog stretch | seconds | No equipment | Inner thighs | 30-60
-downwarddog | Downward dog | seconds | No equipment | Hamstrings, calves | 30-60
-worldsgreatest | World's greatest stretch | reps | No equipment | Back, inner thighs | 12-20
-kneelinglatstretch | Kneeling lat stretch | seconds | No equipment | Back | 30-60
-overheadtricepsstretch | Overhead triceps stretch | seconds | No equipment | Triceps | 30-60
-crossbodyshoulderstretch | Cross-body shoulder stretch | seconds | No equipment | Shoulders | 30-60
-neckstretch | Side neck stretch | seconds | No equipment | Heart | 30-60
-neckrotation | Neck rotation | reps | No equipment | Heart | 12-20
-chintuck | Chin tuck | reps | No equipment | Heart | 12-20
-cobrastretch | Cobra stretch | seconds | No equipment | Abs | 30-60
-sphinxstretch | Sphinx stretch | seconds | No equipment | Abs | 30-60
-supinetwist | Supine spinal twist | reps | No equipment | Abs | 12-20
-threadtheneedle | Thread the needle | reps | No equipment | Shoulders, back | 12-20
-quadrupedrocking | Quadruped rocking | reps | No equipment | Glutes | 12-20
-scapularcircles | Quadruped scapular push | reps | No equipment | Abs | 12-20
-legswingfront | Front-to-back leg swing | reps | No equipment | Hamstrings, inner thighs | 12-20
-legswingside | Side-to-side leg swing | reps | No equipment | Glutes, inner thighs | 12-20
-armcircles | Arm circles | reps | No equipment | Shoulders | 12-20
-wallangel | Wall angel | reps | No equipment | Back | 12-20
-dowelhinge | Dowel hip hinge | reps | Stick | Glutes, hamstrings | 12-20
-lateralbandwalk | Lateral band walk | reps | Resistance band | Glutes | 12-20
-bridgemarch | Bridge march | reps | No equipment | Glutes | 12-20
-clockreach | Single-leg clock reach | reps | No equipment | Glutes | 12-20
-clamshell | Clamshell | reps | No equipment | Glutes | 12-20
-shouldercar | Shoulder CAR | reps | No equipment | Shoulders | 12-20
-hipcar | Standing hip CAR | reps | No equipment | Glutes, inner thighs | 12-20
-quadrupedhipcar | Quadruped hip CAR | reps | No equipment | Glutes | 12-20
-kneecar | Knee CAR | reps | No equipment | Quads, hamstrings | 12-20
-anklecar | Ankle CAR | reps | No equipment | Calves | 12-20
-wristcar | Wrist CAR | reps | No equipment | Forearms | 12-20
-elbowcar | Elbow CAR | reps | No equipment | Biceps, triceps | 12-20
-neckcar | Neck CAR | reps | No equipment | Heart | 12-20
-thoraciccar | Thoracic CAR | reps | No equipment | Back, abs | 12-20
-segmentalcatcow | Segmental cat-cow | reps | No equipment | Lower back | 12-20
-jeffersoncurl | Jefferson curl | reps | Dumbbells | Lower back, hamstrings | 12-20
-crocodilebreathing | Crocodile breathing | seconds | No equipment | Abs | 30-60
-ninetyninetybreathing | 90/90 wall breathing | seconds | No equipment | Abs | 30-60
-rockbackbreathing | Rockback breathing | seconds | No equipment | Back | 30-60
-beasthold | Bear hold | seconds | No equipment | Abs | 30-60
-beastcrawl | Bear crawl | seconds | No equipment | Shoulders, abs | 20-45
-handkneecrawl | Hand-knee crawl | seconds | No equipment | Abs | 20-40
-loadedbeast | Loaded beast to plank | reps | No equipment | Shoulders, quads | 8-15
-crabwalk | Crab walk | seconds | No equipment | Triceps, glutes | 20-45
-crabreach | Crab reach | reps | No equipment | Back, glutes | 12-20
-sidekickthrough | Side kick-through | reps | No equipment | Abs | 10-20
-apereach | Deep squat reach | reps | No equipment | Back, inner thighs | 12-20
-inchworm | Inchworm | reps | No equipment | Abs, hamstrings | 12-20
-segmentalroll | Lower-body segmental roll | reps | No equipment | Abs | 12-20
-eggroll | Egg roll | reps | No equipment | Abs | 12-20
-singlelegbalance | Single-leg balance | seconds | No equipment | Glutes | 20-40
-tandemwalk | Tandem walk | seconds | No equipment | Glutes, calves | 20-40
-toewalk | Toe walk | seconds | No equipment | Calves | 20-40
-bodyweightcalfraise | Bodyweight calf raise | reps | No equipment | Calves | 8-15
-singlelegbodycalfraise | Single-leg bodyweight calf raise | reps | No equipment | Calves | 8-15
-tibialisraise | Wall tibialis raise | reps | No equipment | Calves | 8-15
-contractrelaxhamstring | Strap hamstring stretch | seconds | No equipment | Hamstrings | 30-60
-rnthinge | Banded hip hinge | reps | Stick | Glutes, hamstrings | 12-20
-rntsplitsquat | Band-resisted split squat | reps | Resistance band | Glutes, quads | 6-12
-splitsquat | Split squat | reps | No equipment | Glutes, quads | 6-12
-atgsplitsquat | ATG split squat | reps | No equipment | Quads | 6-12
-forwardlunge | Forward lunge | reps | No equipment | Glutes, quads | 6-12
-reverselunge | Reverse lunge | reps | No equipment | Glutes, quads | 6-12
-walkinglunge | Walking lunge | reps | No equipment | Glutes, quads | 6-12
-lateralsquatlunge | Lateral lunge | reps | No equipment | Glutes, quads, inner thighs | 6-12
-curtsylunge | Curtsy lunge | reps | No equipment | Glutes | 6-12
-cossacksquat | Cossack squat | reps | No equipment | Quads, inner thighs | 6-12
-pistolsquat | Pistol squat | reps | No equipment | Glutes, quads | 6-12
-shrimpsquat | Shrimp squat | reps | No equipment | Glutes, quads | 6-12
-singlelegglutebridge | Single-leg glute bridge | reps | No equipment | Glutes | 6-12
-bodyweighthipthrust | Bodyweight hip thrust | reps | No equipment | Glutes | 6-12
-firehydrant | Fire hydrant | reps | No equipment | Glutes | 8-15
-sidelyinglegraise | Side-lying leg raise | reps | No equipment | Glutes | 8-15
-kneepushup | Knee push-up | reps | No equipment | Chest | 6-12
-inclinepushup | Incline push-up | reps | No equipment | Chest | 6-12
-declinepushup | Decline push-up | reps | No equipment | Chest | 6-12
-diamondpushup | Diamond push-up | reps | No equipment | Triceps | 6-12
-widepushup | Wide push-up | reps | No equipment | Chest | 6-12
-pikepushup | Pike push-up | reps | No equipment | Shoulders | 6-12
-archerpushup | Archer push-up | reps | No equipment | Chest | 6-12
-handstandpushup | Handstand push-up | reps | No equipment | Shoulders, triceps | 6-12
-crunch | Crunch | reps | No equipment | Abs | 8-15
-situp | Sit-Up | reps | No equipment | Abs | 8-15
-reversecrunch | Reverse crunch | reps | No equipment | Abs | 8-15
-bicyclecrunch | Bicycle crunch | reps | No equipment | Abs | 8-15
-leglowering | Lying leg raise | reps | No equipment | Abs | 8-15
-flutterkick | Flutter kick | seconds | No equipment | Abs | 30-60
-vup | V-Up | reps | No equipment | Abs | 8-15
-hollowhold | Hollow hold | seconds | No equipment | Abs | 30-60
-heeltouch | Heel touch | reps | No equipment | Abs | 8-15
-copenhagenplank | Copenhagen plank | seconds | No equipment | Abs, inner thighs | 30-60
-plankshouldertap | Plank shoulder tap | reps | No equipment | Abs | 8-15
-mountainclimber | Mountain climber | seconds | No equipment | Abs | 20-45
-squatjump | Squat jump | reps | No equipment | Glutes, quads | 10-20
-tuckjump | Tuck jump | reps | No equipment | Glutes, quads | 10-20
-lungejump | Jumping lunge | reps | No equipment | Glutes, quads | 10-20
-broadjump | Broad jump | reps | No equipment | Glutes, quads | 10-20
-skaterjump | Skater jump | reps | No equipment | Glutes, quads | 10-20
-jumpingjack | Jumping jack | seconds | No equipment | Heart | 20-45
-highknees | High knees | seconds | No equipment | Heart | 20-45
-skipping | A-Skip | seconds | No equipment | Heart | 20-40
-burpee | Burpee | reps | No equipment | Heart | 10-20
-cablefrontraise | Cable front raise | reps | Cable | Shoulders | 10-15
-standingcablerow | Standing single-arm cable row | reps | Cable | Back | 6-10
-cablereardelt | Cable rear delt fly | reps | Cable | Shoulders | 10-15
-cableuprightrow | Cable upright row | reps | Cable | Shoulders, back | 6-10
-cablecrunch | Kneeling cable crunch | reps | Cable | Abs | 10-15
-woodchoplow | Low-to-high woodchop | reps | Cable | Abs | 6-10
-woodchopside | Horizontal woodchop | reps | Cable | Abs | 6-10
-halfkneelingchop | Half-kneeling chop | reps | Cable | Abs | 6-10
-halfkneelinglift | Half-kneeling lift | reps | Cable | Abs, glutes | 6-10
-cablepullthrough | Cable pull-through | reps | Cable | Glutes, hamstrings | 6-10
-cablehipadduction | Cable hip adduction | reps | Cable | Inner thighs | 10-15
-cableexternalrotation | Cable external rotation | reps | Cable | Shoulders | 10-15
-cableinternalrotation | Cable internal rotation | reps | Cable | Shoulders | 10-15
-cablesquat | Cable squat | reps | Cable | Glutes, quads | 6-10
-cableshrug | Cable shrug | reps | Cable | Back | 10-15
-lyingcablecurl | Lying cable curl | reps | Cable | Biceps | 10-15
-cableflyhigh | High-to-low cable fly | reps | Cable | Chest | 10-15
-cableflylow | Low-to-high cable fly | reps | Cable | Chest | 10-15
-cablepress | Standing cable press | reps | Cable | Chest | 6-10
-singlearmcablepress | Single-arm cable press | reps | Cable | Chest, abs | 6-10
-bayesiancurl | Bayesian curl | reps | Cable | Biceps | 10-15
-cablelunge | Cable reverse lunge | reps | Cable | Glutes, quads | 6-10
-cableshoulderpress | Cable shoulder press | reps | Cable | Shoulders | 6-10
-cabledoublebiceps | High cable curl | reps | Cable | Biceps | 10-15
-cableyraise | Cable y raise | reps | Cable | Shoulders, back | 10-15
-steprow | Cable step and row | reps | Cable | Back, glutes | 6-10
-steppress | Cable step and press | reps | Cable | Chest, quads | 6-10
-cablereversesquat | Cable reverse squat | reps | Cable | Inner thighs | 10-15
-smithlunge | Smith lunge | reps | Smith machine | Glutes, quads | 6-10
-smithbulgariansplitsquat | Smith bulgarian split squat | reps | Smith machine | Glutes, quads | 6-10
-smithinclinepress | Smith incline press | reps | Smith machine | Chest | 6-10
-smithclosegrippress | Smith close-grip press | reps | Smith machine | Triceps | 6-10
-smithshoulderpress | Smith shoulder press | reps | Smith machine | Shoulders | 6-10
-smithrow | Smith row | reps | Smith machine | Back | 6-10
-smithromaniandeadlift | Smith romanian deadlift | reps | Smith machine | Glutes, hamstrings | 6-10
-smithshrug | Smith shrug | reps | Smith machine | Back | 10-15
-smithcalfraise | Smith calf raise | reps | Smith machine | Calves | 10-15
-smithhipthrust | Smith hip thrust | reps | Smith machine | Glutes | 6-10
-declinedumbbellpress | Decline dumbbell press | reps | Dumbbells | Chest | 6-10
-inclinedumbbellfly | Incline dumbbell fly | reps | Dumbbells | Chest | 10-15
-dumbbellpullover | Dumbbell pullover | reps | Dumbbells | Chest, back | 10-15
-arnoldpress | Arnold press | reps | Dumbbells | Shoulders | 6-10
-standingdumbbellpress | Standing dumbbell press | reps | Dumbbells | Shoulders | 6-10
-singlearmshoulderpress | Single-arm dumbbell shoulder press | reps | Dumbbells | Shoulders, abs | 6-10
-dumbbellpushpress | Dumbbell push press | reps | Dumbbells | Shoulders, quads | 6-10
-leaningrearfly | Chest-supported reverse fly | reps | Dumbbells | Shoulders | 10-15
-dumbbellshrug | Dumbbell shrug | reps | Dumbbells | Back | 10-15
-bentoverdumbbellrow | Bent-over dumbbell row | reps | Dumbbells | Back | 6-10
-renegaderow | Renegade row | reps | Dumbbells | Back, abs | 10-15
-concentrationcurl | Concentration curl | reps | Dumbbells | Biceps | 10-15
-zottmancurl | Zottman curl | reps | Dumbbells | Biceps, forearms | 10-15
-crossbodyhammercurl | Cross-body hammer curl | reps | Dumbbells | Biceps, forearms | 10-15
-dumbbellskullcrusher | Dumbbell skull crusher | reps | Dumbbells | Triceps | 10-15
-tricepskickback | Triceps kickback | reps | Dumbbells | Triceps | 10-15
-singlearmoverheadtriceps | Single-arm overhead triceps | reps | Dumbbells | Triceps | 10-15
-tatepress | Tate press | reps | Dumbbells | Triceps | 10-15
-dumbbellwristcurl | Dumbbell wrist curl | reps | Dumbbells | Forearms | 10-15
-dumbbellwalkinglunge | Dumbbell walking lunge | reps | Dumbbells | Glutes, quads | 6-10
-dumbbellreverselunge | Dumbbell reverse lunge | reps | Dumbbells | Glutes, quads | 6-10
-dumbbelllaterallunge | Dumbbell lateral lunge | reps | Dumbbells | Glutes, quads, inner thighs | 6-10
-dumbbellcurtsylunge | Dumbbell curtsy lunge | reps | Dumbbells | Glutes | 6-10
-dumbbellsplitsquat | Dumbbell split squat | reps | Dumbbells | Glutes, quads | 6-10
-dumbbellstepup | Dumbbell step-up | reps | Dumbbells | Glutes, quads | 6-10
-stepup | Step-Up | reps | Box | Glutes, quads | 6-12
-singlelegromaniandeadlift | Single-leg romanian deadlift | reps | Dumbbells | Glutes, hamstrings | 6-10
-declinebenchpress | Decline bench press | reps | Olympic bar | Chest | 6-10
-floorbarbellpress | Barbell floor press | reps | Olympic bar | Chest, triceps | 6-10
-pausedbenchpress | Paused bench press | reps | Olympic bar | Chest | 6-10
-seatedbarbellpress | Seated barbell press | reps | Olympic bar | Shoulders | 6-10
-barbellpushpress | Push press | reps | Olympic bar | Shoulders, quads | 6-10
-sumodeadlift | Sumo deadlift | reps | Olympic bar | Glutes, quads, inner thighs | 6-10
-rackpull | Rack pull | reps | Olympic bar | Back, lower back, glutes | 6-10
-deficitdeadlift | Deficit deadlift | reps | Olympic bar | Lower back, glutes, hamstrings | 6-10
-pendlayrow | Pendlay row | reps | Olympic bar | Back | 6-10
-underhandrow | Underhand barbell row | reps | Olympic bar | Biceps, back | 6-10
-yatesrow | Yates row | reps | Olympic bar | Back | 6-10
-sealrow | Seal row | reps | Olympic bar | Back | 6-10
-goodmorning | Good morning | reps | Olympic bar | Lower back, hamstrings | 6-10
-seatedgoodmorning | Seated good morning | reps | Olympic bar | Lower back, inner thighs | 6-10
-pausedsquat | Paused squat | reps | Olympic bar | Glutes, quads | 6-10
-boxsquat | Box squat | reps | Olympic bar | Glutes, quads | 6-10
-lowbarsquat | Low-bar squat | reps | Olympic bar | Glutes, quads, hamstrings | 6-10
-zerchersquat | Zercher squat | reps | Olympic bar | Glutes, quads | 6-10
-overheadsquat | Overhead squat | reps | Olympic bar | Glutes, quads | 6-10
-barbelllunge | Barbell lunge | reps | Olympic bar | Glutes, quads | 6-10
-barbellwalkinglunge | Barbell walking lunge | reps | Olympic bar | Glutes, quads | 6-10
-barbellreverselunge | Barbell reverse lunge | reps | Olympic bar | Glutes, quads | 6-10
-barbellsplitsquat | Barbell split squat | reps | Olympic bar | Glutes, quads | 6-10
-barbellbulgariansplitsquat | Barbell bulgarian split squat | reps | Olympic bar | Glutes, quads | 6-10
-barbellstepup | Barbell step-up | reps | Olympic bar | Glutes, quads | 6-10
-barbellglutebridge | Barbell glute bridge | reps | Olympic bar | Glutes | 6-10
-barbellshrug | Barbell shrug | reps | Olympic bar | Back | 10-15
-barbellcalfraise | Barbell calf raise | reps | Olympic bar | Calves | 10-15
-barbellskullcrusher | Barbell skull crusher | reps | Olympic bar | Triceps | 10-15
-ezskullcrusher | EZ-bar skull crusher | reps | EZ bar | Triceps | 10-15
-jmpress | JM press | reps | Olympic bar | Triceps | 6-10
-barbellwristcurl | Barbell wrist curl | reps | Olympic bar | Forearms | 10-15
-reversewristcurl | Reverse wrist curl | reps | Olympic bar | Forearms | 10-15
-ezbarcurl | EZ-bar curl | reps | EZ bar | Biceps | 10-15
-ezreversecurl | EZ-bar reverse curl | reps | EZ bar | Biceps, forearms | 10-15
-ezoverheadtriceps | EZ-bar overhead triceps | reps | EZ bar | Triceps | 10-15
-barbellpreachercurl | Barbell preacher curl | reps | Olympic bar | Biceps | 10-15
-ezpreachercurl | EZ-bar preacher curl | reps | EZ bar | Biceps | 10-15
-dumbbellpreachercurl | Single-arm dumbbell preacher curl | reps | Dumbbells | Biceps | 10-15
-spidercurl | Spider curl | reps | EZ bar | Biceps | 10-15
-barrollout | Barbell rollout | reps | Olympic bar | Abs | 8-15
-trapbardeadlift | Trap bar deadlift | reps | Trap bar | Glutes, quads | 6-10
-trapbarshrug | Trap bar shrug | reps | Trap bar | Back | 10-15
-trapbarcarry | Trap bar carry | seconds | Trap bar | Back, forearms | 30-60
-trapbarjump | Trap bar jump | reps | Trap bar | Glutes, quads | 8-15
-landminetwohandpress | Two-hand landmine press | reps | Olympic bar | Chest, shoulders | 6-10
-landminesquat | Landmine squat | reps | Olympic bar | Glutes, quads | 6-10
-landmineromaniandeadlift | Landmine romanian deadlift | reps | Olympic bar | Glutes, hamstrings | 6-10
-landminerow | Single-arm landmine row | reps | Olympic bar | Back | 6-10
-landminerotation | Landmine rotation | reps | Olympic bar | Abs | 6-10
-landminereverselunge | Landmine reverse lunge | reps | Olympic bar | Glutes, quads | 6-10
-powerclean | Power clean | reps | Olympic bar | Back, glutes, quads | 6-10
-hangclean | Hang clean | reps | Olympic bar | Back, glutes, quads | 6-10
-pushjerk | Push jerk | reps | Olympic bar | Shoulders, quads | 6-10
-cleanandjerk | Clean and jerk | reps | Olympic bar | Back, glutes, quads | 6-10
-powersnatch | Power snatch | reps | Olympic bar | Back, glutes, quads | 6-10
-hangsnatch | Hang snatch | reps | Olympic bar | Back, glutes, quads | 6-10
-cleanpull | Clean pull | reps | Olympic bar | Back, glutes, quads | 6-10
-highpull | High pull | reps | Olympic bar | Shoulders, back, glutes | 6-10
-singlearmswing | Single-arm kettlebell swing | reps | Kettlebell | Glutes, hamstrings | 6-10
-kettlebellclean | Kettlebell clean | reps | Kettlebell | Glutes, hamstrings | 6-10
-kettlebellsnatch | Kettlebell snatch | reps | Kettlebell | Shoulders, glutes, hamstrings | 6-10
-kettlebellpress | Kettlebell press | reps | Kettlebell | Shoulders | 6-10
-kettlebellcleanandpress | Kettlebell clean and press | reps | Kettlebell | Shoulders, glutes | 6-10
-kettlebellhalo | Kettlebell halo | reps | Kettlebell | Shoulders | 12-20
-kettlebellwindmill | Kettlebell windmill | reps | Kettlebell | Abs, glutes | 6-10
-kettlebellromaniandeadlift | Kettlebell romanian deadlift | reps | Kettlebell | Glutes, hamstrings | 6-10
-kettlebellsumodeadlift | Kettlebell sumo deadlift | reps | Kettlebell | Glutes, inner thighs | 6-10
-kettlebellrow | Single-arm kettlebell row | reps | Kettlebell | Back | 6-10
-kettlebellracksquat | Kettlebell front rack squat | reps | Kettlebell | Glutes, quads | 6-10
-kettlebellrackcarry | Kettlebell rack carry | seconds | Kettlebell | Abs | 30-60
-overheadcarry | Overhead carry | seconds | Kettlebell | Shoulders, abs | 30-60
-kettlebellfigureeight | Kettlebell figure eight | reps | Kettlebell | Lower back, glutes | 8-15
-turkishgetup | Turkish get-up | reps | Kettlebell | Shoulders, abs, glutes | 6-10
-chinup | Chin-Up | reps | Pull-up bar | Biceps, back | 6-12
-neutralgrippullup | Neutral-grip pull-up | reps | Pull-up bar | Back | 6-12
-widegrippullup | Wide-grip pull-up | reps | Pull-up bar | Back | 6-12
-negativepullup | Negative pull-up | reps | Pull-up bar | Back | 6-12
-deadhang | Dead hang | seconds | Pull-up bar | Forearms | 30-60
-scapularpullup | Scapular pull-up | reps | Pull-up bar | Back | 8-15
-hangingkneeraise | Hanging knee raise | reps | Pull-up bar | Abs | 8-15
-toestobar | Toes to bar | reps | Pull-up bar | Abs | 8-15
-windshieldwiper | Windshield wiper | reps | Pull-up bar | Abs | 8-15
-chestdip | Chest dip | reps | Parallel bars | Chest | 6-12
-lsit | L-Sit | seconds | Parallel bars | Abs, inner thighs | 30-60
-muscleup | Muscle-Up | reps | Pull-up bar | Chest, triceps, back | 6-12
-invertedrow | Inverted row | reps | Smith machine | Back | 6-12
-horizontallegpress | Seated horizontal leg press | reps | Horizontal leg press machine | Glutes, quads | 6-10
-singleleghorizontallegpress | Single-leg horizontal leg press | reps | Horizontal leg press machine | Glutes, quads | 6-10
-horizontallegpresscalf | Horizontal leg press calf press | reps | Horizontal leg press machine | Calves | 10-15
-pendulumsquat | Pendulum squat | reps | Pendulum squat machine | Glutes, quads | 6-10
-pendulumsquatnarrow | Narrow-stance pendulum squat | reps | Pendulum squat machine | Quads | 6-10
-vsquat | V-Squat | reps | V-squat machine | Glutes, quads | 6-10
-reversevsquat | Reverse v-squat | reps | V-squat machine | Glutes, quads | 6-10
-machinegoodmorning | Machine good morning | reps | V-squat machine | Glutes, hamstrings | 6-10
-reversehacksquat | Reverse hack squat | reps | Hack squat | Glutes, quads | 6-10
-beltsquat | Belt squat | reps | Belt squat machine | Glutes, quads | 6-10
-widebeltsquat | Wide-stance belt squat | reps | Belt squat machine | Glutes, quads, inner thighs | 6-10
-beltsquatmarch | Belt squat march | seconds | Belt squat machine | Glutes | 20-45
-beltsquatromaniandeadlift | Belt squat romanian deadlift | reps | Belt squat machine | Glutes, hamstrings | 6-10
-standinglegcurl | Standing single-leg curl | reps | Standing leg curl machine | Hamstrings | 10-15
-multihipextension | Machine hip extension | reps | Multi-hip machine | Glutes | 10-15
-multihipflexion | Machine hip flexion | reps | Multi-hip machine | Inner thighs | 10-15
-multihipabduction | Machine standing hip abduction | reps | Multi-hip machine | Glutes | 10-15
-multihipadduction | Machine standing hip adduction | reps | Multi-hip machine | Inner thighs | 10-15
-seatedcalfraise | Seated calf raise | reps | Seated calf machine | Calves | 10-15
-tibiamachine | Tibia raise machine | reps | Tibialis machine | Calves | 10-15
-nordiccurl | Nordic curl | reps | Nordic curl bench | Hamstrings | 8-15
-assistednordiccurl | Band-assisted nordic curl | reps | Nordic curl bench | Hamstrings | 8-15
-glutehamraise | Glute-ham raise | reps | GHD bench | Glutes, hamstrings | 8-15
-ghdsitup | GHD sit-up | reps | GHD bench | Abs | 8-15
-reversehyper | Reverse hyper | reps | Reverse hyper machine | Glutes | 6-10
-sidebendbench | 45-degree side bend | reps | Hyperextension bench | Lower back, abs | 6-12
-machineinclinepress | Machine incline press | reps | Incline press machine | Chest, shoulders | 6-10
-machinedeclinepress | Machine decline press | reps | Decline press machine | Chest | 6-10
-machinedip | Seated dip machine | reps | Dip machine | Triceps | 6-10
-machineshrug | Machine shrug | reps | Shrug machine | Back | 10-15
-highrow | High row | reps | High row machine | Back | 6-10
-singlearmhighrow | Single-arm high row | reps | High row machine | Back | 6-10
-lowrow | Low row | reps | Low row machine | Back | 6-10
-chestsupportedtbarrow | Chest-supported t-bar row | reps | Chest-supported T-bar row | Back | 6-10
-machinepullover | Pullover machine | reps | Pullover machine | Back | 10-15
-assisteddip | Assisted dip | reps | Assisted pull-up and dip machine | Triceps | 6-12
-backextensionmachine | Back extension machine | reps | Back extension machine | Lower back | 6-10
-obliquecrunchmachine | Machine twisting crunch | reps | Crunch machine | Abs | 10-15
-neckextension | Neck extension machine | reps | Neck machine | Heart | 10-15
-neckflexion | Neck flexion machine | reps | Neck machine | Heart | 10-15
-necksideflexion | Neck side flexion machine | reps | Neck machine | Heart | 10-15
-griptrainer | Hand gripper | reps | Hand gripper | Forearms | 8-15
-bandrow | Band row | reps | Resistance band | Back | 6-12
-bandpulldown | Band lat pulldown | reps | Resistance band | Back | 6-12
-bandchestpress | Band chest press | reps | Resistance band | Chest | 6-12
-bandcurl | Band curl | reps | Resistance band | Biceps | 8-15
-bandpushdown | Band pushdown | reps | Resistance band | Triceps | 8-15
-bandshoulderpress | Band shoulder press | reps | Resistance band | Shoulders | 6-12
-bandlateralraise | Band lateral raise | reps | Resistance band | Shoulders | 8-15
-bandsquat | Band squat | reps | Resistance band | Glutes, quads | 6-12
-bandglutebridge | Banded glute bridge | reps | Resistance band | Glutes | 6-12
-bandexternalrotation | Band external rotation | reps | Resistance band | Shoulders | 12-20
-bandassistedpullup | Band-assisted pull-up | reps | Pull-up bar | Back | 6-12
-bandgoodmorning | Band good morning | reps | Resistance band | Lower back, hamstrings | 6-12
-trxrow | Suspension row | reps | Suspension trainer | Back | 6-12
-trxpushup | Suspension push-up | reps | Suspension trainer | Chest | 6-12
-trxcurl | Suspension curl | reps | Suspension trainer | Biceps | 8-15
-trxtriceps | Suspension triceps extension | reps | Suspension trainer | Triceps | 8-15
-trxyfly | Suspension y-fly | reps | Suspension trainer | Shoulders, back | 8-15
-trxsquat | Suspension squat | reps | Suspension trainer | Glutes, quads | 6-12
-trxpistol | Suspension single-leg squat | reps | Suspension trainer | Glutes, quads | 6-12
-trxlunge | Suspension lunge | reps | Suspension trainer | Glutes, quads | 6-12
-trxhamstringcurl | Suspension hamstring curl | reps | Suspension trainer | Hamstrings | 8-15
-trxplank | Suspension plank | seconds | Suspension trainer | Abs | 30-60
-trxpike | Suspension pike | reps | Suspension trainer | Abs | 8-15
-trxkneetuck | Suspension knee tuck | reps | Suspension trainer | Abs | 8-15
-ballcrunch | Stability ball crunch | reps | Stability ball | Abs | 8-15
-ballhamstringcurl | Stability ball hamstring curl | reps | Stability ball | Hamstrings | 8-15
-ballpike | Stability ball pike | reps | Stability ball | Abs | 8-15
-ballwallsquat | Ball wall squat | reps | Stability ball | Quads | 6-12
-stirthepot | Stir the pot | seconds | Stability ball | Abs | 30-60
-ballbackextension | Stability ball back extension | reps | Stability ball | Lower back | 6-12
-ballpass | Ball pass | reps | Stability ball | Abs | 8-15
-medballslam | Medicine ball slam | reps | Medicine balls | Back, abs | 8-15
-wallball | Wall ball | reps | Medicine balls | Shoulders, glutes, quads | 8-15
-medballchestpass | Medicine ball chest pass | reps | Medicine balls | Chest | 8-15
-medballsidethrow | Rotational medicine ball throw | reps | Medicine balls | Abs, glutes | 8-15
-medballbackthrow | Overhead backward throw | reps | Medicine balls | Lower back, glutes, hamstrings | 8-15
-boxjump | Box jump | reps | Plyo box | Glutes, quads | 10-20
-depthdrop | Depth drop | reps | Plyo box | Glutes, quads | 10-20
-lateralstepup | Lateral step-up | reps | Box | Glutes, quads | 6-12
-stepdown | Step-Down | reps | Box | Glutes, quads | 6-12
-abwheel | Ab wheel rollout | reps | Ab wheel | Abs | 8-15
-standingabwheel | Standing ab wheel rollout | reps | Ab wheel | Abs | 8-15
-battleropewave | Alternating rope waves | seconds | Battle ropes | Heart | 20-45
-battleropedouble | Double rope waves | seconds | Battle ropes | Heart | 20-45
-battleropeslam | Rope slams | seconds | Battle ropes | Heart | 20-45
-sledpush | Sled push | seconds | Push sled | Glutes, quads | 20-45
-sledpull | Sled row pull | reps | Push sled | Back | 8-15
-sledbackward | Backward sled drag | seconds | Push sled | Quads | 20-45
-sandbagtoshoulder | Sandbag to shoulder | reps | Sandbags | Lower back, glutes, quads | 8-15
-bearhugsquat | Bear hug squat | reps | Sandbags | Glutes, quads | 6-10
-bearhugcarry | Bear hug carry | seconds | Sandbags | Lower back, abs | 30-60
-jumprope | Jump rope | seconds | Jump rope | Heart | 20-45
-doubleunder | Double under | seconds | Jump rope | Heart | 20-45
-platehalo | Plate halo | reps | Weight plates | Shoulders | 12-20
-platefrontraise | Plate front raise | reps | Weight plates | Shoulders | 10-15
-platesqueezepress | Plate squeeze press | reps | Weight plates | Chest | 6-10
-platecarry | Plate pinch carry | seconds | Weight plates | Forearms | 30-60
-foamrollback | Foam roll upper back | seconds | Foam roller | Back | 30-60
-foamrollquads | Foam roll quads | seconds | Foam roller | Quads | 30-60
-foamrollcalves | Foam roll calves | seconds | Foam roller | Calves | 30-60
-foamrollglutes | Foam roll glutes | seconds | Foam roller | Glutes | 30-60
-foamrollit | Foam roll outer thigh | seconds | Foam roller | Glutes, quads | 30-60
-foamrolllats | Foam roll lats | seconds | Foam roller | Back | 30-60
-dumbbellhipthrust | Dumbbell hip thrust | reps | Dumbbells | Glutes | 6-10
-dumbbellcalfraise | Single-leg dumbbell calf raise | reps | Dumbbells | Calves | 10-15
-dumbbellsidebend | Dumbbell side bend | reps | Dumbbells | Lower back, abs | 10-15
-dumbbellthruster | Dumbbell thruster | reps | Dumbbells | Shoulders, glutes, quads | 8-15
-dumbbellsnatch | Dumbbell snatch | reps | Dumbbells | Back, glutes, hamstrings | 8-15
-proneytw | Prone y-t-w | reps | Dumbbells | Back | 12-20
-lyingexternalrotation | Side-lying external rotation | reps | Dumbbells | Shoulders | 12-20
-crossbodylateralraise | Leaning lateral raise | reps | Dumbbells | Shoulders | 10-15
-treadmillrun | Treadmill run | seconds | Treadmill | Heart | 300-600
-inclinewalk | Incline walk | seconds | Treadmill | Heart | 300-600
-treadmillsprint | Sprint intervals | seconds | Treadmill | Heart | 20-45
-curvedtreadmill | Curved treadmill run | seconds | Curved treadmill | Heart | 300-600
-recumbentbike | Recumbent bike | seconds | Recumbent bike | Heart | 300-600
-spinningstanding | Standing spin climb | seconds | Stationary bike | Heart | 20-45
-skierg | SkiErg | seconds | SkiErg | Heart | 300-600
-jacobsladder | Jacob's ladder | seconds | Jacobs Ladder | Heart | 60-120
-hipcircles | Hip circles | reps | No equipment | Glutes, inner thighs | 12-20
-headnods | Head nods and rotations | reps | No equipment | Heart | 12-20
-armroll | Upper-body segmental roll | reps | No equipment | Abs | 12-20
-wallsupportedreach | Wall-supported reach | reps | No equipment | Abs | 12-20
-seatedbreathing | Seated belly breathing | seconds | No equipment | Abs | 60-120
-threemonthsupine | 3-month supine hold | seconds | No equipment | Abs | 60-120
-threemonthprone | 3-month prone lift | reps | No equipment | Back, lower back | 12-20
-obliquesit | 7-month oblique sit | reps | No equipment | Shoulders, abs | 12-20
-quadrupedrockforward | Quadruped rock forward | reps | No equipment | Shoulders, abs | 12-20
-headledrocking | Head-led rocking | reps | No equipment | Lower back | 12-20
-bearfootlift | Bear foot lift | reps | No equipment | Abs | 8-15
-frontstep | Front step | reps | No equipment | Quads, inner thighs | 12-20
-scorpionreach | Scorpion reach | reps | No equipment | Abs, glutes | 12-20
-hiphover | 90/90 hover | reps | No equipment | Glutes | 12-20
-pailsfront | 90/90 front leg PAILs/RAILs | seconds | No equipment | Glutes | 10-20
-pailsback | 90/90 back leg PAILs/RAILs | seconds | No equipment | Glutes | 10-20
-rntsquat | Banded-knee squat | reps | Resistance band | Glutes, quads | 12-20
-squatbandreach | Deep squat band reach | seconds | Resistance band | Shoulders, back | 20-40
-kotcalfraise | Knees-over-toes calf raise | reps | No equipment | Calves | 8-15
-petersenstepup | Petersen step-up | reps | Box | Quads | 6-12
-pnfd1up | D1 flexion pattern | reps | Resistance band | Chest, shoulders | 12-20
-pnfd1down | D1 extension pattern | reps | Resistance band | Shoulders, back | 12-20
-pnfd2up | D2 flexion pattern | reps | Resistance band | Shoulders | 12-20
-pnfd2down | D2 extension pattern | reps | Resistance band | Chest, back | 12-20
-legdiagonalin | Leg diagonal (D1) | reps | No equipment | Inner thighs | 12-20
-legdiagonalout | Leg diagonal (D2) | reps | No equipment | Glutes, inner thighs | 12-20
-snapdown | Snap down | reps | No equipment | Glutes, quads | 12-20
-pogojump | Pogo jumps | seconds | No equipment | Calves | 10-20
-singleleghop | Single-leg hop | seconds | No equipment | Quads, calves | 10-20
-singlelegdroplanding | Single-leg drop landing | reps | Plyo box | Glutes, quads | 10-20
-depthjump | Depth jump | reps | Plyo box | Glutes, quads | 10-20
-lateraljumpstick | Lateral jump and stick | reps | No equipment | Glutes, quads | 10-20
-rotationalboxjump | Rotational box jump | reps | Plyo box | Abs, glutes, quads | 10-20
-halfkneelingsidethrow | Half-kneeling side throw | reps | Medicine balls | Abs, glutes | 8-15
-stepsidethrow | Side throw with step | reps | Medicine balls | Abs, glutes | 8-15
+squat | Squat | reps | Olympic bar | Quads, glutes | 6-10 | strength closed multi-joint free-path
+goblet | Goblet squat | reps | Dumbbells | Quads, glutes | 6-10 | strength closed multi-joint free-path starter
+legpress | Leg press | reps | Leg press | Quads, glutes | 6-10 | strength closed multi-joint fixed-path starter
+hacksquat | Hack squat | reps | Hack squat | Quads | 6-10 | strength closed multi-joint fixed-path
+lunge | Lunge | reps | Dumbbells | Quads, glutes | 6-10 | strength closed multi-joint free-path one-sided
+bulgariansplitsquat | Bulgarian split squat | reps | Dumbbells | Quads, glutes | 6-10 | strength closed multi-joint free-path one-sided
+legcurl | Leg curl | reps | Leg curl | Hamstrings | 10-15 | strength open single-joint fixed-path starter
+benchpress | Bench press | reps | Olympic bar | Chest | 6-10 | strength open multi-joint free-path
+dumbbellpress | Dumbbell press | reps | Dumbbells | Chest | 6-10 | strength open multi-joint free-path starter
+chestpress | Chest press | reps | Chest press | Chest | 6-10 | strength open multi-joint fixed-path starter
+cablefly | Cable fly | reps | Cable | Chest | 10-15 | strength open single-joint guided-path
+pushup | Push-up | reps | No equipment | Chest | 6-12 | strength closed multi-joint free-path
+latpulldown | Lat pulldown | reps | Lat pulldown | Back | 6-10 | strength open multi-joint guided-path starter
+seatedrow | Seated row | reps | Seated row | Back | 6-10 | strength open multi-joint fixed-path starter
+cablerow | Cable row | reps | Cable | Back | 6-10 | strength open multi-joint guided-path starter
+dumbbellrow | Dumbbell row | reps | Dumbbells | Back | 6-10 | strength open multi-joint free-path one-sided
+pullup | Pull-up | reps | Pull-up bar | Back | 6-12 | strength closed multi-joint free-path
+shoulderpress | Shoulder press | reps | Dumbbells | Front shoulders | 6-10 | strength open multi-joint free-path
+facepull | Face pull | reps | Cable | Rear shoulders, mid back | 10-15 | strength open multi-joint guided-path starter for:shoulder
+bicepscurl | Biceps curl | reps | Dumbbells | Biceps | 10-15 | strength open single-joint free-path
+tricepspushdown | Triceps pushdown | reps | Cable | Triceps | 10-15 | strength open single-joint guided-path
+plank | Plank | seconds | No equipment | Abs | 30-60 | strength free-path starter for:trunk
+sideplank | Side plank | seconds | No equipment | Obliques, abs | 30-60 | strength free-path one-sided for:trunk
+deadbug | Dead bug | reps | No equipment | Abs | 8-15 | control strength free-path alternating starter for:trunk
+openbook | Open book | reps | No equipment | Chest, upper back | 8 | mobility one-sided starter for:upperBack
+tbarrow | T-bar row | reps | T-bar | Back, mid back | 6-10 | strength open multi-joint fixed-path
+kettlebellswing | Kettlebell swing | reps | Kettlebell | Glutes | 6-10 | power multi-joint free-path
+bandpullapart | Band pull-apart | reps | Resistance band | Rear shoulders | 12-20 | control open guided-path starter for:shoulder
+openbookwall | Wall open book | reps | Wall | Upper back | 8 | mobility one-sided starter for:upperBack
+openbookband | Banded open book | reps | Resistance band | Upper back | 8 | mobility one-sided starter for:upperBack
+openbookkneelingband | Half-kneeling banded open book | reps | Resistance band | Upper back | 8 | mobility one-sided starter for:upperBack
+reversegriplatpulldown | Reverse-grip lat pulldown | reps | Lat pulldown | Back | 6-10 | strength open multi-joint guided-path
+behindnecklatpulldown | Behind-the-neck pulldown | reps | Lat pulldown | Back | 6-10 | strength open multi-joint guided-path advanced
+assistedpullup | Assisted pull-up | reps | Assisted pull-up machine | Back | 6-12 | strength closed multi-joint guided-path starter
+catcow | Cat-camel | reps | No equipment | Lower back | 10 | mobility starter for:upperBack
+birddog | Bird dog | reps | No equipment | Lower back, glutes | 10 | control strength free-path alternating starter for:trunk
+glutebridge | Glute bridge | reps | No equipment | Glutes | 6-12 | control strength closed multi-joint free-path starter for:hinge
+childspose | Child's pose | seconds | No equipment | Lower back | 30-60 | mobility starter
+inclinedumbbellpress | Incline dumbbell press | reps | Dumbbells | Chest | 6-10 | strength open multi-joint free-path
+dumbbellfly | Flat dumbbell fly | reps | Dumbbells | Chest | 10-15 | strength open single-joint free-path
+dips | Parallel bar dips | reps | Parallel bars | Triceps | 6-12 | strength closed multi-joint free-path
+overheadpress | Standing barbell overhead press | reps | Olympic bar | Shoulders | 6-10 | strength open multi-joint free-path
+lateralraise | Dumbbell lateral raise | reps | Dumbbells | Shoulders | 10-15 | strength open single-joint free-path starter
+barbellrow | Barbell bent-over row | reps | Olympic bar | Back | 6-10 | strength open multi-joint free-path
+deadlift | Deadlift | reps | Olympic bar | Lower back, glutes, hamstrings | 6-10 | strength closed multi-joint free-path
+romaniandeadlift | Romanian deadlift | reps | Olympic bar | Hamstrings | 6-10 | strength closed multi-joint free-path
+hipthrust | Barbell hip thrust | reps | Olympic bar | Glutes | 6-10 | strength closed multi-joint free-path
+legextension | Leg extension | reps | Leg extension machine | Quads | 10-15 | strength open single-joint fixed-path starter
+standingcalfraise | Standing calf raise | reps | Standing calf raise machine | Calves | 10-15 | strength closed single-joint fixed-path
+barbellcurl | Barbell biceps curl | reps | Olympic bar | Biceps | 10-15 | strength open single-joint free-path
+inclinedumbbellcurl | Incline dumbbell curl | reps | Dumbbells | Biceps | 10-15 | strength open single-joint free-path
+hammercurl | Hammer curl | reps | Dumbbells | Biceps | 10-15 | strength open single-joint free-path
+overheadtricepsextension | Seated dumbbell triceps extension | reps | Dumbbells | Triceps | 10-15 | strength open single-joint free-path
+hanginglegraise | Hanging leg raise | reps | Pull-up bar | Abs | 8-15 | strength free-path
+farmerswalk | Farmer's walk | seconds | Dumbbells | Forearms | 30-60 | strength closed multi-joint free-path starter
+rowingmachine | Rowing machine | seconds | Rowing machine | Heart | 300-600 | cardio starter
+stationarybike | Stationary bike | seconds | Stationary bike | Heart | 300-600 | cardio starter
+doorwaystretch | Doorway chest stretch | seconds | Doorway | Chest | 30-60 | mobility starter for:shoulder
+pecdeck | Pec deck (Butterfly) | reps | Pec deck | Chest | 10-15 | strength open single-joint fixed-path
+smithbenchpress | Smith machine bench press | reps | Smith machine | Chest | 6-10 | strength open multi-joint fixed-path
+machineshoulderpress | Machine shoulder press | reps | Shoulder press machine | Shoulders | 6-10 | strength open multi-joint fixed-path starter
+machinelateralraise | Machine lateral raise | reps | Lateral raise machine | Shoulders | 10-15 | strength open single-joint fixed-path
+cablelateralraise | Cable lateral raise | reps | Cable | Shoulders | 10-15 | strength open single-joint guided-path one-sided
+reversepecdeck | Reverse pec deck | reps | Pec deck | Shoulders | 10-15 | strength open single-joint fixed-path
+straightarmpulldown | Cable straight-arm pulldown | reps | Cable | Back | 10-15 | strength open single-joint guided-path
+backextension | Back extension | reps | Hyperextension bench | Lower back | 6-12 | strength closed multi-joint free-path
+machinepreachercurl | Machine preacher curl | reps | Preacher curl machine | Biceps | 10-15 | strength open single-joint fixed-path
+cablecurl | Cable biceps curl | reps | Cable | Biceps | 10-15 | strength open single-joint guided-path
+machinetricepsextension | Machine triceps extension | reps | Triceps machine | Triceps | 10-15 | strength open single-joint fixed-path
+overheadcableextension | Cable overhead triceps extension | reps | Cable | Triceps | 10-15 | strength open single-joint guided-path
+smithsquat | Smith machine squat | reps | Smith machine | Glutes, quads | 6-10 | strength closed multi-joint fixed-path
+seatedlegcurl | Seated leg curl | reps | Seated leg curl machine | Hamstrings | 10-15 | strength open single-joint fixed-path starter
+hipabduction | Machine hip abduction (Abductor) | reps | Abductor machine | Glutes | 10-15 | strength open single-joint fixed-path
+hipadduction | Machine hip adduction (Adductor) | reps | Adductor machine | Inner thighs | 10-15 | strength open single-joint fixed-path
+hipthrustmachine | Machine hip thrust | reps | Hip thrust machine | Glutes | 6-10 | strength closed multi-joint fixed-path starter
+glutekickback | Machine glute kickback | reps | Glute kickback machine | Glutes | 10-15 | strength open single-joint fixed-path one-sided
+abdominalcrunch | Machine crunch | reps | Crunch machine | Abs | 10-15 | strength fixed-path
+torsorotation | Machine torso rotation | reps | Rotary torso machine | Abs | 10-15 | strength fixed-path alternating
+woodchop | Cable woodchop | reps | Cable | Abs | 6-10 | strength guided-path one-sided
+treadmill | Treadmill | seconds | Treadmill | Heart | 300-600 | cardio starter
+elliptical | Elliptical | seconds | Elliptical | Heart | 300-600 | cardio starter
+stairclimber | Stepmill (Stair climber) | seconds | Stepmill | Heart | 300-600 | cardio starter
+airbike | Air bike sprint | seconds | Air bike | Quads | 20-45 | cardio
+chairsquat | Assisted chair squat | reps | Chair | Glutes, quads | 6-12 | control strength closed multi-joint free-path starter for:kneeControl
+gobletboxsquat | Goblet box squat | reps | Dumbbells | Glutes, quads | 6-10 | control strength closed multi-joint free-path starter for:kneeControl
+spanishsquat | Spanish squat (Banded) | seconds | Resistance band | Quads | 30-60 | control strength closed multi-joint guided-path for:kneeControl
+floorpress | Neutral-grip dumbbell floor press | reps | Dumbbells | Chest | 6-10 | strength open multi-joint free-path
+landminepress | Landmine press | reps | Olympic bar | Shoulders | 6-10 | strength open multi-joint guided-path one-sided for:shoulder
+uprightrow | Upright row (Close grip) | reps | Olympic bar | Shoulders | 6-10 | strength open multi-joint free-path
+chestsupportedrow | Chest-supported row | reps | Dumbbells | Back | 6-10 | strength open multi-joint free-path starter
+mcgillcurlup | McGill curl-up | seconds | No equipment | Abs | 30-60 | control strength free-path starter for:trunk
+pallofpress | Pallof press | seconds | Cable | Abs | 30-60 | strength guided-path one-sided starter for:trunk
+suitcasecarry | Suitcase carry | seconds | Dumbbells | Lower back, abs | 30-60 | strength closed multi-joint free-path one-sided starter for:trunk
+russiantwist | Weighted russian twist | reps | Dumbbells | Abs | 10-15 | strength free-path alternating
+alternatingdumbbellpress | Alternating dumbbell press | reps | Dumbbells | Chest | 6-10 | strength open multi-joint free-path alternating
+neutralgripdumbbellpress | Neutral-grip dumbbell press | reps | Dumbbells | Chest | 6-10 | strength open multi-joint free-path
+singlearmdumbbellpress | Single-arm dumbbell press | reps | Dumbbells | Chest | 6-10 | strength open multi-joint free-path one-sided
+squeezepress | Squeeze press | reps | Dumbbells | Chest | 6-10 | strength open multi-joint free-path
+inclinealternatingdumbbellpress | Incline alternating dumbbell press | reps | Dumbbells | Chest | 6-10 | strength open multi-joint free-path alternating
+inclineneutralgripdumbbellpress | Incline neutral-grip dumbbell press | reps | Dumbbells | Chest | 6-10 | strength open multi-joint free-path
+lowinclinedumbbellpress | Low-incline dumbbell press | reps | Dumbbells | Chest | 6-10 | strength open multi-joint free-path
+inclinebarbellpress | Incline barbell press | reps | Olympic bar | Chest | 6-10 | strength open multi-joint free-path
+closegripbenchpress | Close-grip bench press | reps | Olympic bar | Triceps | 6-10 | strength open multi-joint free-path
+widegripbenchpress | Wide-grip bench press | reps | Olympic bar | Chest | 6-10 | strength open multi-joint free-path
+frontsquat | Front squat | reps | Olympic bar | Glutes, quads | 6-10 | strength closed multi-joint free-path
+bodyweightsquat | Bodyweight squat | reps | No equipment | Glutes, quads | 6-12 | strength closed multi-joint free-path starter
+dumbbellsquat | Dumbbell squat | reps | Dumbbells | Glutes, quads | 6-10 | strength closed multi-joint free-path
+sumosquat | Dumbbell sumo squat | reps | Dumbbells | Glutes, inner thighs | 6-10 | strength closed multi-joint free-path
+sumogobletsquat | Sumo goblet squat | reps | Dumbbells | Glutes, inner thighs | 6-10 | strength closed multi-joint free-path
+wallsit | Wall sit | seconds | No equipment | Quads | 30-60 | strength closed multi-joint free-path starter
+dumbbellromaniandeadlift | Dumbbell romanian deadlift | reps | Dumbbells | Hamstrings | 6-10 | strength closed multi-joint free-path starter
+snatchgripromaniandeadlift | Snatch-grip romanian deadlift | reps | Olympic bar | Hamstrings | 6-10 | strength closed multi-joint free-path
+stifflegdeadlift | Stiff-leg deadlift | reps | Olympic bar | Hamstrings | 6-10 | strength closed multi-joint free-path
+dumbbellstifflegdeadlift | Dumbbell stiff-leg deadlift | reps | Dumbbells | Hamstrings | 6-10 | strength closed multi-joint free-path
+alternatingdumbbellcurl | Alternating dumbbell curl | reps | Dumbbells | Biceps | 10-15 | strength open single-joint free-path alternating
+seateddumbbellcurl | Seated dumbbell curl | reps | Dumbbells | Biceps | 10-15 | strength open single-joint free-path
+seatedalternatingdumbbellcurl | Seated alternating dumbbell curl | reps | Dumbbells | Biceps | 10-15 | strength open single-joint free-path alternating
+singlearmdumbbellcurl | Single-arm dumbbell curl | reps | Dumbbells | Biceps | 10-15 | strength open single-joint free-path one-sided
+alternatinghammercurl | Alternating hammer curl | reps | Dumbbells | Biceps | 10-15 | strength open single-joint free-path alternating
+seatedhammercurl | Seated hammer curl | reps | Dumbbells | Biceps | 10-15 | strength open single-joint free-path
+inclinehammercurl | Incline hammer curl | reps | Dumbbells | Biceps | 10-15 | strength open single-joint free-path
+closegripbarbellcurl | Close-grip barbell curl | reps | Olympic bar | Biceps | 10-15 | strength open single-joint free-path
+widegripbarbellcurl | Wide-grip barbell curl | reps | Olympic bar | Biceps | 10-15 | strength open single-joint free-path
+reversecurl | Reverse barbell curl | reps | Olympic bar | Forearms | 10-15 | strength open single-joint free-path
+reversedumbbellcurl | Reverse dumbbell curl | reps | Dumbbells | Forearms | 10-15 | strength open single-joint free-path
+frontraise | Dumbbell front raise | reps | Dumbbells | Shoulders | 10-15 | strength open single-joint free-path
+alternatingfrontraise | Alternating front raise | reps | Dumbbells | Shoulders | 10-15 | strength open single-joint free-path alternating
+seatedfrontraise | Seated front raise | reps | Dumbbells | Shoulders | 10-15 | strength open single-joint free-path
+seatedlateralraise | Seated lateral raise | reps | Dumbbells | Shoulders | 10-15 | strength open single-joint free-path
+singlearmlateralraise | Single-arm lateral raise | reps | Dumbbells | Shoulders | 10-15 | strength open single-joint free-path one-sided
+reversefly | Dumbbell reverse fly | reps | Dumbbells | Shoulders | 10-15 | strength open single-joint free-path
+superman | Superman | reps | No equipment | Lower back, glutes | 6-12 | control strength free-path for:trunk
+donkeykick | Donkey kick | reps | No equipment | Glutes | 8-15 | strength open single-joint free-path one-sided
+cablekickback | Cable kickback | reps | Cable | Glutes | 10-15 | strength open single-joint guided-path one-sided
+cablehipabduction | Cable hip abduction | reps | Cable | Glutes | 10-15 | strength open single-joint guided-path one-sided for:kneeControl
+deadbuglegs | Dead bug, legs only | reps | No equipment | Abs | 8-15 | control strength free-path alternating starter for:trunk
+deadbugarms | Dead bug, arms only | reps | No equipment | Abs | 8-15 | control strength free-path alternating starter for:trunk
+deadbugheeltap | Dead bug heel tap | reps | No equipment | Abs | 8-15 | control strength free-path alternating starter for:trunk
+deadbugpress | Dead bug hand-to-knee press | reps | No equipment | Abs | 8-15 | strength free-path alternating for:trunk
+hipflexorstretch | Half-kneeling hip flexor stretch | seconds | No equipment | Hip flexors | 30-60 | mobility one-sided starter for:hipFront
+hipflexorkneeout | Half-kneeling hip flexor stretch, knee out | seconds | No equipment | Hip flexors, inner thighs | 30-60 | mobility one-sided starter for:hipFront
+hipflexorkneein | Half-kneeling hip flexor stretch, knee in | seconds | No equipment | Glutes, hip flexors | 30-60 | mobility one-sided starter for:hipFront
+wallslide | Wall slide | reps | No equipment | Back, abs | 12-20 | control closed free-path starter for:shoulder
+foamrollerwallslide | Foam roller wall slide | reps | Foam roller | Abs | 12-20 | control closed free-path starter for:shoulder
+legpress30 | 30-degree leg press | reps | Leg press | Glutes, quads | 6-10 | strength closed multi-joint fixed-path
+legpresshigh | High-foot leg press | reps | Leg press | Glutes, quads | 6-10 | strength closed multi-joint fixed-path
+legpresslow | Low-foot leg press | reps | Leg press | Quads | 6-10 | strength closed multi-joint fixed-path
+legpresswide | Wide-stance leg press | reps | Leg press | Glutes, quads, inner thighs | 6-10 | strength closed multi-joint fixed-path
+legpressnarrow | Narrow-stance leg press | reps | Leg press | Quads | 6-10 | strength closed multi-joint fixed-path
+singlelegpress | Single-leg press | reps | Leg press | Glutes, quads | 6-10 | strength closed multi-joint fixed-path one-sided
+calfpress | Leg press calf press | reps | Leg press | Calves | 10-15 | strength closed single-joint fixed-path
+hacksquatnarrow | Narrow-stance hack squat | reps | Hack squat | Quads | 6-10 | strength closed multi-joint fixed-path
+hacksquatwide | High wide hack squat | reps | Hack squat | Glutes, quads | 6-10 | strength closed multi-joint fixed-path
+singlelegextension | Single-leg extension | reps | Leg extension machine | Quads | 10-15 | strength open single-joint fixed-path one-sided
+singlelegcurl | Single-leg lying curl | reps | Leg curl | Hamstrings | 10-15 | strength open single-joint fixed-path one-sided
+singlelegseatedcurl | Single-leg seated curl | reps | Seated leg curl machine | Hamstrings | 10-15 | strength open single-joint fixed-path one-sided
+leaninghipabduction | Leaning hip abduction | reps | Abductor machine | Glutes | 10-15 | strength open single-joint fixed-path
+singleleghipthrustmachine | Single-leg machine hip thrust | reps | Hip thrust machine | Glutes | 6-10 | strength closed multi-joint fixed-path one-sided
+singlelegcalfraise | Single-leg calf raise | reps | Standing calf raise machine | Calves | 10-15 | strength closed single-joint fixed-path one-sided
+toesoutcalfraise | Toes-out calf raise | reps | Standing calf raise machine | Calves | 10-15 | strength closed single-joint fixed-path
+toesincalfraise | Toes-in calf raise | reps | Standing calf raise machine | Calves | 10-15 | strength closed single-joint fixed-path
+weightedbackextension | Weighted back extension | reps | Hyperextension bench | Lower back | 6-10 | strength closed multi-joint free-path
+glutebackextension | Glute-focused back extension | reps | Hyperextension bench | Glutes | 6-12 | strength closed multi-joint free-path
+singlelegbackextension | Single-leg back extension | reps | Hyperextension bench | Glutes, hamstrings | 6-12 | strength closed multi-joint free-path one-sided
+narrowchestpress | Narrow-grip chest press | reps | Chest press | Chest, triceps | 6-10 | strength open multi-joint fixed-path
+neutralchestpress | Neutral-grip chest press | reps | Chest press | Chest | 6-10 | strength open multi-joint fixed-path starter
+singlearmchestpress | Single-arm chest press | reps | Chest press | Chest | 6-10 | strength open multi-joint fixed-path one-sided
+singlearmpecdeck | Single-arm pec deck | reps | Pec deck | Chest | 10-15 | strength open single-joint fixed-path one-sided
+neutralmachineshoulderpress | Neutral-grip machine shoulder press | reps | Shoulder press machine | Shoulders | 6-10 | strength open multi-joint fixed-path
+singlearmmachineshoulderpress | Single-arm machine shoulder press | reps | Shoulder press machine | Shoulders | 6-10 | strength open multi-joint fixed-path one-sided
+singlearmmachinelateralraise | Single-arm machine lateral raise | reps | Lateral raise machine | Shoulders | 10-15 | strength open single-joint fixed-path one-sided
+closegriplatpulldown | Close-grip lat pulldown | reps | Lat pulldown | Back | 6-10 | strength open multi-joint guided-path
+singlearmlatpulldown | Single-arm lat pulldown | reps | Lat pulldown | Back | 6-10 | strength open multi-joint guided-path one-sided
+widecablerow | Wide-grip cable row | reps | Cable | Back | 6-10 | strength open multi-joint guided-path
+underhandcablerow | Underhand cable row | reps | Cable | Back | 6-10 | strength open multi-joint guided-path
+ropecablerow | Rope cable row | reps | Cable | Back | 6-10 | strength open multi-joint guided-path
+singlearmcablerow | Single-arm cable row | reps | Cable | Back | 6-10 | strength open multi-joint guided-path one-sided
+singlearmseatedrow | Single-arm seated row | reps | Seated row | Back | 6-10 | strength open multi-joint fixed-path one-sided
+widetbarrow | Wide-grip t-bar row | reps | T-bar | Back | 6-10 | strength open multi-joint fixed-path
+singlearmpreachermachine | Single-arm machine preacher curl | reps | Preacher curl machine | Biceps | 10-15 | strength open single-joint fixed-path one-sided
+shortbarlatpulldown | Straight-bar lat pulldown | reps | Lat pulldown | Back | 6-10 | strength open multi-joint guided-path
+ropelatpulldown | Rope lat pulldown | reps | Lat pulldown | Back | 6-10 | strength open multi-joint guided-path
+neutralwidelatpulldown | Wide neutral-grip lat pulldown | reps | Lat pulldown | Back | 6-10 | strength open multi-joint guided-path
+mediumneutrallatpulldown | Medium neutral-grip lat pulldown | reps | Lat pulldown | Back | 6-10 | strength open multi-joint guided-path
+magwidelatpulldown | Wide mag-grip lat pulldown | reps | Lat pulldown | Back | 6-10 | strength open multi-joint guided-path
+magmediumlatpulldown | Medium mag-grip lat pulldown | reps | Lat pulldown | Back | 6-10 | strength open multi-joint guided-path
+magcloselatpulldown | Close mag-grip lat pulldown | reps | Lat pulldown | Back | 6-10 | strength open multi-joint guided-path
+magunderlatpulldown | Close underhand MAG lat pulldown | reps | Lat pulldown | Back | 6-10 | strength open multi-joint guided-path
+twohandlelatpulldown | Two-handle lat pulldown | reps | Lat pulldown | Back | 6-10 | strength open multi-joint guided-path
+shortbarcablerow | Straight-bar cable row | reps | Cable | Back | 6-10 | strength open multi-joint guided-path
+twohandlecablerow | Two-handle cable row | reps | Cable | Back | 6-10 | strength open multi-joint guided-path
+magmediumcablerow | Medium mag-grip cable row | reps | Cable | Back | 6-10 | strength open multi-joint guided-path
+magwidecablerow | Wide mag-grip cable row | reps | Cable | Back | 6-10 | strength open multi-joint guided-path
+ropestraightarmpulldown | Rope straight-arm pulldown | reps | Cable | Back | 10-15 | strength open single-joint guided-path
+straightbarpushdown | Straight-bar pushdown | reps | Cable | Triceps | 10-15 | strength open single-joint guided-path
+ezbarpushdown | EZ-bar pushdown | reps | Cable | Triceps | 10-15 | strength open single-joint guided-path
+vbarpushdown | V-bar pushdown | reps | Cable | Triceps | 10-15 | strength open single-joint guided-path
+reversegrippushdown | Reverse-grip pushdown | reps | Cable | Triceps | 10-15 | strength open single-joint guided-path
+singlearmpushdown | Single-arm pushdown | reps | Cable | Triceps | 10-15 | strength open single-joint guided-path one-sided
+ropecablecurl | Rope hammer curl | reps | Cable | Biceps | 10-15 | strength open single-joint guided-path
+ezbarcablecurl | EZ-bar cable curl | reps | Cable | Biceps | 10-15 | strength open single-joint guided-path
+singlearmcablecurl | Single-arm cable curl | reps | Cable | Biceps | 10-15 | strength open single-joint guided-path one-sided
+couchstretch | Couch stretch | seconds | No equipment | Quads | 30-60 | mobility one-sided starter for:hipFront
+standingquadstretch | Standing quad stretch | seconds | No equipment | Quads | 30-60 | mobility one-sided starter for:hipFront
+standinghamstringstretch | Standing hamstring stretch | seconds | No equipment | Hamstrings | 30-60 | mobility one-sided starter for:hamstring
+seatedforwardfold | Seated forward fold | seconds | No equipment | Hamstrings | 30-60 | mobility starter for:hamstring
+butterflystretch | Butterfly stretch | seconds | No equipment | Inner thighs | 30-60 | mobility starter for:hipTurn
+pigeonstretch | Pigeon stretch | seconds | No equipment | Glutes | 30-60 | mobility one-sided starter for:hipTurn
+ninetyninetystretch | 90/90 hip stretch | seconds | No equipment | Glutes | 30-60 | mobility one-sided starter for:hipTurn
+ninetyninetyliftoff | 90/90 rear foot lift-off | reps | No equipment | Glutes | 12-20 | mobility one-sided starter for:hipTurn
+figurefourstretch | Figure-four stretch | seconds | No equipment | Glutes | 30-60 | mobility one-sided starter for:hipTurn
+wallcalfstretch | Wall calf stretch | seconds | No equipment | Calves | 30-60 | mobility one-sided starter for:ankle
+wallsoleusstretch | Bent-knee calf stretch | seconds | No equipment | Calves | 30-60 | mobility one-sided starter for:ankle
+ankledorsiflexion | Kneeling ankle mobilization | reps | No equipment | Calves | 12-20 | mobility one-sided starter for:ankle
+deepsquathold | Deep squat hold | seconds | No equipment | Glutes, inner thighs | 30-60 | mobility starter for:ankle
+frogstretch | Frog stretch | seconds | No equipment | Inner thighs | 30-60 | mobility starter for:hipTurn
+downwarddog | Downward dog | seconds | No equipment | Hamstrings, calves | 30-60 | mobility starter for:hamstring
+worldsgreatest | World's greatest stretch | reps | No equipment | Back, hip flexors | 12-20 | mobility one-sided starter for:hipFront+hipTurn+upperBack
+kneelinglatstretch | Kneeling lat stretch | seconds | No equipment | Back | 30-60 | mobility starter for:shoulder
+overheadtricepsstretch | Overhead triceps stretch | seconds | No equipment | Triceps | 30-60 | mobility one-sided starter for:shoulder
+crossbodyshoulderstretch | Cross-body shoulder stretch | seconds | No equipment | Shoulders | 30-60 | mobility one-sided starter for:shoulder
+neckstretch | Side neck stretch | seconds | No equipment | Neck | 30-60 | mobility one-sided starter for:neck
+neckrotation | Neck rotation | reps | No equipment | Neck | 12-20 | mobility alternating starter for:neck
+chintuck | Chin tuck | reps | No equipment | Neck | 12-20 | control free-path starter for:neck
+cobrastretch | Cobra stretch | seconds | No equipment | Abs | 30-60 | mobility starter
+sphinxstretch | Sphinx stretch | seconds | No equipment | Abs | 30-60 | mobility starter
+supinetwist | Supine spinal twist | reps | No equipment | Abs | 12-20 | mobility alternating starter for:upperBack
+threadtheneedle | Thread the needle | reps | No equipment | Shoulders, back | 12-20 | mobility one-sided starter for:upperBack
+quadrupedrocking | Quadruped rocking | reps | No equipment | Glutes | 12-20 | mobility starter for:hipTurn
+scapularcircles | Quadruped scapular push | reps | No equipment | Abs | 12-20 | control closed free-path starter for:shoulder
+legswingfront | Front-to-back leg swing | reps | No equipment | Hamstrings, hip flexors | 12-20 | mobility one-sided starter for:hamstring
+legswingside | Side-to-side leg swing | reps | No equipment | Glutes, inner thighs | 12-20 | mobility one-sided starter for:hipTurn
+armcircles | Arm circles | reps | No equipment | Shoulders | 12-20 | mobility starter for:shoulder
+wallangel | Wall angel | reps | No equipment | Back | 12-20 | mobility starter for:shoulder
+dowelhinge | Dowel hip hinge | reps | Stick | Glutes, hamstrings | 12-20 | control closed free-path starter for:hamstring+hinge
+lateralbandwalk | Lateral band walk | reps | Resistance band | Glutes | 12-20 | control closed guided-path starter for:kneeControl
+bridgemarch | Bridge march | reps | No equipment | Glutes | 12-20 | control closed free-path alternating starter for:kneeControl
+clockreach | Single-leg clock reach | reps | No equipment | Glutes | 12-20 | balance control closed free-path one-sided starter for:balance
+clamshell | Clamshell | reps | No equipment | Glutes | 12-20 | control open free-path one-sided starter for:kneeControl
+shouldercar | Shoulder CAR | reps | No equipment | Shoulders | 12-20 | mobility one-sided starter for:shoulder
+hipcar | Standing hip CAR | reps | No equipment | Glutes, hip flexors | 12-20 | mobility one-sided starter for:hipTurn
+quadrupedhipcar | Quadruped hip CAR | reps | No equipment | Glutes | 12-20 | mobility one-sided starter for:hipTurn
+kneecar | Knee CAR | reps | No equipment | Quads, hamstrings | 12-20 | mobility one-sided starter
+anklecar | Ankle CAR | reps | No equipment | Calves | 12-20 | mobility one-sided starter for:ankle
+wristcar | Wrist CAR | reps | No equipment | Forearms | 12-20 | mobility starter
+elbowcar | Elbow CAR | reps | No equipment | Biceps, triceps | 12-20 | mobility starter
+neckcar | Neck CAR | reps | No equipment | Neck | 12-20 | mobility starter for:neck
+thoraciccar | Thoracic CAR | reps | No equipment | Back, abs | 12-20 | mobility starter for:upperBack
+segmentalcatcow | Segmental cat-cow | reps | No equipment | Lower back | 12-20 | mobility starter for:upperBack
+jeffersoncurl | Jefferson curl | reps | Dumbbells | Lower back, hamstrings | 12-20 | mobility advanced for:hamstring
+crocodilebreathing | Crocodile breathing | seconds | No equipment | Abs | 30-60 | breathing starter for:breathing
+ninetyninetybreathing | 90/90 wall breathing | seconds | No equipment | Abs | 30-60 | breathing starter for:breathing
+rockbackbreathing | Rockback breathing | seconds | No equipment | Back | 30-60 | breathing starter for:upperBack+breathing
+beasthold | Bear hold | seconds | No equipment | Abs | 30-60 | control strength free-path for:trunk
+beastcrawl | Bear crawl | seconds | No equipment | Shoulders, abs | 20-45 | cardio alternating
+handkneecrawl | Hand-knee crawl | seconds | No equipment | Abs | 20-40 | control closed free-path alternating starter for:trunk
+loadedbeast | Loaded beast to plank | reps | No equipment | Shoulders, quads | 8-15 | strength free-path advanced
+crabwalk | Crab walk | seconds | No equipment | Triceps, glutes | 20-45 | cardio alternating
+crabreach | Crab reach | reps | No equipment | Back, glutes | 12-20 | mobility alternating starter
+sidekickthrough | Side kick-through | reps | No equipment | Abs | 10-20 | cardio alternating advanced
+apereach | Deep squat reach | reps | No equipment | Back, inner thighs | 12-20 | mobility alternating starter for:upperBack
+inchworm | Inchworm | reps | No equipment | Abs, hamstrings | 12-20 | mobility starter for:hamstring
+segmentalroll | Lower-body segmental roll | reps | No equipment | Abs | 12-20 | control free-path alternating starter for:trunk
+eggroll | Egg roll | reps | No equipment | Abs | 12-20 | mobility starter for:trunk
+singlelegbalance | Single-leg balance | seconds | No equipment | Glutes | 20-40 | balance one-sided starter for:balance
+tandemwalk | Tandem walk | seconds | No equipment | Glutes, calves | 20-40 | balance alternating starter for:balance
+toewalk | Toe walk | seconds | No equipment | Calves | 20-40 | control balance alternating starter for:balance
+bodyweightcalfraise | Bodyweight calf raise | reps | No equipment | Calves | 8-15 | strength closed single-joint free-path starter
+singlelegbodycalfraise | Single-leg bodyweight calf raise | reps | No equipment | Calves | 8-15 | strength closed single-joint free-path one-sided
+tibialisraise | Wall tibialis raise | reps | No equipment | Calves | 8-15 | control strength closed single-joint free-path for:ankle
+contractrelaxhamstring | Strap hamstring stretch | seconds | No equipment | Hamstrings | 30-60 | mobility one-sided starter for:hamstring
+rnthinge | Banded hip hinge | reps | Stick | Glutes, hamstrings | 12-20 | control closed guided-path starter for:hamstring+hinge
+rntsplitsquat | Band-resisted split squat | reps | Resistance band | Glutes, quads | 6-12 | control strength closed multi-joint guided-path one-sided for:kneeControl
+splitsquat | Split squat | reps | No equipment | Glutes, quads | 6-12 | strength closed multi-joint free-path one-sided starter for:kneeControl
+atgsplitsquat | ATG split squat | reps | No equipment | Quads | 6-12 | strength closed multi-joint free-path one-sided advanced
+forwardlunge | Forward lunge | reps | No equipment | Glutes, quads | 6-12 | strength closed multi-joint free-path one-sided
+reverselunge | Reverse lunge | reps | No equipment | Glutes, quads | 6-12 | strength closed multi-joint free-path one-sided starter
+walkinglunge | Walking lunge | reps | No equipment | Glutes, quads | 6-12 | strength closed multi-joint free-path alternating
+lateralsquatlunge | Lateral lunge | reps | No equipment | Glutes, quads, inner thighs | 6-12 | strength closed multi-joint free-path one-sided
+curtsylunge | Curtsy lunge | reps | No equipment | Glutes | 6-12 | strength closed multi-joint free-path one-sided
+cossacksquat | Cossack squat | reps | No equipment | Quads, inner thighs | 6-12 | strength closed multi-joint free-path one-sided for:hipTurn
+pistolsquat | Pistol squat | reps | No equipment | Glutes, quads | 6-12 | strength closed multi-joint free-path one-sided advanced
+shrimpsquat | Shrimp squat | reps | No equipment | Glutes, quads | 6-12 | strength closed multi-joint free-path one-sided advanced
+singlelegglutebridge | Single-leg glute bridge | reps | No equipment | Glutes | 6-12 | control strength closed multi-joint free-path one-sided for:kneeControl
+bodyweighthipthrust | Bodyweight hip thrust | reps | No equipment | Glutes | 6-12 | strength closed multi-joint free-path for:hinge
+firehydrant | Fire hydrant | reps | No equipment | Glutes | 8-15 | control strength open single-joint free-path one-sided for:kneeControl
+sidelyinglegraise | Side-lying leg raise | reps | No equipment | Glutes | 8-15 | control strength open single-joint free-path one-sided for:kneeControl
+kneepushup | Knee push-up | reps | No equipment | Chest | 6-12 | strength closed multi-joint free-path starter for:trunk
+inclinepushup | Incline push-up | reps | No equipment | Chest | 6-12 | strength closed multi-joint free-path starter for:trunk
+declinepushup | Decline push-up | reps | No equipment | Chest | 6-12 | strength closed multi-joint free-path
+diamondpushup | Diamond push-up | reps | No equipment | Triceps | 6-12 | strength closed multi-joint free-path
+widepushup | Wide push-up | reps | No equipment | Chest | 6-12 | strength closed multi-joint free-path
+pikepushup | Pike push-up | reps | No equipment | Shoulders | 6-12 | strength closed multi-joint free-path
+archerpushup | Archer push-up | reps | No equipment | Chest | 6-12 | strength closed multi-joint free-path alternating advanced
+handstandpushup | Handstand push-up | reps | No equipment | Shoulders, triceps | 6-12 | strength closed multi-joint free-path advanced
+crunch | Crunch | reps | No equipment | Abs | 8-15 | strength free-path
+situp | Sit-Up | reps | No equipment | Abs | 8-15 | strength free-path
+reversecrunch | Reverse crunch | reps | No equipment | Abs | 8-15 | strength free-path
+bicyclecrunch | Bicycle crunch | reps | No equipment | Abs | 8-15 | strength free-path alternating
+leglowering | Lying leg raise | reps | No equipment | Abs | 8-15 | strength free-path for:trunk
+flutterkick | Flutter kick | seconds | No equipment | Abs | 30-60 | strength free-path alternating
+vup | V-Up | reps | No equipment | Abs | 8-15 | strength free-path
+hollowhold | Hollow hold | seconds | No equipment | Abs | 30-60 | strength free-path
+heeltouch | Heel touch | reps | No equipment | Abs | 8-15 | strength free-path alternating
+copenhagenplank | Copenhagen plank | seconds | No equipment | Abs, inner thighs | 30-60 | strength free-path one-sided advanced
+plankshouldertap | Plank shoulder tap | reps | No equipment | Abs | 8-15 | strength free-path alternating for:trunk
+mountainclimber | Mountain climber | seconds | No equipment | Abs | 20-45 | cardio
+squatjump | Squat jump | reps | No equipment | Glutes, quads | 10-20 | power multi-joint free-path
+tuckjump | Tuck jump | reps | No equipment | Glutes, quads | 10-20 | power multi-joint free-path advanced
+lungejump | Jumping lunge | reps | No equipment | Glutes, quads | 10-20 | power multi-joint free-path alternating
+broadjump | Broad jump | reps | No equipment | Glutes, quads | 10-20 | power multi-joint free-path
+skaterjump | Skater jump | reps | No equipment | Glutes, quads | 10-20 | power multi-joint free-path alternating for:balance
+jumpingjack | Jumping jack | seconds | No equipment | Heart | 20-45 | cardio
+highknees | High knees | seconds | No equipment | Heart | 20-45 | cardio
+skipping | A-Skip | seconds | No equipment | Heart | 20-40 | cardio starter
+burpee | Burpee | reps | No equipment | Heart | 10-20 | power multi-joint free-path
+cablefrontraise | Cable front raise | reps | Cable | Shoulders | 10-15 | strength open single-joint guided-path
+standingcablerow | Standing single-arm cable row | reps | Cable | Back | 6-10 | strength open multi-joint guided-path one-sided
+cablereardelt | Cable rear delt fly | reps | Cable | Shoulders | 10-15 | strength open single-joint guided-path
+cableuprightrow | Cable upright row | reps | Cable | Shoulders, back | 6-10 | strength open multi-joint guided-path
+cablecrunch | Kneeling cable crunch | reps | Cable | Abs | 10-15 | strength guided-path
+woodchoplow | Low-to-high woodchop | reps | Cable | Abs | 6-10 | strength guided-path one-sided
+woodchopside | Horizontal woodchop | reps | Cable | Abs | 6-10 | strength guided-path one-sided
+halfkneelingchop | Half-kneeling chop | reps | Cable | Abs | 6-10 | control strength guided-path one-sided for:trunk
+halfkneelinglift | Half-kneeling lift | reps | Cable | Abs, glutes | 6-10 | control strength guided-path one-sided for:trunk
+cablepullthrough | Cable pull-through | reps | Cable | Glutes, hamstrings | 6-10 | strength closed multi-joint guided-path for:hinge
+cablehipadduction | Cable hip adduction | reps | Cable | Inner thighs | 10-15 | strength open single-joint guided-path one-sided
+cableexternalrotation | Cable external rotation | reps | Cable | Shoulders | 10-15 | control strength open single-joint guided-path one-sided for:shoulder
+cableinternalrotation | Cable internal rotation | reps | Cable | Shoulders | 10-15 | control strength open single-joint guided-path one-sided for:shoulder
+cablesquat | Cable squat | reps | Cable | Glutes, quads | 6-10 | strength closed multi-joint guided-path
+cableshrug | Cable shrug | reps | Cable | Back | 10-15 | strength open single-joint guided-path
+lyingcablecurl | Lying cable curl | reps | Cable | Biceps | 10-15 | strength open single-joint guided-path
+cableflyhigh | High-to-low cable fly | reps | Cable | Chest | 10-15 | strength open single-joint guided-path
+cableflylow | Low-to-high cable fly | reps | Cable | Chest | 10-15 | strength open single-joint guided-path
+cablepress | Standing cable press | reps | Cable | Chest | 6-10 | strength open multi-joint guided-path
+singlearmcablepress | Single-arm cable press | reps | Cable | Chest, abs | 6-10 | strength open multi-joint guided-path one-sided
+bayesiancurl | Bayesian curl | reps | Cable | Biceps | 10-15 | strength open single-joint guided-path one-sided
+cablelunge | Cable reverse lunge | reps | Cable | Glutes, quads | 6-10 | strength closed multi-joint guided-path one-sided
+cableshoulderpress | Cable shoulder press | reps | Cable | Shoulders | 6-10 | strength open multi-joint guided-path
+cabledoublebiceps | High cable curl | reps | Cable | Biceps | 10-15 | strength open single-joint guided-path
+cableyraise | Cable y raise | reps | Cable | Shoulders, back | 10-15 | strength open single-joint guided-path
+steprow | Cable step and row | reps | Cable | Back, glutes | 6-10 | strength open multi-joint guided-path one-sided
+steppress | Cable step and press | reps | Cable | Chest, quads | 6-10 | strength open multi-joint guided-path one-sided
+cablereversesquat | Cable reverse squat | reps | Cable | Hip flexors | 10-15 | strength open single-joint guided-path
+smithlunge | Smith lunge | reps | Smith machine | Glutes, quads | 6-10 | strength closed multi-joint fixed-path one-sided
+smithbulgariansplitsquat | Smith bulgarian split squat | reps | Smith machine | Glutes, quads | 6-10 | strength closed multi-joint fixed-path one-sided
+smithinclinepress | Smith incline press | reps | Smith machine | Chest | 6-10 | strength open multi-joint fixed-path
+smithclosegrippress | Smith close-grip press | reps | Smith machine | Triceps | 6-10 | strength open multi-joint fixed-path
+smithshoulderpress | Smith shoulder press | reps | Smith machine | Shoulders | 6-10 | strength open multi-joint fixed-path
+smithrow | Smith row | reps | Smith machine | Back | 6-10 | strength open multi-joint fixed-path
+smithromaniandeadlift | Smith romanian deadlift | reps | Smith machine | Glutes, hamstrings | 6-10 | strength closed multi-joint fixed-path
+smithshrug | Smith shrug | reps | Smith machine | Back | 10-15 | strength open single-joint fixed-path
+smithcalfraise | Smith calf raise | reps | Smith machine | Calves | 10-15 | strength closed single-joint fixed-path
+smithhipthrust | Smith hip thrust | reps | Smith machine | Glutes | 6-10 | strength closed multi-joint fixed-path
+declinedumbbellpress | Decline dumbbell press | reps | Dumbbells | Chest | 6-10 | strength open multi-joint free-path
+inclinedumbbellfly | Incline dumbbell fly | reps | Dumbbells | Chest | 10-15 | strength open single-joint free-path
+dumbbellpullover | Dumbbell pullover | reps | Dumbbells | Chest, back | 10-15 | strength open single-joint free-path
+arnoldpress | Arnold press | reps | Dumbbells | Shoulders | 6-10 | strength open multi-joint free-path
+standingdumbbellpress | Standing dumbbell press | reps | Dumbbells | Shoulders | 6-10 | strength open multi-joint free-path
+singlearmshoulderpress | Single-arm dumbbell shoulder press | reps | Dumbbells | Shoulders, abs | 6-10 | strength open multi-joint free-path one-sided
+dumbbellpushpress | Dumbbell push press | reps | Dumbbells | Shoulders, quads | 6-10 | power multi-joint free-path
+leaningrearfly | Chest-supported reverse fly | reps | Dumbbells | Shoulders | 10-15 | strength open single-joint free-path
+dumbbellshrug | Dumbbell shrug | reps | Dumbbells | Back | 10-15 | strength open single-joint free-path
+bentoverdumbbellrow | Bent-over dumbbell row | reps | Dumbbells | Back | 6-10 | strength open multi-joint free-path
+renegaderow | Renegade row | reps | Dumbbells | Back, abs | 10-15 | strength free-path alternating
+concentrationcurl | Concentration curl | reps | Dumbbells | Biceps | 10-15 | strength open single-joint free-path one-sided
+zottmancurl | Zottman curl | reps | Dumbbells | Biceps, forearms | 10-15 | strength open single-joint free-path
+crossbodyhammercurl | Cross-body hammer curl | reps | Dumbbells | Biceps, forearms | 10-15 | strength open single-joint free-path one-sided
+dumbbellskullcrusher | Dumbbell skull crusher | reps | Dumbbells | Triceps | 10-15 | strength open single-joint free-path
+tricepskickback | Triceps kickback | reps | Dumbbells | Triceps | 10-15 | strength open single-joint free-path one-sided
+singlearmoverheadtriceps | Single-arm overhead triceps | reps | Dumbbells | Triceps | 10-15 | strength open single-joint free-path one-sided
+tatepress | Tate press | reps | Dumbbells | Triceps | 10-15 | strength open single-joint free-path
+dumbbellwristcurl | Dumbbell wrist curl | reps | Dumbbells | Forearms | 10-15 | strength open single-joint free-path
+dumbbellwalkinglunge | Dumbbell walking lunge | reps | Dumbbells | Glutes, quads | 6-10 | strength closed multi-joint free-path alternating
+dumbbellreverselunge | Dumbbell reverse lunge | reps | Dumbbells | Glutes, quads | 6-10 | strength closed multi-joint free-path one-sided
+dumbbelllaterallunge | Dumbbell lateral lunge | reps | Dumbbells | Glutes, quads, inner thighs | 6-10 | strength closed multi-joint free-path one-sided
+dumbbellcurtsylunge | Dumbbell curtsy lunge | reps | Dumbbells | Glutes | 6-10 | strength closed multi-joint free-path one-sided
+dumbbellsplitsquat | Dumbbell split squat | reps | Dumbbells | Glutes, quads | 6-10 | strength closed multi-joint free-path one-sided
+dumbbellstepup | Dumbbell step-up | reps | Dumbbells | Glutes, quads | 6-10 | strength closed multi-joint free-path one-sided
+stepup | Step-Up | reps | Box | Glutes, quads | 6-12 | strength closed multi-joint free-path one-sided starter for:kneeControl
+singlelegromaniandeadlift | Single-leg romanian deadlift | reps | Dumbbells | Glutes, hamstrings | 6-10 | strength closed multi-joint free-path one-sided for:hamstring+balance
+declinebenchpress | Decline bench press | reps | Olympic bar | Chest | 6-10 | strength open multi-joint free-path
+floorbarbellpress | Barbell floor press | reps | Olympic bar | Chest, triceps | 6-10 | strength open multi-joint free-path
+pausedbenchpress | Paused bench press | reps | Olympic bar | Chest | 6-10 | strength open multi-joint free-path
+seatedbarbellpress | Seated barbell press | reps | Olympic bar | Shoulders | 6-10 | strength open multi-joint free-path
+barbellpushpress | Push press | reps | Olympic bar | Shoulders, quads | 6-10 | power multi-joint free-path
+sumodeadlift | Sumo deadlift | reps | Olympic bar | Glutes, quads, inner thighs | 6-10 | strength closed multi-joint free-path
+rackpull | Rack pull | reps | Olympic bar | Back, lower back, glutes | 6-10 | strength closed multi-joint free-path
+deficitdeadlift | Deficit deadlift | reps | Olympic bar | Lower back, glutes, hamstrings | 6-10 | strength closed multi-joint free-path advanced
+pendlayrow | Pendlay row | reps | Olympic bar | Back | 6-10 | strength open multi-joint free-path
+underhandrow | Underhand barbell row | reps | Olympic bar | Biceps, back | 6-10 | strength open multi-joint free-path
+yatesrow | Yates row | reps | Olympic bar | Back | 6-10 | strength open multi-joint free-path
+sealrow | Seal row | reps | Olympic bar | Back | 6-10 | strength open multi-joint free-path
+goodmorning | Good morning | reps | Olympic bar | Lower back, hamstrings | 6-10 | strength closed multi-joint free-path
+seatedgoodmorning | Seated good morning | reps | Olympic bar | Lower back, inner thighs | 6-10 | strength closed multi-joint free-path
+pausedsquat | Paused squat | reps | Olympic bar | Glutes, quads | 6-10 | strength closed multi-joint free-path
+boxsquat | Box squat | reps | Olympic bar | Glutes, quads | 6-10 | strength closed multi-joint free-path
+lowbarsquat | Low-bar squat | reps | Olympic bar | Glutes, quads, hamstrings | 6-10 | strength closed multi-joint free-path
+zerchersquat | Zercher squat | reps | Olympic bar | Glutes, quads | 6-10 | strength closed multi-joint free-path
+overheadsquat | Overhead squat | reps | Olympic bar | Glutes, quads | 6-10 | strength closed multi-joint free-path advanced
+barbelllunge | Barbell lunge | reps | Olympic bar | Glutes, quads | 6-10 | strength closed multi-joint free-path one-sided
+barbellwalkinglunge | Barbell walking lunge | reps | Olympic bar | Glutes, quads | 6-10 | strength closed multi-joint free-path alternating
+barbellreverselunge | Barbell reverse lunge | reps | Olympic bar | Glutes, quads | 6-10 | strength closed multi-joint free-path one-sided
+barbellsplitsquat | Barbell split squat | reps | Olympic bar | Glutes, quads | 6-10 | strength closed multi-joint free-path one-sided
+barbellbulgariansplitsquat | Barbell bulgarian split squat | reps | Olympic bar | Glutes, quads | 6-10 | strength closed multi-joint free-path one-sided
+barbellstepup | Barbell step-up | reps | Olympic bar | Glutes, quads | 6-10 | strength closed multi-joint free-path one-sided
+barbellglutebridge | Barbell glute bridge | reps | Olympic bar | Glutes | 6-10 | strength closed multi-joint free-path
+barbellshrug | Barbell shrug | reps | Olympic bar | Back | 10-15 | strength open single-joint free-path
+barbellcalfraise | Barbell calf raise | reps | Olympic bar | Calves | 10-15 | strength closed single-joint free-path
+barbellskullcrusher | Barbell skull crusher | reps | Olympic bar | Triceps | 10-15 | strength open single-joint free-path
+ezskullcrusher | EZ-bar skull crusher | reps | EZ bar | Triceps | 10-15 | strength open single-joint free-path
+jmpress | JM press | reps | Olympic bar | Triceps | 6-10 | strength open multi-joint free-path
+barbellwristcurl | Barbell wrist curl | reps | Olympic bar | Forearms | 10-15 | strength open single-joint free-path
+reversewristcurl | Reverse wrist curl | reps | Olympic bar | Forearms | 10-15 | strength open single-joint free-path
+ezbarcurl | EZ-bar curl | reps | EZ bar | Biceps | 10-15 | strength open single-joint free-path
+ezreversecurl | EZ-bar reverse curl | reps | EZ bar | Biceps, forearms | 10-15 | strength open single-joint free-path
+ezoverheadtriceps | EZ-bar overhead triceps | reps | EZ bar | Triceps | 10-15 | strength open single-joint free-path
+barbellpreachercurl | Barbell preacher curl | reps | Olympic bar | Biceps | 10-15 | strength open single-joint free-path
+ezpreachercurl | EZ-bar preacher curl | reps | EZ bar | Biceps | 10-15 | strength open single-joint free-path
+dumbbellpreachercurl | Single-arm dumbbell preacher curl | reps | Dumbbells | Biceps | 10-15 | strength open single-joint free-path one-sided
+spidercurl | Spider curl | reps | EZ bar | Biceps | 10-15 | strength open single-joint free-path
+barrollout | Barbell rollout | reps | Olympic bar | Abs | 8-15 | strength free-path advanced
+trapbardeadlift | Trap bar deadlift | reps | Trap bar | Glutes, quads | 6-10 | strength closed multi-joint free-path
+trapbarshrug | Trap bar shrug | reps | Trap bar | Back | 10-15 | strength open single-joint free-path
+trapbarcarry | Trap bar carry | seconds | Trap bar | Back, forearms | 30-60 | strength closed multi-joint free-path
+trapbarjump | Trap bar jump | reps | Trap bar | Glutes, quads | 8-15 | power multi-joint free-path
+landminetwohandpress | Two-hand landmine press | reps | Olympic bar | Chest, shoulders | 6-10 | strength open multi-joint guided-path
+landminesquat | Landmine squat | reps | Olympic bar | Glutes, quads | 6-10 | strength closed multi-joint guided-path
+landmineromaniandeadlift | Landmine romanian deadlift | reps | Olympic bar | Glutes, hamstrings | 6-10 | strength closed multi-joint guided-path
+landminerow | Single-arm landmine row | reps | Olympic bar | Back | 6-10 | strength open multi-joint guided-path one-sided
+landminerotation | Landmine rotation | reps | Olympic bar | Abs | 6-10 | strength guided-path alternating
+landminereverselunge | Landmine reverse lunge | reps | Olympic bar | Glutes, quads | 6-10 | strength closed multi-joint guided-path one-sided
+powerclean | Power clean | reps | Olympic bar | Back, glutes, quads | 6-10 | power multi-joint free-path advanced
+hangclean | Hang clean | reps | Olympic bar | Back, glutes, quads | 6-10 | power multi-joint free-path advanced
+pushjerk | Push jerk | reps | Olympic bar | Shoulders, quads | 6-10 | power multi-joint free-path advanced
+cleanandjerk | Clean and jerk | reps | Olympic bar | Back, glutes, quads | 6-10 | power multi-joint free-path advanced
+powersnatch | Power snatch | reps | Olympic bar | Back, glutes, quads | 6-10 | power multi-joint free-path advanced
+hangsnatch | Hang snatch | reps | Olympic bar | Back, glutes, quads | 6-10 | power multi-joint free-path advanced
+cleanpull | Clean pull | reps | Olympic bar | Back, glutes, quads | 6-10 | power multi-joint free-path advanced
+highpull | High pull | reps | Olympic bar | Shoulders, back, glutes | 6-10 | power multi-joint free-path advanced
+singlearmswing | Single-arm kettlebell swing | reps | Kettlebell | Glutes, hamstrings | 6-10 | power multi-joint free-path one-sided
+kettlebellclean | Kettlebell clean | reps | Kettlebell | Glutes, hamstrings | 6-10 | power multi-joint free-path one-sided
+kettlebellsnatch | Kettlebell snatch | reps | Kettlebell | Shoulders, glutes, hamstrings | 6-10 | power multi-joint free-path one-sided advanced
+kettlebellpress | Kettlebell press | reps | Kettlebell | Shoulders | 6-10 | strength open multi-joint free-path one-sided
+kettlebellcleanandpress | Kettlebell clean and press | reps | Kettlebell | Shoulders, glutes | 6-10 | power multi-joint free-path one-sided advanced
+kettlebellhalo | Kettlebell halo | reps | Kettlebell | Shoulders | 12-20 | mobility starter for:shoulder
+kettlebellwindmill | Kettlebell windmill | reps | Kettlebell | Abs, glutes | 6-10 | strength mixed multi-joint free-path one-sided advanced
+kettlebellromaniandeadlift | Kettlebell romanian deadlift | reps | Kettlebell | Glutes, hamstrings | 6-10 | strength closed multi-joint free-path
+kettlebellsumodeadlift | Kettlebell sumo deadlift | reps | Kettlebell | Glutes, inner thighs | 6-10 | strength closed multi-joint free-path
+kettlebellrow | Single-arm kettlebell row | reps | Kettlebell | Back | 6-10 | strength open multi-joint free-path one-sided
+kettlebellracksquat | Kettlebell front rack squat | reps | Kettlebell | Glutes, quads | 6-10 | strength closed multi-joint free-path
+kettlebellrackcarry | Kettlebell rack carry | seconds | Kettlebell | Abs | 30-60 | strength closed multi-joint free-path one-sided
+overheadcarry | Overhead carry | seconds | Kettlebell | Shoulders, abs | 30-60 | strength closed multi-joint free-path one-sided
+kettlebellfigureeight | Kettlebell figure eight | reps | Kettlebell | Lower back, glutes | 8-15 | cardio alternating
+turkishgetup | Turkish get-up | reps | Kettlebell | Shoulders, abs, glutes | 6-10 | strength mixed multi-joint free-path one-sided advanced for:balance
+chinup | Chin-Up | reps | Pull-up bar | Biceps, back | 6-12 | strength closed multi-joint free-path
+neutralgrippullup | Neutral-grip pull-up | reps | Pull-up bar | Back | 6-12 | strength closed multi-joint free-path
+widegrippullup | Wide-grip pull-up | reps | Pull-up bar | Back | 6-12 | strength closed multi-joint free-path
+negativepullup | Negative pull-up | reps | Pull-up bar | Back | 6-12 | strength closed multi-joint free-path
+deadhang | Dead hang | seconds | Pull-up bar | Forearms | 30-60 | mobility strength closed free-path for:shoulder
+scapularpullup | Scapular pull-up | reps | Pull-up bar | Back | 8-15 | control strength closed single-joint free-path for:shoulder
+hangingkneeraise | Hanging knee raise | reps | Pull-up bar | Abs | 8-15 | strength free-path
+toestobar | Toes to bar | reps | Pull-up bar | Abs | 8-15 | strength free-path advanced
+windshieldwiper | Windshield wiper | reps | Pull-up bar | Abs | 8-15 | strength free-path advanced
+chestdip | Chest dip | reps | Parallel bars | Chest | 6-12 | strength closed multi-joint free-path
+lsit | L-Sit | seconds | Parallel bars | Abs, hip flexors | 30-60 | strength free-path advanced
+muscleup | Muscle-Up | reps | Pull-up bar | Chest, triceps, back | 6-12 | strength closed multi-joint free-path advanced
+invertedrow | Inverted row | reps | Smith machine | Back | 6-12 | strength closed multi-joint free-path
+horizontallegpress | Seated horizontal leg press | reps | Horizontal leg press machine | Glutes, quads | 6-10 | strength closed multi-joint fixed-path
+singleleghorizontallegpress | Single-leg horizontal leg press | reps | Horizontal leg press machine | Glutes, quads | 6-10 | strength closed multi-joint fixed-path one-sided
+horizontallegpresscalf | Horizontal leg press calf press | reps | Horizontal leg press machine | Calves | 10-15 | strength closed single-joint fixed-path
+pendulumsquat | Pendulum squat | reps | Pendulum squat machine | Glutes, quads | 6-10 | strength closed multi-joint fixed-path
+pendulumsquatnarrow | Narrow-stance pendulum squat | reps | Pendulum squat machine | Quads | 6-10 | strength closed multi-joint fixed-path
+vsquat | V-Squat | reps | V-squat machine | Glutes, quads | 6-10 | strength closed multi-joint fixed-path
+reversevsquat | Reverse v-squat | reps | V-squat machine | Glutes, quads | 6-10 | strength closed multi-joint fixed-path
+machinegoodmorning | Machine good morning | reps | V-squat machine | Glutes, hamstrings | 6-10 | strength closed multi-joint fixed-path
+reversehacksquat | Reverse hack squat | reps | Hack squat | Glutes, quads | 6-10 | strength closed multi-joint fixed-path
+beltsquat | Belt squat | reps | Belt squat machine | Glutes, quads | 6-10 | strength closed multi-joint guided-path
+widebeltsquat | Wide-stance belt squat | reps | Belt squat machine | Glutes, quads, inner thighs | 6-10 | strength closed multi-joint guided-path
+beltsquatmarch | Belt squat march | seconds | Belt squat machine | Glutes | 20-45 | cardio alternating
+beltsquatromaniandeadlift | Belt squat romanian deadlift | reps | Belt squat machine | Glutes, hamstrings | 6-10 | strength closed multi-joint guided-path
+standinglegcurl | Standing single-leg curl | reps | Standing leg curl machine | Hamstrings | 10-15 | strength open single-joint fixed-path one-sided
+multihipextension | Machine hip extension | reps | Multi-hip machine | Glutes | 10-15 | strength open single-joint fixed-path one-sided
+multihipflexion | Machine hip flexion | reps | Multi-hip machine | Hip flexors | 10-15 | strength open single-joint fixed-path one-sided
+multihipabduction | Machine standing hip abduction | reps | Multi-hip machine | Glutes | 10-15 | strength open single-joint fixed-path one-sided
+multihipadduction | Machine standing hip adduction | reps | Multi-hip machine | Inner thighs | 10-15 | strength open single-joint fixed-path one-sided
+seatedcalfraise | Seated calf raise | reps | Seated calf machine | Calves | 10-15 | strength closed single-joint fixed-path
+tibiamachine | Tibia raise machine | reps | Tibialis machine | Calves | 10-15 | strength open single-joint fixed-path
+nordiccurl | Nordic curl | reps | Nordic curl bench | Hamstrings | 8-15 | strength closed single-joint free-path advanced
+assistednordiccurl | Band-assisted nordic curl | reps | Nordic curl bench | Hamstrings | 8-15 | strength closed single-joint free-path
+glutehamraise | Glute-ham raise | reps | GHD bench | Glutes, hamstrings | 8-15 | strength closed multi-joint free-path advanced
+ghdsitup | GHD sit-up | reps | GHD bench | Abs | 8-15 | strength free-path advanced
+reversehyper | Reverse hyper | reps | Reverse hyper machine | Glutes | 6-10 | strength open single-joint fixed-path
+sidebendbench | 45-degree side bend | reps | Hyperextension bench | Lower back, abs | 6-12 | strength free-path one-sided
+machineinclinepress | Machine incline press | reps | Incline press machine | Chest, shoulders | 6-10 | strength open multi-joint fixed-path
+machinedeclinepress | Machine decline press | reps | Decline press machine | Chest | 6-10 | strength open multi-joint fixed-path
+machinedip | Seated dip machine | reps | Dip machine | Triceps | 6-10 | strength open multi-joint fixed-path
+machineshrug | Machine shrug | reps | Shrug machine | Back | 10-15 | strength open single-joint fixed-path
+highrow | High row | reps | High row machine | Back | 6-10 | strength open multi-joint fixed-path
+singlearmhighrow | Single-arm high row | reps | High row machine | Back | 6-10 | strength open multi-joint fixed-path one-sided
+lowrow | Low row | reps | Low row machine | Back | 6-10 | strength open multi-joint fixed-path
+chestsupportedtbarrow | Chest-supported t-bar row | reps | Chest-supported T-bar row | Back | 6-10 | strength open multi-joint fixed-path
+machinepullover | Pullover machine | reps | Pullover machine | Back | 10-15 | strength open single-joint fixed-path
+assisteddip | Assisted dip | reps | Assisted pull-up and dip machine | Triceps | 6-12 | strength closed multi-joint guided-path
+backextensionmachine | Back extension machine | reps | Back extension machine | Lower back | 6-10 | strength open single-joint fixed-path
+obliquecrunchmachine | Machine twisting crunch | reps | Crunch machine | Abs | 10-15 | strength fixed-path one-sided
+neckextension | Neck extension machine | reps | Neck machine | Back of neck | 10-15 | strength fixed-path
+neckflexion | Neck flexion machine | reps | Neck machine | Neck | 10-15 | strength fixed-path
+necksideflexion | Neck side flexion machine | reps | Neck machine | Neck | 10-15 | strength fixed-path one-sided
+griptrainer | Hand gripper | reps | Hand gripper | Forearms | 8-15 | strength free-path
+bandrow | Band row | reps | Resistance band | Back | 6-12 | strength open multi-joint guided-path starter
+bandpulldown | Band lat pulldown | reps | Resistance band | Back | 6-12 | strength open multi-joint guided-path
+bandchestpress | Band chest press | reps | Resistance band | Chest | 6-12 | strength open multi-joint guided-path starter
+bandcurl | Band curl | reps | Resistance band | Biceps | 8-15 | strength open single-joint guided-path
+bandpushdown | Band pushdown | reps | Resistance band | Triceps | 8-15 | strength open single-joint guided-path
+bandshoulderpress | Band shoulder press | reps | Resistance band | Shoulders | 6-12 | strength open multi-joint guided-path
+bandlateralraise | Band lateral raise | reps | Resistance band | Shoulders | 8-15 | strength open single-joint guided-path
+bandsquat | Band squat | reps | Resistance band | Glutes, quads | 6-12 | strength closed multi-joint guided-path
+bandglutebridge | Banded glute bridge | reps | Resistance band | Glutes | 6-12 | strength closed multi-joint guided-path
+bandexternalrotation | Band external rotation | reps | Resistance band | Shoulders | 12-20 | control open guided-path starter for:shoulder
+bandassistedpullup | Band-assisted pull-up | reps | Pull-up bar | Back | 6-12 | strength closed multi-joint guided-path
+bandgoodmorning | Band good morning | reps | Resistance band | Lower back, hamstrings | 6-12 | strength closed multi-joint guided-path
+trxrow | Suspension row | reps | Suspension trainer | Back | 6-12 | strength closed multi-joint free-path
+trxpushup | Suspension push-up | reps | Suspension trainer | Chest | 6-12 | strength closed multi-joint free-path
+trxcurl | Suspension curl | reps | Suspension trainer | Biceps | 8-15 | strength closed single-joint free-path
+trxtriceps | Suspension triceps extension | reps | Suspension trainer | Triceps | 8-15 | strength closed single-joint free-path
+trxyfly | Suspension y-fly | reps | Suspension trainer | Shoulders, back | 8-15 | strength closed single-joint free-path
+trxsquat | Suspension squat | reps | Suspension trainer | Glutes, quads | 6-12 | strength closed multi-joint free-path
+trxpistol | Suspension single-leg squat | reps | Suspension trainer | Glutes, quads | 6-12 | strength closed multi-joint free-path one-sided advanced
+trxlunge | Suspension lunge | reps | Suspension trainer | Glutes, quads | 6-12 | strength closed multi-joint free-path one-sided
+trxhamstringcurl | Suspension hamstring curl | reps | Suspension trainer | Hamstrings | 8-15 | strength closed single-joint free-path
+trxplank | Suspension plank | seconds | Suspension trainer | Abs | 30-60 | strength free-path
+trxpike | Suspension pike | reps | Suspension trainer | Abs | 8-15 | strength free-path advanced
+trxkneetuck | Suspension knee tuck | reps | Suspension trainer | Abs | 8-15 | strength free-path
+ballcrunch | Stability ball crunch | reps | Stability ball | Abs | 8-15 | strength free-path
+ballhamstringcurl | Stability ball hamstring curl | reps | Stability ball | Hamstrings | 8-15 | strength closed single-joint free-path
+ballpike | Stability ball pike | reps | Stability ball | Abs | 8-15 | strength free-path advanced
+ballwallsquat | Ball wall squat | reps | Stability ball | Quads | 6-12 | strength closed multi-joint free-path
+stirthepot | Stir the pot | seconds | Stability ball | Abs | 30-60 | strength free-path
+ballbackextension | Stability ball back extension | reps | Stability ball | Lower back | 6-12 | strength closed multi-joint free-path
+ballpass | Ball pass | reps | Stability ball | Abs | 8-15 | strength free-path
+medballslam | Medicine ball slam | reps | Medicine balls | Back, abs | 8-15 | power multi-joint free-path
+wallball | Wall ball | reps | Medicine balls | Shoulders, glutes, quads | 8-15 | power multi-joint free-path
+medballchestpass | Medicine ball chest pass | reps | Medicine balls | Chest | 8-15 | power multi-joint free-path
+medballsidethrow | Rotational medicine ball throw | reps | Medicine balls | Abs, glutes | 8-15 | power multi-joint free-path one-sided
+medballbackthrow | Overhead backward throw | reps | Medicine balls | Lower back, glutes, hamstrings | 8-15 | power multi-joint free-path
+boxjump | Box jump | reps | Plyo box | Glutes, quads | 10-20 | power multi-joint free-path
+depthdrop | Depth drop | reps | Plyo box | Glutes, quads | 10-20 | power multi-joint free-path
+lateralstepup | Lateral step-up | reps | Box | Glutes, quads | 6-12 | strength closed multi-joint free-path one-sided for:kneeControl
+stepdown | Step-Down | reps | Box | Glutes, quads | 6-12 | control strength closed multi-joint free-path one-sided for:ankle+kneeControl+balance
+abwheel | Ab wheel rollout | reps | Ab wheel | Abs | 8-15 | strength free-path
+standingabwheel | Standing ab wheel rollout | reps | Ab wheel | Abs | 8-15 | strength free-path advanced
+battleropewave | Alternating rope waves | seconds | Battle ropes | Heart | 20-45 | cardio
+battleropedouble | Double rope waves | seconds | Battle ropes | Heart | 20-45 | cardio
+battleropeslam | Rope slams | seconds | Battle ropes | Heart | 20-45 | cardio
+sledpush | Sled push | seconds | Push sled | Glutes, quads | 20-45 | cardio free-path
+sledpull | Sled row pull | reps | Push sled | Back | 8-15 | cardio free-path
+sledbackward | Backward sled drag | seconds | Push sled | Quads | 20-45 | cardio free-path
+sandbagtoshoulder | Sandbag to shoulder | reps | Sandbags | Lower back, glutes, quads | 8-15 | power multi-joint free-path one-sided
+bearhugsquat | Bear hug squat | reps | Sandbags | Glutes, quads | 6-10 | strength closed multi-joint free-path
+bearhugcarry | Bear hug carry | seconds | Sandbags | Lower back, abs | 30-60 | strength closed multi-joint free-path
+jumprope | Jump rope | seconds | Jump rope | Heart | 20-45 | cardio
+doubleunder | Double under | seconds | Jump rope | Heart | 20-45 | cardio advanced
+platehalo | Plate halo | reps | Weight plates | Shoulders | 12-20 | mobility starter for:shoulder
+platefrontraise | Plate front raise | reps | Weight plates | Shoulders | 10-15 | strength open single-joint free-path
+platesqueezepress | Plate squeeze press | reps | Weight plates | Chest | 6-10 | strength open multi-joint free-path
+platecarry | Plate pinch carry | seconds | Weight plates | Forearms | 30-60 | strength closed multi-joint free-path
+foamrollback | Foam roll upper back | seconds | Foam roller | Back | 30-60 | release starter for:upperBack
+foamrollquads | Foam roll quads | seconds | Foam roller | Quads | 30-60 | release starter for:hipFront
+foamrollcalves | Foam roll calves | seconds | Foam roller | Calves | 30-60 | release starter for:ankle
+foamrollglutes | Foam roll glutes | seconds | Foam roller | Glutes | 30-60 | release starter for:hipTurn
+foamrollit | Foam roll outer thigh | seconds | Foam roller | Glutes, quads | 30-60 | release starter for:hipTurn
+foamrolllats | Foam roll lats | seconds | Foam roller | Back | 30-60 | release starter for:shoulder
+dumbbellhipthrust | Dumbbell hip thrust | reps | Dumbbells | Glutes | 6-10 | strength closed multi-joint free-path
+dumbbellcalfraise | Single-leg dumbbell calf raise | reps | Dumbbells | Calves | 10-15 | strength closed single-joint free-path one-sided
+dumbbellsidebend | Dumbbell side bend | reps | Dumbbells | Lower back, abs | 10-15 | strength free-path one-sided
+dumbbellthruster | Dumbbell thruster | reps | Dumbbells | Shoulders, glutes, quads | 8-15 | power multi-joint free-path
+dumbbellsnatch | Dumbbell snatch | reps | Dumbbells | Back, glutes, hamstrings | 8-15 | power multi-joint free-path one-sided
+proneytw | Prone y-t-w | reps | Dumbbells | Back | 12-20 | control open free-path starter for:shoulder
+lyingexternalrotation | Side-lying external rotation | reps | Dumbbells | Shoulders | 12-20 | control open free-path one-sided starter for:shoulder
+crossbodylateralraise | Leaning lateral raise | reps | Dumbbells | Shoulders | 10-15 | strength open single-joint free-path one-sided
+treadmillrun | Treadmill run | seconds | Treadmill | Heart | 300-600 | cardio
+inclinewalk | Incline walk | seconds | Treadmill | Heart | 300-600 | cardio starter
+treadmillsprint | Sprint intervals | seconds | Treadmill | Heart | 20-45 | cardio
+curvedtreadmill | Curved treadmill run | seconds | Curved treadmill | Heart | 300-600 | cardio
+recumbentbike | Recumbent bike | seconds | Recumbent bike | Heart | 300-600 | cardio starter
+spinningstanding | Standing spin climb | seconds | Stationary bike | Heart | 20-45 | cardio
+skierg | SkiErg | seconds | SkiErg | Heart | 300-600 | cardio
+jacobsladder | Jacob's ladder | seconds | Jacobs Ladder | Heart | 60-120 | cardio
+hipcircles | Hip circles | reps | No equipment | Glutes, hip flexors | 12-20 | mobility starter for:hipTurn
+headnods | Head nods and rotations | reps | No equipment | Neck, back of neck | 12-20 | control free-path starter for:neck
+armroll | Upper-body segmental roll | reps | No equipment | Abs | 12-20 | control free-path alternating starter for:trunk
+wallsupportedreach | Wall-supported reach | reps | No equipment | Abs | 12-20 | mobility starter for:breathing
+seatedbreathing | Seated belly breathing | seconds | No equipment | Abs | 60-120 | breathing starter for:breathing
+threemonthsupine | 3-month supine hold | seconds | No equipment | Abs | 60-120 | control free-path starter for:trunk+breathing
+threemonthprone | 3-month prone lift | reps | No equipment | Back, lower back | 12-20 | control free-path starter for:trunk
+obliquesit | 7-month oblique sit | reps | No equipment | Shoulders, abs | 12-20 | control free-path one-sided starter for:trunk
+quadrupedrockforward | Quadruped rock forward | reps | No equipment | Shoulders, abs | 12-20 | mobility starter
+headledrocking | Head-led rocking | reps | No equipment | Lower back, back of neck | 12-20 | mobility starter for:neck
+bearfootlift | Bear foot lift | reps | No equipment | Abs | 8-15 | control strength free-path one-sided for:trunk
+frontstep | Front step | reps | No equipment | Quads, hip flexors | 12-20 | mobility one-sided starter
+scorpionreach | Scorpion reach | reps | No equipment | Abs, glutes | 12-20 | mobility one-sided advanced for:upperBack
+hiphover | 90/90 hover | reps | No equipment | Glutes | 12-20 | mobility one-sided starter for:hipTurn
+pailsfront | 90/90 front leg PAILs/RAILs | seconds | No equipment | Glutes | 10-20 | mobility one-sided starter for:hipTurn
+pailsback | 90/90 back leg PAILs/RAILs | seconds | No equipment | Glutes | 10-20 | mobility one-sided starter for:hipTurn
+rntsquat | Banded-knee squat | reps | Resistance band | Glutes, quads | 12-20 | control closed guided-path starter for:kneeControl
+squatbandreach | Deep squat band reach | seconds | Resistance band | Shoulders, back | 20-40 | mobility starter
+kotcalfraise | Knees-over-toes calf raise | reps | No equipment | Calves | 8-15 | strength closed single-joint free-path for:ankle
+petersenstepup | Petersen step-up | reps | Box | Quads | 6-12 | control strength closed multi-joint free-path one-sided for:kneeControl
+pnfd1up | D1 flexion pattern | reps | Resistance band | Chest, shoulders | 12-20 | control open guided-path one-sided starter for:shoulder
+pnfd1down | D1 extension pattern | reps | Resistance band | Shoulders, back | 12-20 | control open guided-path one-sided starter for:shoulder
+pnfd2up | D2 flexion pattern | reps | Resistance band | Shoulders | 12-20 | control open guided-path one-sided starter for:shoulder
+pnfd2down | D2 extension pattern | reps | Resistance band | Chest, back | 12-20 | control open guided-path one-sided starter for:shoulder
+legdiagonalin | Leg diagonal (D1) | reps | No equipment | Hip flexors, inner thighs | 12-20 | mobility one-sided starter for:hipTurn
+legdiagonalout | Leg diagonal (D2) | reps | No equipment | Glutes, hip flexors | 12-20 | mobility one-sided starter for:hipTurn
+snapdown | Snap down | reps | No equipment | Glutes, quads | 12-20 | power multi-joint free-path starter for:kneeControl
+pogojump | Pogo jumps | seconds | No equipment | Calves | 10-20 | power multi-joint free-path
+singleleghop | Single-leg hop | seconds | No equipment | Quads, calves | 10-20 | power multi-joint free-path one-sided advanced
+singlelegdroplanding | Single-leg drop landing | reps | Plyo box | Glutes, quads | 10-20 | power multi-joint free-path one-sided advanced for:balance
+depthjump | Depth jump | reps | Plyo box | Glutes, quads | 10-20 | power multi-joint free-path advanced
+lateraljumpstick | Lateral jump and stick | reps | No equipment | Glutes, quads | 10-20 | power multi-joint free-path alternating advanced
+rotationalboxjump | Rotational box jump | reps | Plyo box | Abs, glutes, quads | 10-20 | power multi-joint free-path one-sided advanced
+halfkneelingsidethrow | Half-kneeling side throw | reps | Medicine balls | Abs, glutes | 8-15 | power multi-joint free-path one-sided
+stepsidethrow | Side throw with step | reps | Medicine balls | Abs, glutes | 8-15 | power multi-joint free-path one-sided

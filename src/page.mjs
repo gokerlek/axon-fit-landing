@@ -14,3 +14,6 @@ export const renderReturn = () => `<!doctype html>
 export const renderProgram = () => `<!doctype html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><title>Open Moves</title><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/open-moves-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/fonts/inter.css"><link rel="stylesheet" href="/program.css"><script src="/cihaz.js"></script><script type="module" src="/program-page.mjs"></script></head>
 <body><main class="program"><a class="marka" href="/"><span>${mark}</span>Open Moves</a><div id="program" aria-live="polite"></div></main></body></html>`;
+
+/** Uygulaması olmayan kendi yapay zekasına vereceği metni burada hazırlar. Seçilenler sayfada kalır. */
+export const renderAsk = () => renderProgram().replace('<main class="program">', '<main class="program ask">').replace('<div id="program" aria-live="polite"></div>', '<div id="ask"></div>').replace('/program-page.mjs', '/ask-page.mjs');
