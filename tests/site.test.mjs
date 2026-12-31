@@ -110,3 +110,11 @@ test('hareket listesi yayınlanır ama menüde, haritada ve aramada yoktur', asy
     assert.equal(headers.find(rule => rule.source.startsWith('/moves')).headers[0].value, 'noindex');
   } finally { await rm(output, { recursive: true, force: true }); }
 });
+
+test('kare kodlar uygulamanın tanıdığı adresi taşır', async () => {
+  const read = name => readFile(new URL(`../${name}`, import.meta.url), 'utf8'), start = 'https://axon-fit.vercel.app/p#';
+  const { link } = JSON.parse(await read('public/data/qr.json'));
+  assert.ok(link.startsWith(start)); assert.ok(html.includes(`href="${link}"`)); assert.ok(parseProgram(findProgram(link)));
+  const page = await read('src/program-page.mjs');
+  assert.match(page, /site = 'https:\/\/axon-fit\.vercel\.app'/); assert.match(page, /`\$\{site\}\/p#/); assert.doesNotMatch(page, /location\.origin/);
+});
