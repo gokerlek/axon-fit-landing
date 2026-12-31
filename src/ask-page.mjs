@@ -8,7 +8,7 @@ const say = isTurkish ? {
   days: 'Haftada kaç gün?', day: n => `Haftada ${n} gün`, level: 'Ne kadar zamandır çalışıyorsun?', levels: { new: 'Yeni başlıyorum', returning: 'Uzun ara verdim', regular: 'Düzenli çalışıyorum' },
   pain: 'Ağrıyan yerin var mı?', none: 'Ağrım yok', noPain: 'Ağrım yok', areas: { neck: 'Boyun', shoulder: 'Omuz', elbow: 'Dirsek', wrist: 'El bileği', upperBack: 'Sırt', lowerBack: 'Bel', hip: 'Kalça', knee: 'Diz', ankle: 'Ayak bileği' },
   care: 'Ne zaman başladığını ve ne kadar şiddetli olduğunu aşağıya yaz. Şiddetliyse, yeniyse ya da uyuşma varsa önce bir sağlık uzmanına git.',
-  health: 'Kalp, damar, şeker ya da böbrek hastalığın, hamileliğin, yeni doğum ya da ameliyatın varsa programa başlamadan önce doktoruna sor.',
+  doctor: 'Kalp, damar, şeker ya da böbrek hastalığın, hamileliğin, yeni doğum ya da ameliyatın varsa programa başlamadan önce doktoruna sor.',
   note: 'Başka ne bilsin?', noteHint: 'Hastalığın, aletlerin, ölçülerin, sevmediğin hareketler', copy: 'Metni kopyala', copied: 'Kopyalandı. Yapay zekana yapıştır.', manual: 'Kopyalanamadı. Aşağıdaki metni seçip kopyala.', show: 'Metnin tamamı',
   safe: 'Seçtiklerin bu sayfada kalır, siteye gönderilmez.', failed: 'Metin yüklenemedi. Sayfayı yenile.', fallback: { wish: 'Bana uygun, dengeli bir program.', level: 'belirtmedim' },
 } : {
@@ -17,7 +17,7 @@ const say = isTurkish ? {
   days: 'How many days a week?', day: n => n === 1 ? 'One day a week' : `${n} days a week`, level: 'How long have you been training?', levels: { new: 'Just starting', returning: 'After a long break', regular: 'I train regularly' },
   pain: 'Does anything hurt?', none: 'Nothing hurts', noPain: 'Nothing hurts', areas: { neck: 'Neck', shoulder: 'Shoulder', elbow: 'Elbow', wrist: 'Wrist', upperBack: 'Upper back', lowerBack: 'Lower back', hip: 'Hip', knee: 'Knee', ankle: 'Ankle' },
   care: 'Write below when it started and how strong it is. If it is severe or new, or you feel numbness, see a health professional first.',
-  health: 'If you have heart, vascular or kidney disease or diabetes, are pregnant, or recently gave birth or had surgery, ask your doctor before you start.',
+  doctor: 'If you have heart, vascular or kidney disease or diabetes, are pregnant, or recently gave birth or had surgery, ask your doctor before you start.',
   note: 'Anything else it should know?', noteHint: 'Health conditions, equipment, measurements, exercises you dislike', copy: 'Copy the text', copied: 'Copied. Paste it into your AI.', manual: 'Couldn’t copy. Select the text below and copy it.', show: 'The full text',
   safe: 'Your choices stay on this page. They aren’t sent to the site.', failed: 'The text didn’t load. Refresh the page.', fallback: { wish: 'A balanced program that fits me.', level: 'not stated' },
 };
@@ -41,7 +41,7 @@ group(say.goal, 'goal', goals.map(id => [id, say.goals[id]]));
 group(say.days, 'days', [1, 2, 3, 4, 5, 6, 7].map(n => [String(n), String(n), say.day(n)]));
 group(say.level, 'level', levels.map(id => [id, say.levels[id]]));
 const pain = group(say.pain, 'pain', [['none', say.none], ...areas.map(id => [id, say.areas[id]])], 'checkbox');
-const care = add(pain, 'p', say.care, { class: 'not', hidden: '' }); add(pain, 'p', say.health, { class: 'not' });
+const care = add(pain, 'p', say.care, { class: 'not', hidden: '' }); add(pain, 'p', say.doctor, { class: 'not' });
 const noteBox = add(form, 'label', '', { class: 'yazi' }); add(noteBox, 'b', say.note); const note = add(noteBox, 'textarea', '', { rows: 3, maxlength: String(wishLimit), 'aria-describedby': 'ipucu' }); add(noteBox, 'span', say.noteHint, { class: 'not', id: 'ipucu' });
 const button = add(form, 'button', say.copy, { class: 'dugme', type: 'submit', disabled: '' }), status = add(form, 'p', '', { class: 'durum', role: 'status' });
 add(form, 'p', say.safe, { class: 'not' });
