@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { runInNewContext } from 'node:vm';
 import { buildSite } from '../scripts/build.mjs';
-import { renderPage } from '../src/page.mjs';
+import { renderPage, renderProgram, renderReturn } from '../src/page.mjs';
 import { findProgram, parseProgram, readMoves } from '../src/program.mjs';
 
 const html = renderPage({ origin: 'https://ornek.test' });
@@ -117,4 +117,9 @@ test('kare kodlar uygulamanın tanıdığı adresi taşır', async () => {
   assert.ok(link.startsWith(start)); assert.ok(html.includes(`href="${link}"`)); assert.ok(parseProgram(findProgram(link)));
   const page = await read('src/program-page.mjs');
   assert.match(page, /site = 'https:\/\/axon-fit\.vercel\.app'/); assert.match(page, /`\$\{site\}\/p#/); assert.doesNotMatch(page, /location\.origin/);
+});
+
+test('her sayfa yeni simgeyi gösterir, tarayıcının kendiliğinden aradığı favicon.ico da vardır', async () => {
+  await stat(new URL('../public/favicon.ico', import.meta.url));
+  for (const page of [html, renderProgram(), renderReturn()]) { assert.match(page, /href="\/open-moves-icon\.svg"/); assert.match(page, /href="\/favicon\.ico"/); assert.doesNotMatch(page, /simge/); }
 });
