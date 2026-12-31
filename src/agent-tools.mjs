@@ -67,4 +67,9 @@ export async function registerTools(scope) {
   }
 }
 
-if (typeof window !== 'undefined') registerTools(window).catch(error => console.warn('WebMCP', error));
+if (typeof window !== 'undefined') {
+  const ready = registerTools(window).catch(error => console.warn('WebMCP', error));
+  // Kayıt bitmeden bakan yapay zeka listeyi yarım görmesin.
+  const manager = window.toolManager ?? document.modelContext;
+  manager?.waitForToolsUntil?.(ready);
+}
