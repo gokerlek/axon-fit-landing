@@ -1,4 +1,4 @@
-Open Moves exercise list, version 2. 624 exercises, one per line.
+Open Moves exercise list, version 2. 642 exercises, one per line.
 Columns: id | name | what the number counts | equipment | main muscles | usual range per set | tags
 Use the id exactly as written. Descriptions and form cues: https://openmoves.vercel.app/moves.json
 
@@ -15,6 +15,7 @@ Program link: https://openmoves.vercel.app/p#2~Name~DAY~DAY~w8~w4.Note
 DAY is weekday:exercise,exercise with 1 = Monday ... 7 = Sunday, 0 = no fixed day.
 exercise is id.SETSxNUMBER (squat.3x8) or one number per set (squat.10.8.6). NUMBER is reps or seconds, see the third column.
 The days are one week, repeated every week. w8 = the program lasts 8 weeks, w4.Note-with-dashes = what to expect by the end of week 4. Both are optional.
+.r120 at the end is 120 seconds of rest between sets, 0 to 600 (inclinewalk.4x240.r180). Without it the app rests 90 seconds.
 + before an exercise pairs it with the one before it as a superset.
 Limits: 7 days, 30 exercises a day, 10 sets, 100 reps, 3600 seconds. No weights: the app fills them in.
 squat | Squat | reps | Olympic bar | Quads, glutes | 6-10 | strength closed multi-joint free-path
@@ -641,3 +642,21 @@ lateraljumpstick | Lateral jump and stick | reps | No equipment | Glutes, quads 
 rotationalboxjump | Rotational box jump | reps | Plyo box | Abs, glutes, quads | 10-20 | power multi-joint free-path one-sided advanced
 halfkneelingsidethrow | Half-kneeling side throw | reps | Medicine balls | Abs, glutes | 8-15 | power multi-joint free-path one-sided
 stepsidethrow | Side throw with step | reps | Medicine balls | Abs, glutes | 8-15 | power multi-joint free-path one-sided
+heelelevatedsquat | Heel-elevated squat | reps | No equipment | Quads | 6-12 | strength closed multi-joint free-path starter
+toetouchtoesup | Toes-up toe touch | reps | No equipment | Hamstrings | 12-20 | mobility starter for:hamstring+hinge
+toetouchheelsup | Heels-up toe touch | reps | No equipment | Hamstrings | 12-20 | mobility starter for:hamstring+hinge
+toetouchsquat | Toe touch to squat | reps | No equipment | Quads, hamstrings | 12-20 | mobility control closed free-path starter for:hamstring+ankle
+singleleglowering | Single-leg lowering | reps | No equipment | Abs, hamstrings | 8-15 | control mobility free-path one-sided starter for:hamstring+trunk
+quadrupedthoracicrotation | Quadruped thoracic rotation | reps | No equipment | Back | 12-20 | mobility one-sided starter for:upperBack
+bandedanklemobilization | Banded ankle mobilization | reps | Resistance band | Calves | 12-20 | mobility one-sided starter for:ankle
+kneesideplank | Knee side plank | seconds | No equipment | Abs | 30-60 | strength free-path one-sided starter for:trunk
+sidelyingquadturn | Side-lying quad stretch with turn | seconds | No equipment | Quads | 30-60 | mobility one-sided starter for:hipFront+upperBack
+kneehugglutebridge | Knee-hug glute bridge | reps | No equipment | Glutes | 6-12 | control strength closed multi-joint free-path one-sided for:hipFront+trunk
+halfkneelingturn | Half-kneeling turn | reps | No equipment | Abs | 12-20 | mobility control alternating starter for:upperBack
+foamrolladductors | Foam roll inner thigh | seconds | Foam roller | Inner thighs | 30-60 | release one-sided starter for:hipTurn
+foamrollhamstrings | Foam roll hamstrings | seconds | Foam roller | Hamstrings | 30-60 | release starter for:hamstring
+tallkneelingchop | Tall-kneeling chop | reps | Cable | Abs | 6-10 | control strength guided-path one-sided starter for:trunk
+tallkneelinglift | Tall-kneeling lift | reps | Cable | Abs, glutes | 6-10 | control strength guided-path one-sided starter for:trunk
+halfkneelingkneelift | Half-kneeling knee lift | reps | No equipment | Hip flexors | 12-20 | control balance free-path one-sided for:trunk+balance
+bandpulldownmarch | Band pulldown with knee lift | reps | Resistance band | Back, abs | 12-20 | control guided-path alternating starter for:trunk+balance
+scapularpushup | Scapular push-up | reps | No equipment | Abs | 12-20 | control closed free-path for:shoulder
