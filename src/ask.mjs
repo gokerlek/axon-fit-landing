@@ -1,7 +1,7 @@
 // Uygulaması olmayanın kendi yapay zekasına vereceği metin. Parçalar uygulamadan gelir (public/data/coach-prompt.json); burada yalnız seçilenler yerine konur.
 export const wishLimit = 600;
 export const goals = ['muscle', 'strength', 'weight', 'endurance', 'mobility', 'health'];
-export const levels = ['new', 'returning', 'regular'];
+export const levels = ['new', 'returning', 'prepared', 'regular'];
 export const areas = ['neck', 'shoulder', 'elbow', 'wrist', 'upperBack', 'lowerBack', 'hip', 'knee', 'ankle'];
 
 /** words: coach-prompt.json'un bir dili. goalText ve areaText seçilenlerin o dildeki adı. */

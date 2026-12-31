@@ -5,7 +5,7 @@ document.documentElement.lang = isTurkish ? 'tr' : 'en';
 const say = isTurkish ? {
   title: 'Yapay zekandan program iste', intro: 'Seç, metni kopyala, kullandığın yapay zekaya yapıştır. Sana koç gibi davranır ve programı link olarak verir.',
   goal: 'Ne istiyorsun?', goals: { muscle: 'Kas yapmak', strength: 'Güçlenmek', weight: 'Kilo vermek', endurance: 'Dayanıklılık', mobility: 'Daha rahat hareket etmek', health: 'Genel sağlık' },
-  days: 'Haftada kaç gün?', day: n => `Haftada ${n} gün`, level: 'Ne kadar zamandır çalışıyorsun?', levels: { new: 'Yeni başlıyorum', returning: 'Uzun ara verdim', regular: 'Düzenli çalışıyorum' },
+  days: 'Haftada kaç gün?', day: n => `Haftada ${n} gün`, level: 'Ne kadar zamandır çalışıyorsun?', levels: { new: 'Yeni başlıyorum', returning: 'Uzun ara verdim', prepared: '2 haftalık hazırlığı bitirdim', regular: 'Düzenli çalışıyorum' },
   pain: 'Ağrıyan yerin var mı?', none: 'Ağrım yok', noPain: 'Ağrım yok', areas: { neck: 'Boyun', shoulder: 'Omuz', elbow: 'Dirsek', wrist: 'El bileği', upperBack: 'Sırt', lowerBack: 'Bel', hip: 'Kalça', knee: 'Diz', ankle: 'Ayak bileği' },
   care: 'Ne zaman başladığını ve ne kadar şiddetli olduğunu aşağıya yaz. Şiddetliyse, yeniyse ya da uyuşma varsa önce bir sağlık uzmanına git.',
   doctor: 'Kalp, damar, şeker ya da böbrek hastalığın, hamileliğin, yeni doğum ya da ameliyatın varsa programa başlamadan önce doktoruna sor.',
@@ -14,7 +14,7 @@ const say = isTurkish ? {
 } : {
   title: 'Ask your AI for a program', intro: 'Choose, copy the text and paste it into the AI you use. It acts as your trainer and gives you the program as a link.',
   goal: 'What do you want?', goals: { muscle: 'Build muscle', strength: 'Get stronger', weight: 'Lose weight', endurance: 'Endurance', mobility: 'Move more freely', health: 'General health' },
-  days: 'How many days a week?', day: n => n === 1 ? 'One day a week' : `${n} days a week`, level: 'How long have you been training?', levels: { new: 'Just starting', returning: 'After a long break', regular: 'I train regularly' },
+  days: 'How many days a week?', day: n => n === 1 ? 'One day a week' : `${n} days a week`, level: 'How long have you been training?', levels: { new: 'Just starting', returning: 'After a long break', prepared: 'I finished the 2-week preparation', regular: 'I train regularly' },
   pain: 'Does anything hurt?', none: 'Nothing hurts', noPain: 'Nothing hurts', areas: { neck: 'Neck', shoulder: 'Shoulder', elbow: 'Elbow', wrist: 'Wrist', upperBack: 'Upper back', lowerBack: 'Lower back', hip: 'Hip', knee: 'Knee', ankle: 'Ankle' },
   care: 'Write below when it started and how strong it is. If it is severe or new, or you feel numbness, see a health professional first.',
   doctor: 'If you have heart, vascular or kidney disease or diabetes, are pregnant, or recently gave birth or had surgery, ask your doctor before you start.',
