@@ -10,6 +10,8 @@ Open Moves'un tanıtım ve kurulum sayfası. Tek sayfa, bağımlılığı yok.
 - `public/.well-known` ve `/convex`: koç Convex'te izin verince telefondaki uygulamaya bu adresten döner.
 - `public/moves.txt`, `public/moves.json`: yapay zekanın okuduğu hareket listesi. Elle yazılmaz; uygulamada `MOVE_LIST_OUT=<bu depo>/public swift test --filter moveList` üretir. Menüde, haritada ve aramada yoktur.
 - `/p` (`src/program.mjs`, `src/program-page.mjs`): yapay zekanın verdiği program linkinin kare kodu. Program `#` sonrasında durur, siteye gelmez. `src/qrcode.mjs`: qrcode-generator 2.0.4 (MIT).
+- `src/agent-files.mjs`: yapay zekaların siteyi bulması için derlemede üretilen dosyalar: `/index.md` (ana sayfanın markdown hali, `Accept: text/markdown` isteyene `/` adresinden de gider), `/llms.txt`, `/robots.txt`, `/.well-known/ai-catalog.json` ve `/.well-known/agent-skills`. Burada yalnız gerçekten var olan şeyler duyurulur.
+- `src/agent-tools.mjs`: tarayıcıdaki yapay zekaya hareket arama ve program linki kurma araçları (WebMCP). Sayfada çalışır, bir şey göndermez.
 - `public/fonts`: Inter (OFL).
 
 Node.js 22 ya da yenisiyle:

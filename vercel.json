@@ -2,7 +2,12 @@
   "framework": null,
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "routes": [
+    { "src": "^/$", "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }], "dest": "/index.md", "headers": { "Vary": "Accept", "Link": "</.well-known/ai-catalog.json>; rel=\"ai-catalog\"; type=\"application/ai-catalog+json\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </>; rel=\"canonical\"" } }
+  ],
   "headers": [
+    { "source": "/", "headers": [{ "key": "Vary", "value": "Accept" }, { "key": "Link", "value": "</.well-known/ai-catalog.json>; rel=\"ai-catalog\"; type=\"application/ai-catalog+json\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\"" }] },
+    { "source": "/.well-known/ai-catalog.json", "headers": [{ "key": "Content-Type", "value": "application/ai-catalog+json" }, { "key": "Access-Control-Allow-Origin", "value": "*" }] },
     { "source": "/.well-known/apple-app-site-association", "headers": [{ "key": "Content-Type", "value": "application/json" }] },
     { "source": "/convex", "headers": [{ "key": "Referrer-Policy", "value": "no-referrer" }, { "key": "Cache-Control", "value": "no-store" }] },
     { "source": "/moves.(txt|json)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] }
