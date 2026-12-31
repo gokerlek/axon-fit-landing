@@ -1,4 +1,5 @@
-// Program linkinin # sonrasını okur. Biçim uygulamadakiyle aynıdır: 2~Ad~1:squat.3x8,+benchpress.10.8.6~w8~w4.Not
+// Program linkinin # sonrasını okur. Biçim uygulamadakiyle aynıdır: 2~Ad~1:squat.3x8.r120,+benchpress.10.8.6~w8~w4.Not
+// r120: setler arasında 120 saniye dinlenme; yazılmazsa uygulama kendi süresini kullanır.
 // w8: program 8 hafta sürer. w4.Not: dördüncü haftanın notu. Birinci sürümde bunlar yoktur.
 // Uygulama yeniden denetler; burada yalnız kare kod ve özet için okunur.
 export function findProgram(text) {
@@ -18,11 +19,13 @@ export function parseProgram(fragment) {
     const moves = [];
     for (const word of list.split(',')) {
       const [written, ...fields] = word.split('.');
+      const rest = /^r(\d{1,3})$/i.exec(fields.at(-1) ?? '');
+      if (rest) { fields.pop(); if (Number(rest[1]) > 600) return null; }
       const id = written.replace(/^\+/, '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
       if (!id || !fields.length || !fields.every(field => /^(\d{1,2}x)?\d{1,4}$/.test(field))) return null;
       const sets = fields.flatMap(field => { const [a, b] = field.split('x').map(Number); return b === undefined ? [a] : Array(a).fill(b); });
       if (!sets.length || sets.some(value => value < 1)) return null;
-      moves.push({ id, sets });
+      moves.push(rest ? { id, sets, rest: Number(rest[1]) } : { id, sets });
     }
     days.push({ weekday: Number(weekday), moves });
   }

@@ -94,7 +94,8 @@ test('program linki yazının içinden bulunur ve okunur', () => {
   const link = 'https://axon-fit.vercel.app/p#1~VO2-max~1:squat.3x8,+bench-press.10.8~0:treadmill.1x1800';
   for (const text of [link, `Hazır: [aç](${link}).`, `**${link}**`, `https://axon-fit.vercel.app/p#1~Eski~1:squat.1x1\n${link}\nKolay gelsin`]) assert.equal(findProgram(text), link.split('#')[1]);
   assert.deepEqual(parseProgram(findProgram(link)), { name: 'VO2 max', days: [{ weekday: 1, moves: [{ id: 'squat', sets: [8, 8, 8] }, { id: 'benchpress', sets: [10, 8] }] }, { weekday: 0, moves: [{ id: 'treadmill', sets: [1800] }] }] });
-  for (const bad of ['', '1', '1~Ad', '3~Ad~1:squat.3x8', '2~Ad~w8', '1~Ad~8:squat.3x8', '1~Ad~1:squat', '1~Ad~1:squat.0', '1~Ad~1:squat.3x8x2', '1~%ZZ~1:squat.3x8']) assert.equal(parseProgram(bad), null, bad);
+  assert.deepEqual(parseProgram('1~Ad~1:inclinewalk.4x240.r180,squat.10.8.R0').days[0].moves, [{ id: 'inclinewalk', sets: [240, 240, 240, 240], rest: 180 }, { id: 'squat', sets: [10, 8], rest: 0 }]);
+  for (const bad of ['1~Ad~1:squat.r90', '1~Ad~1:squat.r90.3x8', '2~Ad~1:squat.3x8.r601', '1~Ad~1:squat.3x8.r', '', '1', '1~Ad', '3~Ad~1:squat.3x8', '2~Ad~w8', '1~Ad~8:squat.3x8', '1~Ad~1:squat', '1~Ad~1:squat.0', '1~Ad~1:squat.3x8x2', '1~%ZZ~1:squat.3x8']) assert.equal(parseProgram(bad), null, bad);
 });
 
 test('hareket listesi yayınlanır ama menüde, haritada ve aramada yoktur', async () => {
