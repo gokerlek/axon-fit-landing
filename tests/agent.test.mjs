@@ -42,7 +42,7 @@ test('markdown isteyene markdown, tarayıcıya HTML gider ve ikisi ayrı saklan�
   const home = Object.fromEntries(headers.find(rule => rule.source === '/').headers.map(h => [h.key, h.value]));
   assert.equal(home.Vary, 'Accept');
   for (const link of [home.Link, route.headers.Link]) for (const [, path] of link.matchAll(/<\/([^>]+)>/g)) await stat(join(output, path));
-  assert.match(await read('robots.txt'), /^User-agent: \*\nContent-Signal: .*ai-input=yes/);
+  assert.match(await read('robots.txt'), /^User-agent: \*\nContent-Signal: .*ai-input=yes, ai-train=yes\n/);
 });
 
 test('arama ve link araçları gerçek listeyle çalışır, link sitenin okuduğu biçimdedir', () => {

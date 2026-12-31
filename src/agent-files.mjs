@@ -102,7 +102,7 @@ export function renderCatalog({ origin, count }) {
 }
 
 export const renderRobots = ({ origin }) => `User-agent: *
-Content-Signal: search=yes, ai-input=yes
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 Sitemap: ${origin}/sitemap.xml
