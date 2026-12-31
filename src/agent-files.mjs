@@ -51,6 +51,7 @@ The program is carried inside the link, after the #. It is not sent to this site
 
 - [Exercise list](${origin}/moves.txt): every exercise with its id, equipment, muscles and usual range, and the exact program link format. Read this first.
 - [Exercise details](${origin}/moves.json): descriptions and form cues in English and Turkish.
+- [Coach prompt page](${origin}/ask): a person picks a goal, days, level and pain, and copies a ready prompt that tells an assistant how to plan like a coach. In Turkish and English. The text comes from [coach-prompt.json](${origin}/data/coach-prompt.json).
 - [Skill](${origin}${skillPath}): the steps for writing a program and handing it over.
 
 ## About the app
@@ -68,7 +69,7 @@ description: ${skillDescription}
 Open Moves is an exercise app. It cannot be controlled from outside, but it opens programs that are written into a link.
 
 1. If the person gave you a text prepared by the Open Moves app, follow that text. It wins over this page.
-2. Otherwise find out what you need: their goal, how many days a week, what equipment they have, how experienced they are, and any pain or movement to avoid.
+2. Otherwise find out what you need: their goal, how many days a week, what equipment they have, how experienced they are, any pain or movement to avoid, and any heart, vascular or kidney disease, diabetes, pregnancy or recent surgery. ${origin}/data/coach-prompt.json, under en.thinking, says how to plan like a coach; follow it. The person can also prepare the full text at ${origin}/ask.
 3. Read ${origin}/moves.txt. Its first lines give the columns, the program link format and the limits. Descriptions and form cues are in ${origin}/moves.json.
 4. Choose exercises only from that list and copy each id exactly. The app refuses a program with an id it does not know.
 5. Build the link exactly as moves.txt describes, with its address. Check whether the number for each exercise counts reps or seconds.
