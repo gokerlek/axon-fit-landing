@@ -1,8 +1,8 @@
 Open Moves exercise list, version 1. 624 exercises, one per line.
 Columns: id | name | what the number counts | equipment | main muscles | usual range per set
-Use the id exactly as written. Descriptions and form cues: https://axon-fit.vercel.app/moves.json
+Use the id exactly as written. Descriptions and form cues: https://openmoves.vercel.app/moves.json
 
-Program link: https://axon-fit.vercel.app/p#1~Name~DAY~DAY
+Program link: https://openmoves.vercel.app/p#1~Name~DAY~DAY
 DAY is weekday:exercise,exercise with 1 = Monday ... 7 = Sunday, 0 = no fixed day.
 exercise is id.SETSxNUMBER (squat.3x8) or one number per set (squat.10.8.6). NUMBER is reps or seconds, see the third column.
 + before an exercise pairs it with the one before it as a superset.

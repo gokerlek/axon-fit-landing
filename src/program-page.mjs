@@ -14,8 +14,8 @@ const say = isTurkish ? {
   safe: 'The program lives in this link. The site doesn’t save it.', unknown: 'Open Moves doesn’t have one of these exercises, so the app won’t take this program. Ask your AI to pick from the list.', code: 'Program QR code',
   empty: 'Paste the link your AI gave you', emptyText: 'Its QR code shows up here.', broken: 'The link is incomplete or broken', brokenText: 'Ask your AI for it again, or paste it here.', field: 'Program link', make: 'Show the QR code', long: 'This program doesn’t fit in one QR code.',
 };
-/** Uygulama program kodunu yalnız bu adresle tanır (ProgramLink.site); sayfa hangi adresten açılırsa açılsın değişmez. */
-const site = 'https://axon-fit.vercel.app';
+/** Uygulamanın yazdığı adresle aynıdır (ProgramLink.site); sayfa hangi adresten açılırsa açılsın değişmez. Uygulama eski axon-fit.vercel.app linklerini de tanır. */
+const site = 'https://openmoves.vercel.app';
 const root = document.getElementById('program');
 const add = (parent, tag, text = '', attributes = {}) => { const element = document.createElement(tag); element.textContent = text; for (const [key, value] of Object.entries(attributes)) element.setAttribute(key, value); parent.append(element); return element; };
 

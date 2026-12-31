@@ -112,11 +112,13 @@ test('hareket listesi yayınlanır ama menüde, haritada ve aramada yoktur', asy
 });
 
 test('kare kodlar uygulamanın tanıdığı adresi taşır', async () => {
-  const read = name => readFile(new URL(`../${name}`, import.meta.url), 'utf8'), start = 'https://axon-fit.vercel.app/p#';
+  const read = name => readFile(new URL(`../${name}`, import.meta.url), 'utf8'), start = 'https://openmoves.vercel.app/p#';
   const { link } = JSON.parse(await read('public/data/qr.json'));
   assert.ok(link.startsWith(start)); assert.ok(html.includes(`href="${link}"`)); assert.ok(parseProgram(findProgram(link)));
+  // Yapay zekaya verilen her adres yeni site.
+  for (const name of ['public/moves.txt', 'public/moves.json', 'src/home.html']) assert.doesNotMatch(await read(name), /axon-fit/, name);
   const page = await read('src/program-page.mjs');
-  assert.match(page, /site = 'https:\/\/axon-fit\.vercel\.app'/); assert.match(page, /`\$\{site\}\/p#/); assert.doesNotMatch(page, /location\.origin/);
+  assert.match(page, /site = 'https:\/\/openmoves\.vercel\.app'/); assert.match(page, /`\$\{site\}\/p#/); assert.doesNotMatch(page, /location\.origin/);
 });
 
 test('her sayfa yeni simgeyi gösterir, tarayıcının kendiliğinden aradığı favicon.ico da vardır', async () => {
