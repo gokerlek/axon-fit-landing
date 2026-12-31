@@ -48,6 +48,8 @@ const Figure = (() => {
     const turn = a => { const o = new Uint8Array(5 * n); for (let i = 0; i < n; i++) for (let k = 0; k < 5; k++) o[i * 5 + k] = a[k * n + i]; return o; };
     B.bone = turn(p.take(5 * n)); B.weight = turn(p.take(5 * n)); B.shoulder = p.take(n); B.mat = p.take(n); B.left = p.take(n); B.muscle = h.kas.map(() => p.take(n));
     B.tri = new Uint16Array(p.wide(3 * h.ucgen).buffer);
+    // Points of the simple head: they follow the head bone alone and take one even shade.
+    B.even = h.evenHead ? p.take(n) : new Uint8Array(n);
     const seen = new Map(); B.weld = new Int32Array(n);
     for (let i = 0; i < n; i++) { const k = raw[i] + ',' + raw[n + i] + ',' + raw[2 * n + i]; if (!seen.has(k)) seen.set(k, seen.size); B.weld[i] = seen.get(k); }
     B.sole = Infinity; for (let i = 1; i < n * 3; i += 3) B.sole = Math.min(B.sole, B.rest[i]);
@@ -71,7 +73,7 @@ const Figure = (() => {
         for (let k = a; k < a + 5; k++) if (weight[k]) { const j = at + bone[k] * 11, w = weight[k] / 255; spin(t, J, j, x, y, z); fx += w * (t[0] + J[j + 8]); fy += w * (t[1] + J[j + 9]); fz += w * (t[2] + J[j + 10]); }
         px += (fx - px) * s; py += (fy - py) * s; pz += (fz - pz) * s;
       }
-      out[v * 3] = px * scale + shift[sAt + v * 3] / 2000; out[v * 3 + 1] = py * scale + shift[sAt + v * 3 + 1] / 2000; out[v * 3 + 2] = pz * scale + shift[sAt + v * 3 + 2] / 2000;
+      const own = B.even[v] ? 0 : 1 / 2000; out[v * 3] = px * scale + shift[sAt + v * 3] * own; out[v * 3 + 1] = py * scale + shift[sAt + v * 3 + 1] * own; out[v * 3 + 2] = pz * scale + shift[sAt + v * 3 + 2] * own;
       spin(t, q, 0, g[v * 3], g[v * 3 + 1], g[v * 3 + 2]); turned.set(t, v * 3);
     }
     const f = facing(out, B.tri, B.weld); for (let i = 0; i < f.length; i++) f[i] += turned[i];
@@ -108,7 +110,9 @@ const Figure = (() => {
     const P = points(count * f);
     for (let i = 0; i < f; i++) {
       const [s, nr] = skin(B, J, i * h.kemik * 11, h.olcek, shift, i * n * 3), a = light(main, i), b = light(help, i), o = i * count, d = i * dn;
-      for (let v = 0; v < n; v++) P.put(o + v, s[v * 3], s[v * 3 + 1], s[v * 3 + 2], nr[v * 3], nr[v * 3 + 1], nr[v * 3 + 2], B.mat[v], shade[d + v] * 17, a[v], b[v]);
+      let sum = 0, many = 0; for (let v = 0; v < n; v++) if (B.even[v]) { sum += shade[d + v] * 17; many++; }
+      const head = many ? Math.min(240, Math.floor(sum / many) + 12) : 0;
+      for (let v = 0; v < n; v++) P.put(o + v, s[v * 3], s[v * 3 + 1], s[v * 3 + 2], nr[v * 3], nr[v * 3 + 1], nr[v * 3 + 2], B.mat[v], B.even[v] ? head : shade[d + v] * 17, a[v], b[v]);
       for (let v = 0; v < ground.n; v++) P.put(o + n + v, ground.p[v * 3] / 8000, ground.p[v * 3 + 1] / 8000 + h.zemin, ground.p[v * 3 + 2] / 8000, 0, 1, 0, 11, shade[d + n + v] * 17, 0, 0);
       for (let v = 0; v < e; v++) { const k = (i * e + v) * 3; P.put(o + n + ground.n + v, sp[k] / 8000, sp[k + 1] / 8000, sp[k + 2] / 8000, sn[k], sn[k + 1], sn[k + 2], sm[v], 225, 0, 0); }
       await rest();
